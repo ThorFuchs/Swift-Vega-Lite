@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use Swift-Vega-Lite in your work, please cite it as below.
+title: Swift-Vega-Lite
+abstract: Charts for SwiftUI and document export, drawn by bundled Vega-Lite into deterministic SVG, vector PDF and PNG.
+type: software
+authors:
+  - given-names: Thor
+    family-names: Fuchs
+repository-code: https://github.com/ThorFuchs/Swift-Vega-Lite
+url: https://swiftpackageindex.com/ThorFuchs/Swift-Vega-Lite
+license: Apache-2.0
+version: 0.1.0
+keywords:
+  - swift
+  - swiftui
+  - vega-lite
+  - vega
+  - charts
+  - svg

@@ -1,0 +1,9 @@
+Swift-Vega-Lite
+Copyright 2026 Thor Fuchs
+
+This product bundles Vega 6.4.0, Vega-Lite 6.5.0 and vega-interpreter 2.3.2,
+Copyright (c) the University of Washington Interactive Data Lab, distributed
+under the BSD 3-Clause License. Vega bundles d3 and other packages under the
+ISC, MIT, BSD-3-Clause, 0BSD and Unlicense licences, and adapts code from
+Esprima and science.js. Every licence and notice is reproduced in
+Licenses/THIRD-PARTY.md, with the inventory in Licenses/inventory.json.

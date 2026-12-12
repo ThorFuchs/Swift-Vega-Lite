@@ -1,0 +1,32 @@
+# Changelog
+
+## Unreleased (0.1.0)
+
+First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
+shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
+
+- `VegaLiteEngine` renders a Vega-Lite specification in JSON to SVG in
+  JavaScriptCore, from any thread, with CoreText text measurement, a fixed
+  random seed and generated IDs scoped by an ID prefix, so output is
+  deterministic.
+- Expressions run in Vega's expression interpreter, never as generated
+  JavaScript; a loader refuses every request; image marks are rejected; and the
+  SVG is checked to contain no links, images, scripts or external references.
+- Transforms are bounded: rows created, `sequence` length, density, loess and
+  regression samples, bins, and axis ticks and legend entries.
+- `VegaLiteRenderer` turns that SVG into `Artwork` with a vector PDF drawn by an
+  offscreen WebKit view, with `render(_:options:)`, `render(batch:)`,
+  `svg(_:options:)`, `cached(_:options:)`, `artworkKey(_:options:)`, an
+  `ArtworkStore`, `prewarm()` and `reset()`. The artwork size is the size Vega
+  lays out.
+- `VegaLiteOptions` with `VegaLiteTheme` (`default`, `dark`, `custom`), font
+  family, `lockTheme` and `idPrefix`.
+- JSON-only input: [Swift-JSON](https://github.com/ThorFuchs/Swift-JSON) 1.11
+  parses the chart as strict JSON with finite limits and rejects duplicate
+  keys; the package then rejects the `url` and `href` keys and strings that
+  refer to external resources. Errors carry UTF-16 positions.
+- `VegaLiteError` and `VegaLiteDiagnostic`.
+- `Artwork` with SVG, PDF, `png(scale:)`, `engineVersion` and `Codable`.
+- `VegaLiteView` for SwiftUI and `.vegaLiteRenderer(_:)`.
+- Bundles Vega 6.4.0, Vega-Lite 6.5.0 and vega-interpreter 2.3.2 from npm,
+  pinned by integrity in `Scripts/upstream/package-lock.json`.
