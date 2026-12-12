@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/ThorFuchs/Swift-Vega-Lite/security/advisories/new
+    about: Please keep security-sensitive details out of public issues.
+  - name: Vega-Lite specifications and chart features
+    url: https://vega.github.io/vega-lite/docs/
+    about: Questions about Vega-Lite's own grammar belong to the Vega-Lite project.
+  - name: Documentation
+    url: https://swiftpackageindex.com/ThorFuchs/Swift-Vega-Lite
+    about: API reference and guides.

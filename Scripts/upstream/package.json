@@ -1,0 +1,9 @@
+{
+  "name": "swift-vega-lite-upstream",
+  "private": true,
+  "dependencies": {
+    "vega": "6.4.0",
+    "vega-interpreter": "2.3.2",
+    "vega-lite": "6.5.0"
+  }
+}
