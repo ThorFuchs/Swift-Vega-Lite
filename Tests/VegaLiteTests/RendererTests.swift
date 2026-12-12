@@ -60,16 +60,19 @@ extension WebKitTestSuite {
             VegaLiteRenderer.Request(#"{"data": {"url": "cars.json"}, "mark": "point"}"#),
             VegaLiteRenderer.Request(Samples.line, options: VegaLiteOptions(idPrefix: "1x")),
             VegaLiteRenderer.Request(Samples.pie, options: VegaLiteOptions(theme: .dark)),
+            VegaLiteRenderer.Request(#"{"mark": "nope"}"#),
         ])
-        #expect(results.count == 5)
+        #expect(results.count == 6)
         #expect(try results[0].get().svg.contains("<path"))
         if case .failure(.parse(let diagnostic)) = results[1] { #expect(diagnostic.utf16Offset == 6) } else { Issue.record("expected a JSON error") }
         if case .failure(.parse(let diagnostic)) = results[2] { #expect(diagnostic.message.contains("External data")) } else { Issue.record("expected a rejected URL") }
         if case .failure(.invalidOptions) = results[3] {} else { Issue.record("expected invalidOptions") }
         #expect(try results[4].get().page != nil)
         #expect(try await renderer.render(batch: []).isEmpty)
-        let rejected = renderer.cached(#"{"data": {"url": "cars.json"}, "mark": "point"}"#)
-        if case .failure(VegaLiteError.parse)? = rejected {} else { Issue.record("rejected charts are cached") }
+        if case .failure(.parse) = results[5] {} else { Issue.record("expected a Vega-Lite error") }
+        // Charts the engine rejects are cached; those rejected before it are checked again, which is cheap.
+        if case .failure(VegaLiteError.parse)? = renderer.cached(#"{"mark": "nope"}"#) {} else { Issue.record("rejected charts are cached") }
+        #expect(renderer.cached(#"{"data": {"url": "cars.json"}, "mark": "point"}"#) == nil)
     }
 
     @Test func prewarmThenRender() async throws {

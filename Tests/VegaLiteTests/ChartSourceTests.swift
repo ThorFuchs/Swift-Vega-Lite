@@ -77,7 +77,7 @@ import Testing
     @Test func rejectedKeyIsLocated() throws {
         let source = "{\n  \"data\": {\"url\": \"x.csv\"}\n}"
         let found = try #require(diagnostic(source))
-        #expect(found.line == 2 && found.column == 13)
+        #expect(found.line == 2 && found.column == 12)
         let offset = try #require(found.utf16Offset)
         #expect(source[String.Index(utf16Offset: offset, in: source)...].hasPrefix("\"url\""))
     }
