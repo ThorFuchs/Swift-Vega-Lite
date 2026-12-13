@@ -353,7 +353,7 @@
             "x and x2 range",
             "stroke width"
           ],
-          "darkSafe": false
+          "darkSafe": true
         },
         {
           "file": "rule/advanced-release-plan.json",
@@ -542,7 +542,7 @@
             "raw values",
             "min-max whiskers"
           ],
-          "darkSafe": false
+          "darkSafe": true
         },
         {
           "file": "boxplot/advanced-helpdesk-queues.json",
@@ -591,7 +591,7 @@
             "mean points",
             "layer"
           ],
-          "darkSafe": false
+          "darkSafe": true
         },
         {
           "file": "errorbar/advanced-reaction-rates.json",

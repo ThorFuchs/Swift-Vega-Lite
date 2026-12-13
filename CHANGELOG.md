@@ -2,6 +2,16 @@
 
 ## Unreleased (0.1.0)
 
+- The dark theme, and a custom theme with a text color, draw rules, error bar
+  whiskers, box plot whiskers and whisker ticks and the interval selection brush
+  in the text color instead of Vega-Lite's black, which was nearly invisible on
+  a dark background. Colors set on the mark still win. All 63 catalogue
+  examples are now dark-safe.
+- The Chart options guide and the README list the `config` settings each theme
+  sets, and so what `lockTheme` overrides and what a chart keeps.
+- `Documentation/KNOWN-UPSTREAM-ISSUES.md` lists the Vega-Lite 6.5.0 behaviours
+  that charts need to work around.
+
 - An example catalogue in `Examples/Catalog`: 63 charts in three tiers
   (simple, advanced, showcase) for every mark the package draws and for the
   composition operators and transforms, with a `catalog.json` manifest.

@@ -13,10 +13,11 @@ public struct ArtworkKey: Hashable, Codable, Sendable {
     /// The renderer's output revision. It changes when artwork for the same
     /// inputs changes, so entries from an older version of the package miss.
     public static let currentRevision: Int = {
+        // Revisions 3 and 4: rules, whiskers and the brush take the theme's text color.
         #if canImport(VectorKit)
-        2  // PDF from Swift-VectorKit
+        4  // PDF from Swift-VectorKit
         #else
-        1
+        3
         #endif
     }()
 

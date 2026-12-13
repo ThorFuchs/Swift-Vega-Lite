@@ -113,6 +113,11 @@ function colorConfig(colors) {
     config.legend = { labelColor: text, titleColor: text };
     config.header = { labelColor: text, titleColor: text };
     config.text = { color: text };
+    // Marks that Vega-Lite draws black by default (rules, error bar and box plot whiskers) and the interval
+    // selection brush take the text color, so they stay visible on a dark background.
+    config.rule = { color: text };
+    // Vega-Lite replaces the whole brush mark from the config, so its other defaults are repeated here.
+    config.selection = { interval: { mark: { fill: text, fillOpacity: 0.125, stroke: 'white' } } };
   }
   if (colors.axis) { config.axis = merge(config.axis || {}, { domainColor: colors.axis, tickColor: colors.axis }); }
   if (colors.grid) {
@@ -125,6 +130,31 @@ const DARK = {
   palette: ['#4c9be8', '#f58518', '#54a24b', '#e45756', '#72b7b2', '#eeca3b', '#b279a2', '#ff9da6', '#9d755d', '#bab0ac'],
   text: '#e6e6e6', axis: '#8c8c8c', grid: '#3a3a3a',
 };
+// Vega-Lite 6 draws box plot whisker ticks black whatever the configuration (config.boxplot.ticks.color is
+// ignored), so the color is set on each box plot mark that shows ticks and does not color them itself: the
+// chart's config.boxplot.ticks.color, else the theme's rule color. Charts without such a color are unchanged.
+const NESTED = ['layer', 'concat', 'hconcat', 'vconcat'];
+function colorBoxplotTicks(spec, config) {
+  const ticksConfig = config.boxplot && config.boxplot.ticks;
+  const color = (isPlainObject(ticksConfig) && ticksConfig.color) || (config.rule && config.rule.color);
+  if (typeof color !== 'string') { return; }
+  const visit = function (node) {
+    if (!isPlainObject(node)) { return; }
+    const mark = node.mark;
+    if (isPlainObject(mark) && mark.type === 'boxplot') {
+      const ticks = mark.ticks === undefined ? ticksConfig : mark.ticks;
+      if (ticks === true || (isPlainObject(ticks) && ticks.color === undefined)) {
+        mark.ticks = Object.assign(isPlainObject(mark.ticks) ? mark.ticks : {}, { color: color });
+      }
+    } else if (mark === 'boxplot' && ticksConfig) {
+      node.mark = { type: 'boxplot', ticks: { color: color } };
+    }
+    for (const key of NESTED) { if (Array.isArray(node[key])) { node[key].forEach(visit); } }
+    visit(node.spec);
+  };
+  visit(spec);
+}
+
 function themeConfig(options) {
   let config = { background: 'transparent' };
   if (options.theme === 'dark') { config = merge(config, colorConfig(DARK)); }
@@ -191,6 +221,8 @@ async function render(source, options) {
   }
   let compiled;
   try {
+    const chartConfig = isPlainObject(spec.config) ? spec.config : {};
+    colorBoxplotTicks(spec, options.lockTheme ? chartConfig : merge(theme, chartConfig));
     compiled = vegaLite.compile(spec, { config: theme }).spec;
   } catch (e) {
     return { error: 'Vega-Lite could not compile the chart: ' + message(e) };

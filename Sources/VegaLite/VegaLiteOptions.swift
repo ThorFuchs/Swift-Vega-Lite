@@ -27,7 +27,10 @@ public struct VegaLiteOptions: Hashable, Sendable, Codable {
     /// When `true` (the default), the chart's top-level `background` is ignored
     /// and the theme's colors and font override the same settings in the chart's
     /// `config`. When `false`, the chart's `config` and `background` override the theme.
-    /// Colors set on individual marks or encodings apply either way.
+    /// Colors set on individual marks or encodings, and a scale's `range` or `scheme`,
+    /// apply either way; settings of `config` the theme doesn't set always apply.
+    /// For example, a locked dark theme replaces a chart's `config.range.category`
+    /// palette with its own. See <doc:ChartOptions> for the settings each theme sets.
     public var lockTheme: Bool
     /// The prefix for the SVG's root `id` and its generated gradient and clip
     /// path IDs, or `nil` to derive one from the source and options.
@@ -119,7 +122,7 @@ public struct VegaLiteOptions: Hashable, Sendable, Codable {
 public enum VegaLiteTheme: Hashable, Sendable, Codable {
     /// Vega-Lite's default light theme with a transparent background.
     case `default`
-    /// A dark theme with light text and grid lines, intended for a dark background.
+    /// A dark theme with light text, rules and whiskers and dark grid lines, intended for a dark background.
     case dark
     /// App-defined colors on Vega-Lite's default theme.
     case custom(VegaLiteThemeColors)
@@ -145,7 +148,8 @@ public struct VegaLiteThemeColors: Hashable, Sendable, Codable {
     public var palette: [String]
     /// The chart background. Defaults to transparent.
     public var background: String?
-    /// Titles, legends and axis labels.
+    /// Titles, legends, axis labels and text marks; also rules, error bar and box plot
+    /// whiskers and the interval selection brush, which Vega-Lite draws black.
     public var text: String?
     /// Axis lines and ticks.
     public var axis: String?

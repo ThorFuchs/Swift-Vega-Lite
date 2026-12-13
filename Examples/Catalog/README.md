@@ -60,6 +60,9 @@ Every type has exactly one example per tier, in this order:
   `config` (`title`, `axis`, `legend`, `header`, `text`) are replaced by the
   dark theme, and the dark theme's category palette replaces
   `config.range.category`. Colours set on marks or in a scale's `range` stay.
+  Rules and error bar and box plot whiskers without a colour of their own are
+  drawn in the theme's text colour. The Node engine test checks that no
+  dark-safe example draws anything black in the dark theme.
 - The chart's size comes from the specification (`width`, `height`), so no
   `size` is listed.
 

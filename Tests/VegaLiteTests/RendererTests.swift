@@ -30,7 +30,7 @@ extension WebKitTestSuite {
 
     #if canImport(VectorKit)
     @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
-        #expect(ArtworkKey.currentRevision == 2 && VegaLiteRenderer.engineVersion.hasSuffix(".2"))
+        #expect(ArtworkKey.currentRevision == 4 && VegaLiteRenderer.engineVersion.hasSuffix(".4"))
         let artwork = try await VegaLiteRenderer().render(Samples.fixedSize)
         let page = try #require(PDFDocument(data: artwork.pdf)?.page(at: 0))
         let box = page.bounds(for: .mediaBox)
