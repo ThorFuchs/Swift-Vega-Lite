@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Runs the bundled engine the way JavaScriptCore does, in a context without code generation, and checks
-// rendering, determinism and the engine's own defences (the Swift validation runs before them in the package).
+// rendering, determinism and the engine's own defences (the Swift validation runs before them in the package),
+// and renders every example of the catalogue in Examples/Catalog.
 // Usage: node Tests/Engine/engine-test.js [output dir]
 'use strict';
 const vm = require('vm');
@@ -83,6 +84,21 @@ const rejected = {
       assert.ok(!/<(a|image|script|foreignObject)[\s>]/.test(first.svg));
     });
     if (output && first.svg) { fs.writeFileSync(path.join(output, name.replace(/\s/g, '-') + '.svg'), first.svg); }
+  }
+
+  // The example catalogue (Examples/Catalog), in the light and dark themes.
+  const catalog = path.join(__dirname, '../../Examples/Catalog');
+  const manifest = JSON.parse(fs.readFileSync(path.join(catalog, 'catalog.json'), 'utf8'));
+  for (const example of manifest.types.flatMap((type) => type.examples)) {
+    const source = fs.readFileSync(path.join(catalog, example.file), 'utf8');
+    const light = await render(a, source), dark = await render(a, source, { theme: 'dark' });
+    check('catalog ' + example.file, () => {
+      assert.ok(light.svg, light.error);
+      assert.ok(dark.svg, dark.error);
+      assert.ok(light.width > 50 && light.height > 50);
+      assert.ok(!/NaN|undefined/.test(light.svg), 'NaN or undefined in the SVG');
+    });
+    if (output && light.svg) { fs.writeFileSync(path.join(output, 'catalog-' + example.file.replace(/\//g, '-').replace(/\.json$/, '.svg')), light.svg); }
   }
 
   const prefixed = await render(a, charts.heatmap, { idPrefix: 'p2' });
