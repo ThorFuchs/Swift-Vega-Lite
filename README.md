@@ -82,6 +82,15 @@ let svg = try VegaLiteEngine.shared.svg(source, options: options)
 Data must be inline (`values`, `datasets` or `sequence`). Data URLs, image marks
 and links are rejected.
 
+## Examples
+
+[`Examples/Catalog`](Examples/Catalog) holds 63 ready-to-use charts: a simple,
+an advanced and a showcase example for each of 16 mark types (from bar, line
+and area to errorband, trail and geoshape) and for layer, facet, repeat,
+concatenation and data transforms. CI renders every one, and
+[Swift-Diagram-Gallery](https://github.com/ThorFuchs/swift-diagram-gallery)
+shows them.
+
 ## How it works
 
 1. Swift validates the JSON with exact positions and rejects the `url` and

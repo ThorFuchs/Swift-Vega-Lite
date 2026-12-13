@@ -2,6 +2,11 @@
 
 ## Unreleased (0.1.0)
 
+- An example catalogue in `Examples/Catalog`: 63 charts in three tiers
+  (simple, advanced, showcase) for every mark the package draws and for the
+  composition operators and transforms, with a `catalog.json` manifest.
+  `CatalogTests` and the Node engine test render every example in CI;
+  Swift-Diagram-Gallery copies the folder.
 - On macOS and iOS, the PDF of `Artwork` comes from
   [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0: drawn
   off the main actor, with searchable text, and without starting a web view.
