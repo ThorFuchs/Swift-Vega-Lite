@@ -11,7 +11,8 @@ Charts for SwiftUI and document export, drawn by the bundled
 
 - **SVG from JavaScriptCore**, callable from any thread, with text measured by
   CoreText so labels fit the fonts that draw them.
-- **Vector PDF and PNG artwork** drawn from that SVG by an offscreen WebKit view.
+- **Vector PDF and PNG artwork** drawn from that SVG by Swift-VectorKit on macOS and iOS,
+  and by an offscreen WebKit view on visionOS.
 - **A SwiftUI view** that follows light and dark mode.
 - **Data, not code**: charts are JSON with inline data; expressions are
   interpreted, never compiled to JavaScript, and nothing is loaded.
@@ -91,7 +92,9 @@ and links are rejected.
    seed, text is measured with CoreText, and transforms are bounded. Generated
    IDs are renamed under the chart's ID prefix, and the SVG is checked to refer
    only to itself.
-3. A shared offscreen WebKit view shows that SVG and creates a vector PDF.
+3. [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) draws that SVG to a
+   vector PDF off the main actor on macOS and iOS; on visionOS, a shared
+   offscreen WebKit view does.
 
 Swift-Vega-Lite follows the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.

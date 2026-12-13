@@ -2,6 +2,12 @@
 
 ## Unreleased (0.1.0)
 
+- On macOS and iOS, the PDF of `Artwork` comes from
+  [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0: drawn
+  off the main actor, with searchable text, and without starting a web view.
+  visionOS keeps the WebKit path, because VectorKit's Rust bridge isn't built
+  for it.
+
 First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
 
