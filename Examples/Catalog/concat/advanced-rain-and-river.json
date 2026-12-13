@@ -1,0 +1,245 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Rain on the hills, water in the river",
+    "subtitle": "Daily rainfall upstream and the river level at Mill bridge, April 2026"
+  },
+  "data": {
+    "values": [
+      {
+        "day": 1,
+        "rain": 0,
+        "level": 1.19
+      },
+      {
+        "day": 2,
+        "rain": 0,
+        "level": 1.17
+      },
+      {
+        "day": 3,
+        "rain": 0,
+        "level": 1.16
+      },
+      {
+        "day": 4,
+        "rain": 18,
+        "level": 1.55
+      },
+      {
+        "day": 5,
+        "rain": 26,
+        "level": 2.08
+      },
+      {
+        "day": 6,
+        "rain": 9,
+        "level": 2.2
+      },
+      {
+        "day": 7,
+        "rain": 0,
+        "level": 2.12
+      },
+      {
+        "day": 8,
+        "rain": 0,
+        "level": 2.04
+      },
+      {
+        "day": 9,
+        "rain": 0,
+        "level": 1.97
+      },
+      {
+        "day": 10,
+        "rain": 0,
+        "level": 1.9
+      },
+      {
+        "day": 11,
+        "rain": 0,
+        "level": 1.84
+      },
+      {
+        "day": 12,
+        "rain": 6,
+        "level": 1.91
+      },
+      {
+        "day": 13,
+        "rain": 0,
+        "level": 1.85
+      },
+      {
+        "day": 14,
+        "rain": 0,
+        "level": 1.79
+      },
+      {
+        "day": 15,
+        "rain": 0,
+        "level": 1.73
+      },
+      {
+        "day": 16,
+        "rain": 0,
+        "level": 1.68
+      },
+      {
+        "day": 17,
+        "rain": 0,
+        "level": 1.63
+      },
+      {
+        "day": 18,
+        "rain": 31,
+        "level": 2.27
+      },
+      {
+        "day": 19,
+        "rain": 22,
+        "level": 2.67
+      },
+      {
+        "day": 20,
+        "rain": 4,
+        "level": 2.64
+      },
+      {
+        "day": 21,
+        "rain": 0,
+        "level": 2.52
+      },
+      {
+        "day": 22,
+        "rain": 0,
+        "level": 2.42
+      },
+      {
+        "day": 23,
+        "rain": 0,
+        "level": 2.32
+      },
+      {
+        "day": 24,
+        "rain": 0,
+        "level": 2.22
+      },
+      {
+        "day": 25,
+        "rain": 0,
+        "level": 2.14
+      },
+      {
+        "day": 26,
+        "rain": 12,
+        "level": 2.32
+      },
+      {
+        "day": 27,
+        "rain": 0,
+        "level": 2.23
+      },
+      {
+        "day": 28,
+        "rain": 0,
+        "level": 2.14
+      },
+      {
+        "day": 29,
+        "rain": 1,
+        "level": 2.09
+      },
+      {
+        "day": 30,
+        "rain": 0,
+        "level": 2.01
+      }
+    ]
+  },
+  "spacing": 8,
+  "vconcat": [
+    {
+      "width": 520,
+      "height": 110,
+      "title": {
+        "text": "Rainfall (mm)",
+        "fontSize": 11,
+        "anchor": "start",
+        "fontWeight": "normal"
+      },
+      "mark": {
+        "type": "bar",
+        "color": "#0EA5E9"
+      },
+      "encoding": {
+        "x": {
+          "field": "day",
+          "type": "ordinal",
+          "axis": null
+        },
+        "y": {
+          "field": "rain",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "tickCount": 3
+          }
+        }
+      }
+    },
+    {
+      "width": 520,
+      "height": 150,
+      "title": {
+        "text": "River level (m)",
+        "fontSize": 11,
+        "anchor": "start",
+        "fontWeight": "normal"
+      },
+      "mark": {
+        "type": "line",
+        "color": "#0D9488",
+        "strokeWidth": 2.5,
+        "interpolate": "monotone",
+        "point": {
+          "color": "#0D9488",
+          "size": 20
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "day",
+          "type": "ordinal",
+          "title": "Day of April",
+          "axis": {
+            "labelAngle": 0,
+            "values": [
+              1,
+              5,
+              10,
+              15,
+              20,
+              25,
+              30
+            ]
+          }
+        },
+        "y": {
+          "field": "level",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "zero": false
+          }
+        }
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "x": "shared"
+    }
+  }
+}

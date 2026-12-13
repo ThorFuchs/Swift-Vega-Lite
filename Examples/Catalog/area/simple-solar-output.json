@@ -1,0 +1,87 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Rooftop solar output on a sunny day",
+  "data": {
+    "values": [
+      {
+        "hour": 6,
+        "output": 0
+      },
+      {
+        "hour": 7,
+        "output": 1
+      },
+      {
+        "hour": 8,
+        "output": 2
+      },
+      {
+        "hour": 9,
+        "output": 2.9
+      },
+      {
+        "hour": 10,
+        "output": 3.6
+      },
+      {
+        "hour": 11,
+        "output": 4.1
+      },
+      {
+        "hour": 12,
+        "output": 4.5
+      },
+      {
+        "hour": 13,
+        "output": 4.6
+      },
+      {
+        "hour": 14,
+        "output": 4.5
+      },
+      {
+        "hour": 15,
+        "output": 4.1
+      },
+      {
+        "hour": 16,
+        "output": 3.6
+      },
+      {
+        "hour": 17,
+        "output": 2.9
+      },
+      {
+        "hour": 18,
+        "output": 2
+      },
+      {
+        "hour": 19,
+        "output": 1
+      },
+      {
+        "hour": 20,
+        "output": 0
+      }
+    ]
+  },
+  "mark": "area",
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "quantitative",
+      "title": "Hour of day",
+      "scale": {
+        "domain": [
+          6,
+          20
+        ]
+      }
+    },
+    "y": {
+      "field": "output",
+      "type": "quantitative",
+      "title": "Output (kW)"
+    }
+  }
+}

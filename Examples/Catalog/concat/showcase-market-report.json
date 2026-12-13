@@ -1,0 +1,606 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Makers' market, spring season 2026",
+    "subtitle": "Twenty-six Saturdays on Brookvale square"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    },
+    "concat": {
+      "spacing": 28
+    }
+  },
+  "vconcat": [
+    {
+      "hconcat": [
+        {
+          "width": 190,
+          "height": 70,
+          "data": {
+            "values": [
+              {
+                "kpi": "Visitors",
+                "value": "48,900",
+                "change": "▲ 14% on spring 2025"
+              }
+            ]
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "opacity": 0.7,
+                "x": 0,
+                "y": 0
+              },
+              "encoding": {
+                "text": {
+                  "field": "kpi"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#6366F1",
+                "x": 0,
+                "y": 16
+              },
+              "encoding": {
+                "text": {
+                  "field": "value"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "x": 0,
+                "y": 54
+              },
+              "encoding": {
+                "text": {
+                  "field": "change"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 190,
+          "height": 70,
+          "data": {
+            "values": [
+              {
+                "kpi": "Stall sales",
+                "value": "62.1k",
+                "change": "▲ 9% on spring 2025"
+              }
+            ]
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "opacity": 0.7,
+                "x": 0,
+                "y": 0
+              },
+              "encoding": {
+                "text": {
+                  "field": "kpi"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#0D9488",
+                "x": 0,
+                "y": 16
+              },
+              "encoding": {
+                "text": {
+                  "field": "value"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "x": 0,
+                "y": 54
+              },
+              "encoding": {
+                "text": {
+                  "field": "change"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 190,
+          "height": 70,
+          "data": {
+            "values": [
+              {
+                "kpi": "Stallholders",
+                "value": "87",
+                "change": "▲ 12 new this season"
+              }
+            ]
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "opacity": 0.7,
+                "x": 0,
+                "y": 0
+              },
+              "encoding": {
+                "text": {
+                  "field": "kpi"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 30,
+                "fontWeight": "bold",
+                "color": "#F97362",
+                "x": 0,
+                "y": 16
+              },
+              "encoding": {
+                "text": {
+                  "field": "value"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "fontSize": 11,
+                "x": 0,
+                "y": 54
+              },
+              "encoding": {
+                "text": {
+                  "field": "change"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "hconcat": [
+        {
+          "width": 220,
+          "height": 180,
+          "title": {
+            "text": "Sales by category (k)",
+            "fontSize": 13
+          },
+          "data": {
+            "values": [
+              {
+                "category": "Ceramics",
+                "sales": 18.4
+              },
+              {
+                "category": "Bread and cakes",
+                "sales": 15.1
+              },
+              {
+                "category": "Woodwork",
+                "sales": 11.8
+              },
+              {
+                "category": "Textiles",
+                "sales": 9.6
+              },
+              {
+                "category": "Plants",
+                "sales": 7.2
+              }
+            ]
+          },
+          "encoding": {
+            "theta": {
+              "field": "sales",
+              "type": "quantitative",
+              "stack": true
+            },
+            "color": {
+              "field": "category",
+              "type": "nominal",
+              "title": null,
+              "sort": null,
+              "legend": {
+                "orient": "right"
+              }
+            }
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "arc",
+                "innerRadius": 52,
+                "outerRadius": 86,
+                "padAngle": 0.02,
+                "cornerRadius": 3
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "radius": 102,
+                "fontSize": 11
+              },
+              "encoding": {
+                "text": {
+                  "field": "sales",
+                  "type": "quantitative",
+                  "format": ".1f"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 220,
+          "height": 180,
+          "title": {
+            "text": "Average spend per visit",
+            "fontSize": 13
+          },
+          "data": {
+            "values": [
+              {
+                "group": "Families",
+                "spend": 31
+              },
+              {
+                "group": "Couples",
+                "spend": 27
+              },
+              {
+                "group": "Solo",
+                "spend": 14
+              },
+              {
+                "group": "Groups",
+                "spend": 42
+              }
+            ]
+          },
+          "encoding": {
+            "y": {
+              "field": "group",
+              "type": "nominal",
+              "sort": {
+                "op": "sum",
+                "field": "spend",
+                "order": "descending"
+              },
+              "title": null,
+              "axis": {
+                "domain": false,
+                "ticks": false
+              }
+            },
+            "x": {
+              "field": "spend",
+              "type": "quantitative",
+              "title": null,
+              "axis": null
+            }
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "bar",
+                "color": "#F59E0B",
+                "cornerRadiusEnd": 4,
+                "height": {
+                  "band": 0.6
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "dx": 5,
+                "fontSize": 11,
+                "fontWeight": "bold"
+              },
+              "encoding": {
+                "text": {
+                  "field": "spend",
+                  "type": "quantitative",
+                  "format": "$.0f"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "resolve": {
+        "scale": {
+          "color": "independent"
+        }
+      }
+    },
+    {
+      "width": 640,
+      "height": 150,
+      "title": {
+        "text": "Visitors per Saturday",
+        "fontSize": 13
+      },
+      "data": {
+        "values": [
+          {
+            "week": 1,
+            "visitors": 1562
+          },
+          {
+            "week": 2,
+            "visitors": 1706
+          },
+          {
+            "week": 3,
+            "visitors": 1755
+          },
+          {
+            "week": 4,
+            "visitors": 1581
+          },
+          {
+            "week": 5,
+            "visitors": 1859
+          },
+          {
+            "week": 6,
+            "visitors": 1729
+          },
+          {
+            "week": 7,
+            "visitors": 1838
+          },
+          {
+            "week": 8,
+            "visitors": 1844
+          },
+          {
+            "week": 9,
+            "visitors": 1660
+          },
+          {
+            "week": 10,
+            "visitors": 1727
+          },
+          {
+            "week": 11,
+            "visitors": 1677
+          },
+          {
+            "week": 12,
+            "visitors": 1802
+          },
+          {
+            "week": 13,
+            "visitors": 1693
+          },
+          {
+            "week": 14,
+            "visitors": 1920
+          },
+          {
+            "week": 15,
+            "visitors": 1803
+          },
+          {
+            "week": 16,
+            "visitors": 1768
+          },
+          {
+            "week": 17,
+            "visitors": 1951
+          },
+          {
+            "week": 18,
+            "visitors": 2013
+          },
+          {
+            "week": 19,
+            "visitors": 2054
+          },
+          {
+            "week": 20,
+            "visitors": 2081
+          },
+          {
+            "week": 21,
+            "visitors": 2408
+          },
+          {
+            "week": 22,
+            "visitors": 2389
+          },
+          {
+            "week": 23,
+            "visitors": 2665
+          },
+          {
+            "week": 24,
+            "visitors": 2713
+          },
+          {
+            "week": 25,
+            "visitors": 2565
+          },
+          {
+            "week": 26,
+            "visitors": 2717
+          }
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "week",
+          "type": "quantitative",
+          "title": "Market day",
+          "scale": {
+            "domain": [
+              1,
+              26
+            ],
+            "nice": false
+          }
+        },
+        "y": {
+          "field": "visitors",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "tickCount": 4
+          }
+        }
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "area",
+            "interpolate": "monotone",
+            "line": {
+              "color": "#6366F1",
+              "strokeWidth": 2
+            },
+            "color": {
+              "gradient": "linear",
+              "x1": 1,
+              "y1": 1,
+              "x2": 1,
+              "y2": 0,
+              "stops": [
+                {
+                  "offset": 0,
+                  "color": "rgba(99, 102, 241, 0.02)"
+                },
+                {
+                  "offset": 1,
+                  "color": "rgba(99, 102, 241, 0.35)"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              4,
+              4
+            ]
+          },
+          "encoding": {
+            "x": null,
+            "y": {
+              "aggregate": "mean",
+              "field": "visitors",
+              "type": "quantitative"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

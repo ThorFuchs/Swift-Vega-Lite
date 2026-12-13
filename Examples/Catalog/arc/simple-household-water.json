@@ -1,0 +1,41 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Where household water goes",
+  "data": {
+    "values": [
+      {
+        "use": "Shower",
+        "litres": 34
+      },
+      {
+        "use": "Toilet",
+        "litres": 24
+      },
+      {
+        "use": "Laundry",
+        "litres": 16
+      },
+      {
+        "use": "Kitchen",
+        "litres": 14
+      },
+      {
+        "use": "Garden",
+        "litres": 12
+      }
+    ]
+  },
+  "mark": "arc",
+  "encoding": {
+    "theta": {
+      "field": "litres",
+      "type": "quantitative"
+    },
+    "color": {
+      "field": "use",
+      "type": "nominal",
+      "title": "Use",
+      "sort": null
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Speed and effort on the Ridge 60 course",
+    "subtitle": "Trail width shows heart rate"
+  },
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "rider": "Mara",
+        "km": 0,
+        "speed": 29.3,
+        "heartRate": 127
+      },
+      {
+        "rider": "Mara",
+        "km": 3,
+        "speed": 29.5,
+        "heartRate": 126
+      },
+      {
+        "rider": "Mara",
+        "km": 6,
+        "speed": 27.9,
+        "heartRate": 128
+      },
+      {
+        "rider": "Mara",
+        "km": 9,
+        "speed": 28.1,
+        "heartRate": 126
+      },
+      {
+        "rider": "Mara",
+        "km": 12,
+        "speed": 28.5,
+        "heartRate": 126
+      },
+      {
+        "rider": "Mara",
+        "km": 15,
+        "speed": 28,
+        "heartRate": 131
+      },
+      {
+        "rider": "Mara",
+        "km": 18,
+        "speed": 26.4,
+        "heartRate": 141
+      },
+      {
+        "rider": "Mara",
+        "km": 21,
+        "speed": 21.4,
+        "heartRate": 153
+      },
+      {
+        "rider": "Mara",
+        "km": 24,
+        "speed": 18,
+        "heartRate": 167
+      },
+      {
+        "rider": "Mara",
+        "km": 27,
+        "speed": 20.2,
+        "heartRate": 155
+      },
+      {
+        "rider": "Mara",
+        "km": 30,
+        "speed": 25.6,
+        "heartRate": 142
+      },
+      {
+        "rider": "Mara",
+        "km": 33,
+        "speed": 27,
+        "heartRate": 138
+      },
+      {
+        "rider": "Mara",
+        "km": 36,
+        "speed": 28.7,
+        "heartRate": 130
+      },
+      {
+        "rider": "Mara",
+        "km": 39,
+        "speed": 27.5,
+        "heartRate": 132
+      },
+      {
+        "rider": "Mara",
+        "km": 42,
+        "speed": 24.3,
+        "heartRate": 144
+      },
+      {
+        "rider": "Mara",
+        "km": 45,
+        "speed": 20,
+        "heartRate": 156
+      },
+      {
+        "rider": "Mara",
+        "km": 48,
+        "speed": 24.7,
+        "heartRate": 146
+      },
+      {
+        "rider": "Mara",
+        "km": 51,
+        "speed": 26.9,
+        "heartRate": 134
+      },
+      {
+        "rider": "Mara",
+        "km": 54,
+        "speed": 29.7,
+        "heartRate": 126
+      },
+      {
+        "rider": "Mara",
+        "km": 57,
+        "speed": 28.9,
+        "heartRate": 127
+      },
+      {
+        "rider": "Mara",
+        "km": 60,
+        "speed": 29.2,
+        "heartRate": 127
+      },
+      {
+        "rider": "Teo",
+        "km": 0,
+        "speed": 28.1,
+        "heartRate": 131
+      },
+      {
+        "rider": "Teo",
+        "km": 3,
+        "speed": 27.5,
+        "heartRate": 133
+      },
+      {
+        "rider": "Teo",
+        "km": 6,
+        "speed": 27.6,
+        "heartRate": 132
+      },
+      {
+        "rider": "Teo",
+        "km": 9,
+        "speed": 27.2,
+        "heartRate": 126
+      },
+      {
+        "rider": "Teo",
+        "km": 12,
+        "speed": 25.3,
+        "heartRate": 133
+      },
+      {
+        "rider": "Teo",
+        "km": 15,
+        "speed": 25.6,
+        "heartRate": 138
+      },
+      {
+        "rider": "Teo",
+        "km": 18,
+        "speed": 22.3,
+        "heartRate": 146
+      },
+      {
+        "rider": "Teo",
+        "km": 21,
+        "speed": 18,
+        "heartRate": 162
+      },
+      {
+        "rider": "Teo",
+        "km": 24,
+        "speed": 15.6,
+        "heartRate": 172
+      },
+      {
+        "rider": "Teo",
+        "km": 27,
+        "speed": 16.1,
+        "heartRate": 165
+      },
+      {
+        "rider": "Teo",
+        "km": 30,
+        "speed": 21.6,
+        "heartRate": 149
+      },
+      {
+        "rider": "Teo",
+        "km": 33,
+        "speed": 25.1,
+        "heartRate": 144
+      },
+      {
+        "rider": "Teo",
+        "km": 36,
+        "speed": 24.6,
+        "heartRate": 137
+      },
+      {
+        "rider": "Teo",
+        "km": 39,
+        "speed": 26.2,
+        "heartRate": 136
+      },
+      {
+        "rider": "Teo",
+        "km": 42,
+        "speed": 21.1,
+        "heartRate": 160
+      },
+      {
+        "rider": "Teo",
+        "km": 45,
+        "speed": 17.4,
+        "heartRate": 169
+      },
+      {
+        "rider": "Teo",
+        "km": 48,
+        "speed": 20.2,
+        "heartRate": 157
+      },
+      {
+        "rider": "Teo",
+        "km": 51,
+        "speed": 24.8,
+        "heartRate": 147
+      },
+      {
+        "rider": "Teo",
+        "km": 54,
+        "speed": 24.7,
+        "heartRate": 149
+      },
+      {
+        "rider": "Teo",
+        "km": 57,
+        "speed": 24.3,
+        "heartRate": 144
+      },
+      {
+        "rider": "Teo",
+        "km": 60,
+        "speed": 24.6,
+        "heartRate": 144
+      }
+    ]
+  },
+  "mark": {
+    "type": "trail",
+    "opacity": 0.85
+  },
+  "encoding": {
+    "x": {
+      "field": "km",
+      "type": "quantitative",
+      "title": "Distance (km)",
+      "scale": {
+        "domain": [
+          0,
+          60
+        ]
+      }
+    },
+    "y": {
+      "field": "speed",
+      "type": "quantitative",
+      "title": "Speed (km/h)",
+      "scale": {
+        "zero": false
+      }
+    },
+    "size": {
+      "field": "heartRate",
+      "type": "quantitative",
+      "title": "Heart rate (bpm)",
+      "scale": {
+        "range": [
+          1,
+          12
+        ],
+        "zero": false
+      }
+    },
+    "color": {
+      "field": "rider",
+      "type": "nominal",
+      "title": "Rider"
+    }
+  }
+}

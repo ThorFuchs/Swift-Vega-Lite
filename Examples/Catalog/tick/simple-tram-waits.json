@@ -1,0 +1,61 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Minutes waited for the tram",
+  "data": {
+    "values": [
+      {
+        "minutes": 3
+      },
+      {
+        "minutes": 5
+      },
+      {
+        "minutes": 2
+      },
+      {
+        "minutes": 7
+      },
+      {
+        "minutes": 4
+      },
+      {
+        "minutes": 4
+      },
+      {
+        "minutes": 6
+      },
+      {
+        "minutes": 9
+      },
+      {
+        "minutes": 1
+      },
+      {
+        "minutes": 5
+      },
+      {
+        "minutes": 3
+      },
+      {
+        "minutes": 8
+      },
+      {
+        "minutes": 4
+      },
+      {
+        "minutes": 6
+      },
+      {
+        "minutes": 12
+      }
+    ]
+  },
+  "mark": "tick",
+  "encoding": {
+    "x": {
+      "field": "minutes",
+      "type": "quantitative",
+      "title": "Minutes"
+    }
+  }
+}

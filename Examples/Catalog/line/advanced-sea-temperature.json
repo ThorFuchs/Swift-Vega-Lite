@@ -1,0 +1,228 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Average sea temperature at three harbours",
+    "subtitle": "Monthly means, °C"
+  },
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "month": "Jan",
+        "harbour": "North Quay",
+        "temperature": 7.1
+      },
+      {
+        "month": "Feb",
+        "harbour": "North Quay",
+        "temperature": 6.6
+      },
+      {
+        "month": "Mar",
+        "harbour": "North Quay",
+        "temperature": 7
+      },
+      {
+        "month": "Apr",
+        "harbour": "North Quay",
+        "temperature": 8.4
+      },
+      {
+        "month": "May",
+        "harbour": "North Quay",
+        "temperature": 10.6
+      },
+      {
+        "month": "Jun",
+        "harbour": "North Quay",
+        "temperature": 13.2
+      },
+      {
+        "month": "Jul",
+        "harbour": "North Quay",
+        "temperature": 15.4
+      },
+      {
+        "month": "Aug",
+        "harbour": "North Quay",
+        "temperature": 16.1
+      },
+      {
+        "month": "Sep",
+        "harbour": "North Quay",
+        "temperature": 14.8
+      },
+      {
+        "month": "Oct",
+        "harbour": "North Quay",
+        "temperature": 12.5
+      },
+      {
+        "month": "Nov",
+        "harbour": "North Quay",
+        "temperature": 10
+      },
+      {
+        "month": "Dec",
+        "harbour": "North Quay",
+        "temperature": 8.2
+      },
+      {
+        "month": "Jan",
+        "harbour": "Saltmarsh",
+        "temperature": 8
+      },
+      {
+        "month": "Feb",
+        "harbour": "Saltmarsh",
+        "temperature": 7.6
+      },
+      {
+        "month": "Mar",
+        "harbour": "Saltmarsh",
+        "temperature": 8.1
+      },
+      {
+        "month": "Apr",
+        "harbour": "Saltmarsh",
+        "temperature": 9.6
+      },
+      {
+        "month": "May",
+        "harbour": "Saltmarsh",
+        "temperature": 11.9
+      },
+      {
+        "month": "Jun",
+        "harbour": "Saltmarsh",
+        "temperature": 14.6
+      },
+      {
+        "month": "Jul",
+        "harbour": "Saltmarsh",
+        "temperature": 17
+      },
+      {
+        "month": "Aug",
+        "harbour": "Saltmarsh",
+        "temperature": 17.6
+      },
+      {
+        "month": "Sep",
+        "harbour": "Saltmarsh",
+        "temperature": 16.2
+      },
+      {
+        "month": "Oct",
+        "harbour": "Saltmarsh",
+        "temperature": 13.8
+      },
+      {
+        "month": "Nov",
+        "harbour": "Saltmarsh",
+        "temperature": 11.2
+      },
+      {
+        "month": "Dec",
+        "harbour": "Saltmarsh",
+        "temperature": 9.2
+      },
+      {
+        "month": "Jan",
+        "harbour": "Cape Lantern",
+        "temperature": 10.2
+      },
+      {
+        "month": "Feb",
+        "harbour": "Cape Lantern",
+        "temperature": 9.8
+      },
+      {
+        "month": "Mar",
+        "harbour": "Cape Lantern",
+        "temperature": 10.3
+      },
+      {
+        "month": "Apr",
+        "harbour": "Cape Lantern",
+        "temperature": 11.4
+      },
+      {
+        "month": "May",
+        "harbour": "Cape Lantern",
+        "temperature": 13.4
+      },
+      {
+        "month": "Jun",
+        "harbour": "Cape Lantern",
+        "temperature": 15.9
+      },
+      {
+        "month": "Jul",
+        "harbour": "Cape Lantern",
+        "temperature": 18.3
+      },
+      {
+        "month": "Aug",
+        "harbour": "Cape Lantern",
+        "temperature": 19.2
+      },
+      {
+        "month": "Sep",
+        "harbour": "Cape Lantern",
+        "temperature": 18.1
+      },
+      {
+        "month": "Oct",
+        "harbour": "Cape Lantern",
+        "temperature": 15.9
+      },
+      {
+        "month": "Nov",
+        "harbour": "Cape Lantern",
+        "temperature": 13.4
+      },
+      {
+        "month": "Dec",
+        "harbour": "Cape Lantern",
+        "temperature": 11.4
+      }
+    ]
+  },
+  "mark": {
+    "type": "line",
+    "point": true,
+    "interpolate": "monotone",
+    "strokeWidth": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "ordinal",
+      "sort": null,
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "temperature",
+      "type": "quantitative",
+      "title": "Temperature (°C)",
+      "scale": {
+        "zero": false
+      }
+    },
+    "color": {
+      "field": "harbour",
+      "type": "nominal",
+      "title": "Harbour",
+      "sort": [
+        "Cape Lantern",
+        "Saltmarsh",
+        "North Quay"
+      ]
+    }
+  }
+}

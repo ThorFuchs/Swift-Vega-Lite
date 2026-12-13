@@ -1,0 +1,132 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Climate of Port Alder",
+    "subtitle": "Monthly rainfall and mean temperature, 1991–2020 normals"
+  },
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "month": "Jan",
+        "rain": 92,
+        "temp": 5.2
+      },
+      {
+        "month": "Feb",
+        "rain": 71,
+        "temp": 5.8
+      },
+      {
+        "month": "Mar",
+        "rain": 64,
+        "temp": 8.1
+      },
+      {
+        "month": "Apr",
+        "rain": 48,
+        "temp": 10.9
+      },
+      {
+        "month": "May",
+        "rain": 41,
+        "temp": 14.2
+      },
+      {
+        "month": "Jun",
+        "rain": 35,
+        "temp": 17.3
+      },
+      {
+        "month": "Jul",
+        "rain": 28,
+        "temp": 19.6
+      },
+      {
+        "month": "Aug",
+        "rain": 39,
+        "temp": 19.4
+      },
+      {
+        "month": "Sep",
+        "rain": 55,
+        "temp": 16.6
+      },
+      {
+        "month": "Oct",
+        "rain": 84,
+        "temp": 12.8
+      },
+      {
+        "month": "Nov",
+        "rain": 101,
+        "temp": 8.7
+      },
+      {
+        "month": "Dec",
+        "rain": 98,
+        "temp": 6.1
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "ordinal",
+      "sort": null,
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#0EA5E9",
+        "opacity": 0.7,
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "rain",
+          "type": "quantitative",
+          "title": "Rainfall (mm)",
+          "axis": {
+            "titleColor": "#0EA5E9"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#F97362",
+        "strokeWidth": 3,
+        "interpolate": "monotone",
+        "point": {
+          "color": "#F97362",
+          "size": 40
+        }
+      },
+      "encoding": {
+        "y": {
+          "field": "temp",
+          "type": "quantitative",
+          "title": "Temperature (°C)",
+          "axis": {
+            "orient": "right",
+            "titleColor": "#F97362"
+          }
+        }
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "independent"
+    }
+  }
+}

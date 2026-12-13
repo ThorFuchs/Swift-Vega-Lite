@@ -1,0 +1,45 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Weekly practice hours in the school band",
+  "data": {
+    "values": [
+      {
+        "instrument": "Trumpet",
+        "hours": 5.5
+      },
+      {
+        "instrument": "Clarinet",
+        "hours": 6.5
+      },
+      {
+        "instrument": "Drums",
+        "hours": 8
+      },
+      {
+        "instrument": "Flute",
+        "hours": 4
+      },
+      {
+        "instrument": "Trombone",
+        "hours": 3.5
+      }
+    ]
+  },
+  "mark": {
+    "type": "circle",
+    "size": 120
+  },
+  "encoding": {
+    "y": {
+      "field": "instrument",
+      "type": "nominal",
+      "title": null,
+      "sort": "-x"
+    },
+    "x": {
+      "field": "hours",
+      "type": "quantitative",
+      "title": "Hours per week"
+    }
+  }
+}

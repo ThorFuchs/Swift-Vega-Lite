@@ -1,0 +1,274 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Rooftop solar across the Marrow Isles",
+    "subtitle": "Share of homes with solar panels, by district"
+  },
+  "width": 380,
+  "height": 380,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle",
+      "orient": "bottom",
+      "gradientLength": 220,
+      "gradientThickness": 10,
+      "titleOrient": "left"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "code": "NH",
+        "name": "North Holm",
+        "col": 2,
+        "row": 0,
+        "solar": 34
+      },
+      {
+        "code": "GR",
+        "name": "Greyrock",
+        "col": 3,
+        "row": 0,
+        "solar": 22
+      },
+      {
+        "code": "WB",
+        "name": "West Bay",
+        "col": 0,
+        "row": 1,
+        "solar": 41
+      },
+      {
+        "code": "FA",
+        "name": "Fairhaven",
+        "col": 1,
+        "row": 1,
+        "solar": 48
+      },
+      {
+        "code": "MI",
+        "name": "Mill Isle",
+        "col": 2,
+        "row": 1,
+        "solar": 29
+      },
+      {
+        "code": "EP",
+        "name": "East Point",
+        "col": 3,
+        "row": 1,
+        "solar": 37
+      },
+      {
+        "code": "SA",
+        "name": "Saltings",
+        "col": 0,
+        "row": 2,
+        "solar": 19
+      },
+      {
+        "code": "OH",
+        "name": "Old Harbour",
+        "col": 1,
+        "row": 2,
+        "solar": 52
+      },
+      {
+        "code": "KE",
+        "name": "Kestrel",
+        "col": 2,
+        "row": 2,
+        "solar": 44
+      },
+      {
+        "code": "LU",
+        "name": "Lundy Moor",
+        "col": 3,
+        "row": 2,
+        "solar": 15
+      },
+      {
+        "code": "BR",
+        "name": "Bramble",
+        "col": 4,
+        "row": 2,
+        "solar": 26
+      },
+      {
+        "code": "CO",
+        "name": "Coldwater",
+        "col": 1,
+        "row": 3,
+        "solar": 31
+      },
+      {
+        "code": "SP",
+        "name": "Spinney",
+        "col": 2,
+        "row": 3,
+        "solar": 39
+      },
+      {
+        "code": "TH",
+        "name": "Thornby",
+        "col": 3,
+        "row": 3,
+        "solar": 12
+      },
+      {
+        "code": "SK",
+        "name": "Skerry",
+        "col": 2,
+        "row": 4,
+        "solar": 8
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "col",
+      "type": "ordinal",
+      "axis": null,
+      "scale": {
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "y": {
+      "field": "row",
+      "type": "ordinal",
+      "axis": null,
+      "scale": {
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "square",
+        "size": 4200,
+        "opacity": 1,
+        "cornerRadius": 6
+      },
+      "encoding": {
+        "color": {
+          "field": "solar",
+          "type": "quantitative",
+          "title": "Homes with solar (%)",
+          "scale": {
+            "domain": [
+              0,
+              60
+            ],
+            "range": [
+              "#E0E7FF",
+              "#818CF8",
+              "#3730A3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 15,
+        "fontWeight": "bold",
+        "dy": -7
+      },
+      "encoding": {
+        "text": {
+          "field": "code"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.solar > 28",
+            "value": "#FFFFFF"
+          },
+          "value": "#1E1B4B"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "dy": 10
+      },
+      "encoding": {
+        "text": {
+          "field": "solar",
+          "type": "quantitative",
+          "format": ".0f"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.solar > 28",
+            "value": "#FFFFFF"
+          },
+          "value": "#1E1B4B"
+        }
+      }
+    }
+  ]
+}

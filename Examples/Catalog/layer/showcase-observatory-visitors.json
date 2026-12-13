@@ -1,0 +1,453 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Night tours lifted the autumn season",
+    "subtitle": "Weekly visitors to the Hollow Hill observatory, 2026, with a five-week moving average"
+  },
+  "width": 580,
+  "height": 300,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "start": 36,
+            "end": 48,
+            "label": "Night tours"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rect",
+            "color": "#8B5CF6",
+            "opacity": 0.1
+          },
+          "encoding": {
+            "x": {
+              "field": "start",
+              "type": "quantitative"
+            },
+            "x2": {
+              "field": "end"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "baseline": "top",
+            "dy": 6,
+            "fontSize": 11,
+            "fontWeight": "bold",
+            "color": "#8B5CF6"
+          },
+          "encoding": {
+            "x": {
+              "datum": 42
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "week": 14,
+            "label": "Dome reopens"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              4,
+              4
+            ]
+          },
+          "encoding": {
+            "x": {
+              "field": "week",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 5,
+            "dy": 6,
+            "fontSize": 11,
+            "fontStyle": "italic"
+          },
+          "encoding": {
+            "x": {
+              "field": "week",
+              "type": "quantitative"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "week": 1,
+            "visitors": 1419
+          },
+          {
+            "week": 2,
+            "visitors": 1336
+          },
+          {
+            "week": 3,
+            "visitors": 1232
+          },
+          {
+            "week": 4,
+            "visitors": 1228
+          },
+          {
+            "week": 5,
+            "visitors": 1433
+          },
+          {
+            "week": 6,
+            "visitors": 1319
+          },
+          {
+            "week": 7,
+            "visitors": 1356
+          },
+          {
+            "week": 8,
+            "visitors": 1233
+          },
+          {
+            "week": 9,
+            "visitors": 1149
+          },
+          {
+            "week": 10,
+            "visitors": 1168
+          },
+          {
+            "week": 11,
+            "visitors": 1101
+          },
+          {
+            "week": 12,
+            "visitors": 1037
+          },
+          {
+            "week": 13,
+            "visitors": 1147
+          },
+          {
+            "week": 14,
+            "visitors": 1400
+          },
+          {
+            "week": 15,
+            "visitors": 1428
+          },
+          {
+            "week": 16,
+            "visitors": 1348
+          },
+          {
+            "week": 17,
+            "visitors": 1215
+          },
+          {
+            "week": 18,
+            "visitors": 882
+          },
+          {
+            "week": 19,
+            "visitors": 961
+          },
+          {
+            "week": 20,
+            "visitors": 908
+          },
+          {
+            "week": 21,
+            "visitors": 1047
+          },
+          {
+            "week": 22,
+            "visitors": 774
+          },
+          {
+            "week": 23,
+            "visitors": 717
+          },
+          {
+            "week": 24,
+            "visitors": 901
+          },
+          {
+            "week": 25,
+            "visitors": 752
+          },
+          {
+            "week": 26,
+            "visitors": 736
+          },
+          {
+            "week": 27,
+            "visitors": 1013
+          },
+          {
+            "week": 28,
+            "visitors": 854
+          },
+          {
+            "week": 29,
+            "visitors": 769
+          },
+          {
+            "week": 30,
+            "visitors": 762
+          },
+          {
+            "week": 31,
+            "visitors": 839
+          },
+          {
+            "week": 32,
+            "visitors": 865
+          },
+          {
+            "week": 33,
+            "visitors": 801
+          },
+          {
+            "week": 34,
+            "visitors": 1058
+          },
+          {
+            "week": 35,
+            "visitors": 1023
+          },
+          {
+            "week": 36,
+            "visitors": 1059
+          },
+          {
+            "week": 37,
+            "visitors": 1295
+          },
+          {
+            "week": 38,
+            "visitors": 1374
+          },
+          {
+            "week": 39,
+            "visitors": 1570
+          },
+          {
+            "week": 40,
+            "visitors": 1813
+          },
+          {
+            "week": 41,
+            "visitors": 1931
+          },
+          {
+            "week": 42,
+            "visitors": 1993
+          },
+          {
+            "week": 43,
+            "visitors": 1983
+          },
+          {
+            "week": 44,
+            "visitors": 1990
+          },
+          {
+            "week": 45,
+            "visitors": 1974
+          },
+          {
+            "week": 46,
+            "visitors": 1748
+          },
+          {
+            "week": 47,
+            "visitors": 1706
+          },
+          {
+            "week": 48,
+            "visitors": 1834
+          },
+          {
+            "week": 49,
+            "visitors": 1806
+          },
+          {
+            "week": 50,
+            "visitors": 1645
+          },
+          {
+            "week": 51,
+            "visitors": 1893
+          },
+          {
+            "week": 52,
+            "visitors": 1799
+          }
+        ]
+      },
+      "transform": [
+        {
+          "window": [
+            {
+              "op": "mean",
+              "field": "visitors",
+              "as": "average"
+            }
+          ],
+          "frame": [
+            -2,
+            2
+          ],
+          "sort": [
+            {
+              "field": "week"
+            }
+          ]
+        }
+      ],
+      "encoding": {
+        "x": {
+          "field": "week",
+          "type": "quantitative",
+          "title": "Week",
+          "scale": {
+            "domain": [
+              1,
+              52
+            ],
+            "nice": false
+          }
+        }
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "circle",
+            "color": "#6366F1",
+            "opacity": 0.35,
+            "size": 30
+          },
+          "encoding": {
+            "y": {
+              "field": "visitors",
+              "type": "quantitative",
+              "title": "Visitors per week",
+              "scale": {
+                "domain": [
+                  0,
+                  2400
+                ]
+              }
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#6366F1",
+            "strokeWidth": 3,
+            "interpolate": "monotone"
+          },
+          "encoding": {
+            "y": {
+              "field": "average",
+              "type": "quantitative"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

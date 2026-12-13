@@ -1,0 +1,231 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "The new tram line cut most commutes",
+    "subtitle": "Median door-to-door commute to the city centre, minutes"
+  },
+  "width": 480,
+  "height": 280,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisY": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 12
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "district": "Riverside",
+        "before": 48,
+        "after": 31,
+        "saving": 17
+      },
+      {
+        "district": "Old town",
+        "before": 35,
+        "after": 27,
+        "saving": 8
+      },
+      {
+        "district": "Hillcrest",
+        "before": 52,
+        "after": 44,
+        "saving": 8
+      },
+      {
+        "district": "Harbourside",
+        "before": 41,
+        "after": 26,
+        "saving": 15
+      },
+      {
+        "district": "Elm park",
+        "before": 38,
+        "after": 36,
+        "saving": 2
+      },
+      {
+        "district": "Northgate",
+        "before": 57,
+        "after": 39,
+        "saving": 18
+      },
+      {
+        "district": "Southfield",
+        "before": 44,
+        "after": 41,
+        "saving": 3
+      },
+      {
+        "district": "Mill quarter",
+        "before": 46,
+        "after": 29,
+        "saving": 17
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "district",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "saving",
+        "order": "descending"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8",
+        "strokeWidth": 3,
+        "opacity": 0.6
+      },
+      "encoding": {
+        "x": {
+          "field": "after",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              20,
+              60
+            ]
+          }
+        },
+        "x2": {
+          "field": "before"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "fold": [
+            "before",
+            "after"
+          ],
+          "as": [
+            "when",
+            "minutes"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 130,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "minutes",
+          "type": "quantitative",
+          "title": "Minutes",
+          "scale": {
+            "domain": [
+              20,
+              60
+            ]
+          }
+        },
+        "color": {
+          "field": "when",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "before",
+              "after"
+            ],
+            "range": [
+              "#F97362",
+              "#0D9488"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "labelExpr": "datum.label == 'before' ? 'Before the tram (2025)' : 'With the tram (2026)'"
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "calculate": "datum.saving > 0 ? '−' + datum.saving + ' min' : 'no change'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 12,
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "before",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}

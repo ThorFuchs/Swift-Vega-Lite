@@ -1,0 +1,151 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Reaction rate with two catalysts",
+    "subtitle": "Mean of three runs ± instrument uncertainty"
+  },
+  "width": 440,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "catalyst": "Copper mesh",
+        "temp": 20,
+        "rate": 1.58,
+        "error": 0.17
+      },
+      {
+        "catalyst": "Copper mesh",
+        "temp": 30,
+        "rate": 2.06,
+        "error": 0.23
+      },
+      {
+        "catalyst": "Copper mesh",
+        "temp": 40,
+        "rate": 2.82,
+        "error": 0.25
+      },
+      {
+        "catalyst": "Copper mesh",
+        "temp": 50,
+        "rate": 3.8,
+        "error": 0.3
+      },
+      {
+        "catalyst": "Copper mesh",
+        "temp": 60,
+        "rate": 5.25,
+        "error": 0.33
+      },
+      {
+        "catalyst": "Copper mesh",
+        "temp": 70,
+        "rate": 7.18,
+        "error": 0.34
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 20,
+        "rate": 0.85,
+        "error": 0.2
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 30,
+        "rate": 1.41,
+        "error": 0.24
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 40,
+        "rate": 1.86,
+        "error": 0.25
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 50,
+        "rate": 2.77,
+        "error": 0.28
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 60,
+        "rate": 3.68,
+        "error": 0.32
+      },
+      {
+        "catalyst": "Nickel foam",
+        "temp": 70,
+        "rate": 4.94,
+        "error": 0.35
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "temp",
+      "type": "quantitative",
+      "title": "Temperature (°C)",
+      "scale": {
+        "domain": [
+          15,
+          75
+        ]
+      }
+    },
+    "color": {
+      "field": "catalyst",
+      "type": "nominal",
+      "title": "Catalyst"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 1.5,
+        "opacity": 0.6
+      },
+      "encoding": {
+        "y": {
+          "field": "rate",
+          "type": "quantitative",
+          "title": "Rate (mmol/min)"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "errorbar",
+        "ticks": {
+          "size": 8
+        }
+      },
+      "encoding": {
+        "y": {
+          "field": "rate",
+          "type": "quantitative",
+          "title": "Rate (mmol/min)"
+        },
+        "yError": {
+          "field": "error"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 50
+      },
+      "encoding": {
+        "y": {
+          "field": "rate",
+          "type": "quantitative",
+          "title": "Rate (mmol/min)"
+        }
+      }
+    }
+  ]
+}

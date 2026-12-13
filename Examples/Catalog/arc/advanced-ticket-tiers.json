@@ -1,0 +1,100 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Seats sold for the autumn concert",
+    "subtitle": "By ticket tier"
+  },
+  "width": 300,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "tier": "Stalls",
+        "seats": 820
+      },
+      {
+        "tier": "Circle",
+        "seats": 460
+      },
+      {
+        "tier": "Balcony",
+        "seats": 310
+      },
+      {
+        "tier": "Boxes",
+        "seats": 64
+      },
+      {
+        "tier": "Standing",
+        "seats": 240
+      }
+    ]
+  },
+  "encoding": {
+    "theta": {
+      "field": "seats",
+      "type": "quantitative",
+      "stack": true
+    },
+    "color": {
+      "field": "tier",
+      "type": "nominal",
+      "title": "Tier",
+      "sort": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "arc",
+        "innerRadius": 78,
+        "outerRadius": 118,
+        "padAngle": 0.01
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "radius": 136,
+        "fontSize": 11
+      },
+      "encoding": {
+        "text": {
+          "field": "seats",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 26,
+        "fontWeight": "bold",
+        "dy": -6
+      },
+      "encoding": {
+        "text": {
+          "aggregate": "sum",
+          "field": "seats",
+          "type": "quantitative",
+          "format": ","
+        },
+        "theta": null,
+        "color": null
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "dy": 16,
+        "opacity": 0.7,
+        "text": "seats sold"
+      },
+      "encoding": {
+        "theta": null,
+        "color": null
+      }
+    }
+  ]
+}

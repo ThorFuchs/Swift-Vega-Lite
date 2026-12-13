@@ -1,0 +1,506 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "When the bakery is busiest",
+    "subtitle": "Average orders per hour over eight weeks"
+  },
+  "width": 470,
+  "height": 230,
+  "data": {
+    "values": [
+      {
+        "day": "Mon",
+        "hour": 7,
+        "orders": 35
+      },
+      {
+        "day": "Mon",
+        "hour": 8,
+        "orders": 64
+      },
+      {
+        "day": "Mon",
+        "hour": 9,
+        "orders": 62
+      },
+      {
+        "day": "Mon",
+        "hour": 10,
+        "orders": 35
+      },
+      {
+        "day": "Mon",
+        "hour": 11,
+        "orders": 27
+      },
+      {
+        "day": "Mon",
+        "hour": 12,
+        "orders": 41
+      },
+      {
+        "day": "Mon",
+        "hour": 13,
+        "orders": 43
+      },
+      {
+        "day": "Mon",
+        "hour": 14,
+        "orders": 19
+      },
+      {
+        "day": "Mon",
+        "hour": 15,
+        "orders": 9
+      },
+      {
+        "day": "Mon",
+        "hour": 16,
+        "orders": 11
+      },
+      {
+        "day": "Mon",
+        "hour": 17,
+        "orders": 9
+      },
+      {
+        "day": "Mon",
+        "hour": 18,
+        "orders": 12
+      },
+      {
+        "day": "Mon",
+        "hour": 19,
+        "orders": 10
+      },
+      {
+        "day": "Tue",
+        "hour": 7,
+        "orders": 37
+      },
+      {
+        "day": "Tue",
+        "hour": 8,
+        "orders": 61
+      },
+      {
+        "day": "Tue",
+        "hour": 9,
+        "orders": 64
+      },
+      {
+        "day": "Tue",
+        "hour": 10,
+        "orders": 37
+      },
+      {
+        "day": "Tue",
+        "hour": 11,
+        "orders": 24
+      },
+      {
+        "day": "Tue",
+        "hour": 12,
+        "orders": 43
+      },
+      {
+        "day": "Tue",
+        "hour": 13,
+        "orders": 40
+      },
+      {
+        "day": "Tue",
+        "hour": 14,
+        "orders": 21
+      },
+      {
+        "day": "Tue",
+        "hour": 15,
+        "orders": 11
+      },
+      {
+        "day": "Tue",
+        "hour": 16,
+        "orders": 8
+      },
+      {
+        "day": "Tue",
+        "hour": 17,
+        "orders": 11
+      },
+      {
+        "day": "Tue",
+        "hour": 18,
+        "orders": 9
+      },
+      {
+        "day": "Tue",
+        "hour": 19,
+        "orders": 12
+      },
+      {
+        "day": "Wed",
+        "hour": 7,
+        "orders": 34
+      },
+      {
+        "day": "Wed",
+        "hour": 8,
+        "orders": 63
+      },
+      {
+        "day": "Wed",
+        "hour": 9,
+        "orders": 61
+      },
+      {
+        "day": "Wed",
+        "hour": 10,
+        "orders": 39
+      },
+      {
+        "day": "Wed",
+        "hour": 11,
+        "orders": 26
+      },
+      {
+        "day": "Wed",
+        "hour": 12,
+        "orders": 40
+      },
+      {
+        "day": "Wed",
+        "hour": 13,
+        "orders": 42
+      },
+      {
+        "day": "Wed",
+        "hour": 14,
+        "orders": 18
+      },
+      {
+        "day": "Wed",
+        "hour": 15,
+        "orders": 13
+      },
+      {
+        "day": "Wed",
+        "hour": 16,
+        "orders": 10
+      },
+      {
+        "day": "Wed",
+        "hour": 17,
+        "orders": 8
+      },
+      {
+        "day": "Wed",
+        "hour": 18,
+        "orders": 11
+      },
+      {
+        "day": "Wed",
+        "hour": 19,
+        "orders": 9
+      },
+      {
+        "day": "Thu",
+        "hour": 7,
+        "orders": 36
+      },
+      {
+        "day": "Thu",
+        "hour": 8,
+        "orders": 60
+      },
+      {
+        "day": "Thu",
+        "hour": 9,
+        "orders": 63
+      },
+      {
+        "day": "Thu",
+        "hour": 10,
+        "orders": 36
+      },
+      {
+        "day": "Thu",
+        "hour": 11,
+        "orders": 28
+      },
+      {
+        "day": "Thu",
+        "hour": 12,
+        "orders": 42
+      },
+      {
+        "day": "Thu",
+        "hour": 13,
+        "orders": 39
+      },
+      {
+        "day": "Thu",
+        "hour": 14,
+        "orders": 20
+      },
+      {
+        "day": "Thu",
+        "hour": 15,
+        "orders": 10
+      },
+      {
+        "day": "Thu",
+        "hour": 16,
+        "orders": 12
+      },
+      {
+        "day": "Thu",
+        "hour": 17,
+        "orders": 10
+      },
+      {
+        "day": "Thu",
+        "hour": 18,
+        "orders": 8
+      },
+      {
+        "day": "Thu",
+        "hour": 19,
+        "orders": 11
+      },
+      {
+        "day": "Fri",
+        "hour": 7,
+        "orders": 38
+      },
+      {
+        "day": "Fri",
+        "hour": 8,
+        "orders": 62
+      },
+      {
+        "day": "Fri",
+        "hour": 9,
+        "orders": 60
+      },
+      {
+        "day": "Fri",
+        "hour": 10,
+        "orders": 38
+      },
+      {
+        "day": "Fri",
+        "hour": 11,
+        "orders": 25
+      },
+      {
+        "day": "Fri",
+        "hour": 12,
+        "orders": 44
+      },
+      {
+        "day": "Fri",
+        "hour": 13,
+        "orders": 41
+      },
+      {
+        "day": "Fri",
+        "hour": 14,
+        "orders": 17
+      },
+      {
+        "day": "Fri",
+        "hour": 15,
+        "orders": 12
+      },
+      {
+        "day": "Fri",
+        "hour": 16,
+        "orders": 9
+      },
+      {
+        "day": "Fri",
+        "hour": 17,
+        "orders": 12
+      },
+      {
+        "day": "Fri",
+        "hour": 18,
+        "orders": 10
+      },
+      {
+        "day": "Fri",
+        "hour": 19,
+        "orders": 8
+      },
+      {
+        "day": "Sat",
+        "hour": 7,
+        "orders": 25
+      },
+      {
+        "day": "Sat",
+        "hour": 8,
+        "orders": 51
+      },
+      {
+        "day": "Sat",
+        "hour": 9,
+        "orders": 72
+      },
+      {
+        "day": "Sat",
+        "hour": 10,
+        "orders": 82
+      },
+      {
+        "day": "Sat",
+        "hour": 11,
+        "orders": 85
+      },
+      {
+        "day": "Sat",
+        "hour": 12,
+        "orders": 84
+      },
+      {
+        "day": "Sat",
+        "hour": 13,
+        "orders": 63
+      },
+      {
+        "day": "Sat",
+        "hour": 14,
+        "orders": 24
+      },
+      {
+        "day": "Sat",
+        "hour": 15,
+        "orders": 9
+      },
+      {
+        "day": "Sat",
+        "hour": 16,
+        "orders": 11
+      },
+      {
+        "day": "Sat",
+        "hour": 17,
+        "orders": 9
+      },
+      {
+        "day": "Sat",
+        "hour": 18,
+        "orders": 12
+      },
+      {
+        "day": "Sat",
+        "hour": 19,
+        "orders": 10
+      },
+      {
+        "day": "Sun",
+        "hour": 7,
+        "orders": 27
+      },
+      {
+        "day": "Sun",
+        "hour": 8,
+        "orders": 48
+      },
+      {
+        "day": "Sun",
+        "hour": 9,
+        "orders": 74
+      },
+      {
+        "day": "Sun",
+        "hour": 10,
+        "orders": 84
+      },
+      {
+        "day": "Sun",
+        "hour": 11,
+        "orders": 82
+      },
+      {
+        "day": "Sun",
+        "hour": 12,
+        "orders": 86
+      },
+      {
+        "day": "Sun",
+        "hour": 13,
+        "orders": 60
+      },
+      {
+        "day": "Sun",
+        "hour": 14,
+        "orders": 26
+      },
+      {
+        "day": "Sun",
+        "hour": 15,
+        "orders": 11
+      },
+      {
+        "day": "Sun",
+        "hour": 16,
+        "orders": 8
+      },
+      {
+        "day": "Sun",
+        "hour": 17,
+        "orders": 11
+      },
+      {
+        "day": "Sun",
+        "hour": 18,
+        "orders": 9
+      },
+      {
+        "day": "Sun",
+        "hour": 19,
+        "orders": 12
+      }
+    ]
+  },
+  "mark": {
+    "type": "rect",
+    "cornerRadius": 2,
+    "stroke": "transparent",
+    "strokeWidth": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "day",
+      "type": "ordinal",
+      "title": null,
+      "sort": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
+    },
+    "color": {
+      "field": "orders",
+      "type": "quantitative",
+      "title": "Orders",
+      "scale": {
+        "scheme": "oranges"
+      }
+    }
+  }
+}

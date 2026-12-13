@@ -1,0 +1,123 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Bean sprout length after five days",
+  "width": 260,
+  "data": {
+    "values": [
+      {
+        "light": "Dark",
+        "mm": 31
+      },
+      {
+        "light": "Dark",
+        "mm": 35
+      },
+      {
+        "light": "Dark",
+        "mm": 29
+      },
+      {
+        "light": "Dark",
+        "mm": 38
+      },
+      {
+        "light": "Dark",
+        "mm": 33
+      },
+      {
+        "light": "Dark",
+        "mm": 36
+      },
+      {
+        "light": "Shade",
+        "mm": 24
+      },
+      {
+        "light": "Shade",
+        "mm": 27
+      },
+      {
+        "light": "Shade",
+        "mm": 22
+      },
+      {
+        "light": "Shade",
+        "mm": 26
+      },
+      {
+        "light": "Shade",
+        "mm": 29
+      },
+      {
+        "light": "Shade",
+        "mm": 25
+      },
+      {
+        "light": "Sun",
+        "mm": 15
+      },
+      {
+        "light": "Sun",
+        "mm": 18
+      },
+      {
+        "light": "Sun",
+        "mm": 14
+      },
+      {
+        "light": "Sun",
+        "mm": 19
+      },
+      {
+        "light": "Sun",
+        "mm": 16
+      },
+      {
+        "light": "Sun",
+        "mm": 17
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "light",
+      "type": "nominal",
+      "title": "Light",
+      "axis": {
+        "labelAngle": 0
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "errorbar",
+        "extent": "stderr",
+        "ticks": {
+          "size": 14
+        }
+      },
+      "encoding": {
+        "y": {
+          "field": "mm",
+          "type": "quantitative",
+          "title": "Length (mm)"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 60
+      },
+      "encoding": {
+        "y": {
+          "aggregate": "mean",
+          "field": "mm",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Books borrowed per branch",
+  "data": {
+    "values": [
+      {
+        "branch": "Central",
+        "books": 1240
+      },
+      {
+        "branch": "Riverside",
+        "books": 860
+      },
+      {
+        "branch": "Hilltop",
+        "books": 530
+      },
+      {
+        "branch": "Harbour",
+        "books": 710
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "branch",
+      "type": "nominal",
+      "sort": {
+        "op": "sum",
+        "field": "books",
+        "order": "descending"
+      },
+      "title": null
+    },
+    "x": {
+      "field": "books",
+      "type": "quantitative",
+      "title": "Books borrowed in May"
+    }
+  },
+  "layer": [
+    {
+      "mark": "bar"
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 4
+      },
+      "encoding": {
+        "text": {
+          "field": "books",
+          "type": "quantitative",
+          "format": ","
+        }
+      }
+    }
+  ]
+}

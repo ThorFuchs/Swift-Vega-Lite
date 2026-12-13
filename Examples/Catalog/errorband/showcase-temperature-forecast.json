@@ -1,0 +1,492 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Daily mean temperature in Port Alder",
+    "subtitle": "June 2026: observed until the 16th, then the ensemble forecast"
+  },
+  "width": 560,
+  "height": 290,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "day": 1,
+        "kind": "Observed",
+        "temp": 11
+      },
+      {
+        "day": 2,
+        "kind": "Observed",
+        "temp": 12.9
+      },
+      {
+        "day": 3,
+        "kind": "Observed",
+        "temp": 13.6
+      },
+      {
+        "day": 4,
+        "kind": "Observed",
+        "temp": 13.1
+      },
+      {
+        "day": 5,
+        "kind": "Observed",
+        "temp": 13.5
+      },
+      {
+        "day": 6,
+        "kind": "Observed",
+        "temp": 15
+      },
+      {
+        "day": 7,
+        "kind": "Observed",
+        "temp": 17.1
+      },
+      {
+        "day": 8,
+        "kind": "Observed",
+        "temp": 16.9
+      },
+      {
+        "day": 9,
+        "kind": "Observed",
+        "temp": 17.2
+      },
+      {
+        "day": 10,
+        "kind": "Observed",
+        "temp": 16.6
+      },
+      {
+        "day": 11,
+        "kind": "Observed",
+        "temp": 17.1
+      },
+      {
+        "day": 12,
+        "kind": "Observed",
+        "temp": 18.8
+      },
+      {
+        "day": 13,
+        "kind": "Observed",
+        "temp": 20.1
+      },
+      {
+        "day": 14,
+        "kind": "Observed",
+        "temp": 18.5
+      },
+      {
+        "day": 15,
+        "kind": "Observed",
+        "temp": 18.9
+      },
+      {
+        "day": 16,
+        "kind": "Observed",
+        "temp": 18.7
+      },
+      {
+        "day": 16,
+        "kind": "Forecast",
+        "temp": 18.7,
+        "lo50": 18.7,
+        "hi50": 18.7,
+        "lo90": 18.7,
+        "hi90": 18.7
+      },
+      {
+        "day": 17,
+        "kind": "Forecast",
+        "temp": 20.8,
+        "lo50": 20.3,
+        "hi50": 21.3,
+        "lo90": 19.7,
+        "hi90": 21.9
+      },
+      {
+        "day": 18,
+        "kind": "Forecast",
+        "temp": 19.3,
+        "lo50": 18.5,
+        "hi50": 20.1,
+        "lo90": 17.6,
+        "hi90": 21
+      },
+      {
+        "day": 19,
+        "kind": "Forecast",
+        "temp": 19.4,
+        "lo50": 18.3,
+        "hi50": 20.5,
+        "lo90": 17.1,
+        "hi90": 21.7
+      },
+      {
+        "day": 20,
+        "kind": "Forecast",
+        "temp": 19.6,
+        "lo50": 18.3,
+        "hi50": 20.9,
+        "lo90": 16.7,
+        "hi90": 22.5
+      },
+      {
+        "day": 21,
+        "kind": "Forecast",
+        "temp": 19.5,
+        "lo50": 17.9,
+        "hi50": 21.1,
+        "lo90": 15.9,
+        "hi90": 23.1
+      },
+      {
+        "day": 22,
+        "kind": "Forecast",
+        "temp": 20.3,
+        "lo50": 18.4,
+        "hi50": 22.2,
+        "lo90": 16.1,
+        "hi90": 24.5
+      },
+      {
+        "day": 23,
+        "kind": "Forecast",
+        "temp": 19.3,
+        "lo50": 17.1,
+        "hi50": 21.5,
+        "lo90": 14.5,
+        "hi90": 24.1
+      },
+      {
+        "day": 24,
+        "kind": "Forecast",
+        "temp": 18.9,
+        "lo50": 16.4,
+        "hi50": 21.4,
+        "lo90": 13.5,
+        "hi90": 24.3
+      },
+      {
+        "day": 25,
+        "kind": "Forecast",
+        "temp": 17.4,
+        "lo50": 14.7,
+        "hi50": 20.1,
+        "lo90": 11.4,
+        "hi90": 23.4
+      },
+      {
+        "day": 26,
+        "kind": "Forecast",
+        "temp": 17.2,
+        "lo50": 14.2,
+        "hi50": 20.2,
+        "lo90": 10.6,
+        "hi90": 23.8
+      },
+      {
+        "day": 27,
+        "kind": "Forecast",
+        "temp": 17.9,
+        "lo50": 14.6,
+        "hi50": 21.2,
+        "lo90": 10.6,
+        "hi90": 25.2
+      },
+      {
+        "day": 28,
+        "kind": "Forecast",
+        "temp": 17.2,
+        "lo50": 13.6,
+        "hi50": 20.8,
+        "lo90": 9.3,
+        "hi90": 25.1
+      },
+      {
+        "day": 29,
+        "kind": "Forecast",
+        "temp": 17.3,
+        "lo50": 13.4,
+        "hi50": 21.2,
+        "lo90": 8.8,
+        "hi90": 25.8
+      },
+      {
+        "day": 30,
+        "kind": "Forecast",
+        "temp": 16.8,
+        "lo50": 12.7,
+        "hi50": 20.9,
+        "lo90": 7.7,
+        "hi90": 25.9
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "day",
+      "type": "quantitative",
+      "title": "Day of June",
+      "scale": {
+        "domain": [
+          1,
+          30
+        ],
+        "nice": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "datum.kind == 'Forecast'"
+        }
+      ],
+      "mark": {
+        "type": "errorband",
+        "color": "#F97362",
+        "opacity": 0.16,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "lo90",
+          "type": "quantitative",
+          "title": "Temperature (°C)",
+          "scale": {
+            "domain": [
+              6,
+              26
+            ]
+          }
+        },
+        "y2": {
+          "field": "hi90"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.kind == 'Forecast'"
+        }
+      ],
+      "mark": {
+        "type": "errorband",
+        "color": "#F97362",
+        "opacity": 0.3,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "lo50",
+          "type": "quantitative",
+          "title": "Temperature (°C)"
+        },
+        "y2": {
+          "field": "hi50"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "temp",
+          "type": "quantitative",
+          "title": "Temperature (°C)"
+        },
+        "color": {
+          "field": "kind",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Observed",
+              "Forecast"
+            ],
+            "range": [
+              "#0EA5E9",
+              "#F97362"
+            ]
+          },
+          "legend": {
+            "orient": "top-left"
+          }
+        },
+        "strokeDash": {
+          "field": "kind",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Observed",
+              "Forecast"
+            ],
+            "range": [
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "day": 16,
+            "note": "Today"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              2,
+              3
+            ]
+          },
+          "encoding": {
+            "x": {
+              "field": "day",
+              "type": "quantitative"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 5,
+            "dy": 4,
+            "fontSize": 11,
+            "fontWeight": "bold"
+          },
+          "encoding": {
+            "x": {
+              "field": "day",
+              "type": "quantitative"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "note"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "day": 29.6,
+            "temp": 23.9,
+            "note": "90% range"
+          },
+          {
+            "day": 29.6,
+            "temp": 20.4,
+            "note": "50% range"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "fontSize": 10,
+        "fontStyle": "italic",
+        "opacity": 0.75
+      },
+      "encoding": {
+        "x": {
+          "field": "day",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "temp",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "note"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Release plan for the garden app",
+    "subtitle": "Weeks from project start"
+  },
+  "width": 460,
+  "height": 240,
+  "data": {
+    "values": [
+      {
+        "task": "Research interviews",
+        "start": 1,
+        "end": 3,
+        "team": "Design"
+      },
+      {
+        "task": "Plant database",
+        "start": 2,
+        "end": 6,
+        "team": "Backend"
+      },
+      {
+        "task": "Sketches and flows",
+        "start": 3,
+        "end": 5,
+        "team": "Design"
+      },
+      {
+        "task": "Watering reminders",
+        "start": 5,
+        "end": 9,
+        "team": "Mobile"
+      },
+      {
+        "task": "Sync service",
+        "start": 6,
+        "end": 10,
+        "team": "Backend"
+      },
+      {
+        "task": "Visual design",
+        "start": 5,
+        "end": 8,
+        "team": "Design"
+      },
+      {
+        "task": "Photo journal",
+        "start": 8,
+        "end": 12,
+        "team": "Mobile"
+      },
+      {
+        "task": "Beta testing",
+        "start": 11,
+        "end": 14,
+        "team": "Quality"
+      },
+      {
+        "task": "Store listing",
+        "start": 13,
+        "end": 15,
+        "team": "Mobile"
+      }
+    ]
+  },
+  "mark": {
+    "type": "rule",
+    "strokeWidth": 11,
+    "strokeCap": "round"
+  },
+  "encoding": {
+    "y": {
+      "field": "task",
+      "type": "nominal",
+      "sort": null,
+      "title": null
+    },
+    "x": {
+      "field": "start",
+      "type": "quantitative",
+      "title": "Week",
+      "scale": {
+        "domain": [
+          0,
+          16
+        ]
+      },
+      "axis": {
+        "tickCount": 8
+      }
+    },
+    "x2": {
+      "field": "end"
+    },
+    "color": {
+      "field": "team",
+      "type": "nominal",
+      "title": "Team",
+      "legend": {
+        "orient": "bottom",
+        "direction": "horizontal"
+      }
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Cycle lanes in the twelve districts of Brookvale",
+    "subtitle": "Kilometres of protected lane"
+  },
+  "width": 440,
+  "height": 320,
+  "projection": {
+    "type": "mercator"
+  },
+  "layer": [
+    {
+      "data": {
+        "values": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Northmoor",
+                "lanes": 19.8
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0,
+                      1.5
+                    ],
+                    [
+                      0.5,
+                      1.5
+                    ],
+                    [
+                      0.55,
+                      0.95
+                    ],
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1.5
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Kettle",
+                "lanes": 18
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0.5,
+                      1.5
+                    ],
+                    [
+                      1,
+                      1.5
+                    ],
+                    [
+                      1.02,
+                      1.02
+                    ],
+                    [
+                      0.55,
+                      0.95
+                    ],
+                    [
+                      0.5,
+                      1.5
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Highfold",
+                "lanes": 6.2
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1,
+                      1.5
+                    ],
+                    [
+                      1.5,
+                      1.5
+                    ],
+                    [
+                      1.54,
+                      0.97
+                    ],
+                    [
+                      1.02,
+                      1.02
+                    ],
+                    [
+                      1,
+                      1.5
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Cairn",
+                "lanes": 27.7
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1.5,
+                      1.5
+                    ],
+                    [
+                      2,
+                      1.5
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      1.54,
+                      0.97
+                    ],
+                    [
+                      1.5,
+                      1.5
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Westwick",
+                "lanes": 25.1
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.55,
+                      0.95
+                    ],
+                    [
+                      0.44,
+                      0.47
+                    ],
+                    [
+                      0,
+                      0.5
+                    ],
+                    [
+                      0,
+                      1
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Market",
+                "lanes": 31.4
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0.55,
+                      0.95
+                    ],
+                    [
+                      1.02,
+                      1.02
+                    ],
+                    [
+                      0.92,
+                      0.59
+                    ],
+                    [
+                      0.44,
+                      0.47
+                    ],
+                    [
+                      0.55,
+                      0.95
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Brook",
+                "lanes": 17.4
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1.02,
+                      1.02
+                    ],
+                    [
+                      1.54,
+                      0.97
+                    ],
+                    [
+                      1.5,
+                      0.57
+                    ],
+                    [
+                      0.92,
+                      0.59
+                    ],
+                    [
+                      1.02,
+                      1.02
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Eastholm",
+                "lanes": 17.3
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1.54,
+                      0.97
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      0.5
+                    ],
+                    [
+                      1.5,
+                      0.57
+                    ],
+                    [
+                      1.54,
+                      0.97
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Saltpan",
+                "lanes": 10
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0,
+                      0.5
+                    ],
+                    [
+                      0.44,
+                      0.47
+                    ],
+                    [
+                      0.5,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0.5
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Quay",
+                "lanes": 18.8
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0.44,
+                      0.47
+                    ],
+                    [
+                      0.92,
+                      0.59
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0.5,
+                      0
+                    ],
+                    [
+                      0.44,
+                      0.47
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Lowfield",
+                "lanes": 28.9
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      0.92,
+                      0.59
+                    ],
+                    [
+                      1.5,
+                      0.57
+                    ],
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      0.92,
+                      0.59
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "type": "Feature",
+              "properties": {
+                "name": "Shingle",
+                "lanes": 6.6
+              },
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      1.5,
+                      0.57
+                    ],
+                    [
+                      2,
+                      0.5
+                    ],
+                    [
+                      2,
+                      0
+                    ],
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      1.5,
+                      0.57
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "stroke": "#FFFFFF",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "color": {
+          "field": "properties.lanes",
+          "type": "quantitative",
+          "title": "km",
+          "scale": {
+            "scheme": "tealblues"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "name": "Northmoor",
+            "lanes": 19.8,
+            "lon": 0.26,
+            "lat": 1.24
+          },
+          {
+            "name": "Kettle",
+            "lanes": 18,
+            "lon": 0.77,
+            "lat": 1.24
+          },
+          {
+            "name": "Highfold",
+            "lanes": 6.2,
+            "lon": 1.27,
+            "lat": 1.25
+          },
+          {
+            "name": "Cairn",
+            "lanes": 27.7,
+            "lon": 1.76,
+            "lat": 1.24
+          },
+          {
+            "name": "Westwick",
+            "lanes": 25.1,
+            "lon": 0.25,
+            "lat": 0.73
+          },
+          {
+            "name": "Market",
+            "lanes": 31.4,
+            "lon": 0.73,
+            "lat": 0.76
+          },
+          {
+            "name": "Brook",
+            "lanes": 17.4,
+            "lon": 1.25,
+            "lat": 0.79
+          },
+          {
+            "name": "Eastholm",
+            "lanes": 17.3,
+            "lon": 1.76,
+            "lat": 0.76
+          },
+          {
+            "name": "Saltpan",
+            "lanes": 10,
+            "lon": 0.24,
+            "lat": 0.24
+          },
+          {
+            "name": "Quay",
+            "lanes": 18.8,
+            "lon": 0.72,
+            "lat": 0.27
+          },
+          {
+            "name": "Lowfield",
+            "lanes": 28.9,
+            "lon": 1.23,
+            "lat": 0.29
+          },
+          {
+            "name": "Shingle",
+            "lanes": 6.6,
+            "lon": 1.75,
+            "lat": 0.27
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "name"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.lanes > 20",
+            "value": "#FFFFFF"
+          },
+          "value": "#0F172A"
+        }
+      }
+    }
+  ]
+}
