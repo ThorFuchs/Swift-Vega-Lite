@@ -28,7 +28,8 @@ Before the SVG is returned, it's checked to contain no links, images, scripts,
 style sheets, event attributes or references other than to its own elements.
 Vega escapes every attribute value and text it writes.
 
-WebKit only draws the finished SVG. Its page loads bundled resources under a
+Swift-VectorKit, on macOS and iOS, draws the finished SVG to PDF without a
+DTD, network or file access. On visionOS, WebKit draws it instead; its page loads bundled resources under a
 restrictive Content Security Policy, a content rule blocks HTTP and HTTPS, and
 navigation away from the page is rejected.
 

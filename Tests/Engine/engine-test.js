@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Runs the bundled engine the way JavaScriptCore does, in a context without code generation, and checks
-// rendering, determinism and the engine's own defences (the Swift validation runs before them in the package).
+// rendering, determinism and the engine's own defences (the Swift validation runs before them in the package),
+// and renders every example of the catalogue in Examples/Catalog.
 // Usage: node Tests/Engine/engine-test.js [output dir]
 'use strict';
 const vm = require('vm');
@@ -85,6 +86,22 @@ const rejected = {
     if (output && first.svg) { fs.writeFileSync(path.join(output, name.replace(/\s/g, '-') + '.svg'), first.svg); }
   }
 
+  // The example catalogue (Examples/Catalog), in the light and dark themes.
+  const catalog = path.join(__dirname, '../../Examples/Catalog');
+  const manifest = JSON.parse(fs.readFileSync(path.join(catalog, 'catalog.json'), 'utf8'));
+  for (const example of manifest.types.flatMap((type) => type.examples)) {
+    const source = fs.readFileSync(path.join(catalog, example.file), 'utf8');
+    const light = await render(a, source), dark = await render(a, source, { theme: 'dark' });
+    check('catalog ' + example.file, () => {
+      assert.ok(light.svg, light.error);
+      assert.ok(dark.svg, dark.error);
+      assert.ok(light.width > 50 && light.height > 50);
+      assert.ok(!/NaN|undefined/.test(light.svg), 'NaN or undefined in the SVG');
+      if (example.darkSafe) { assert.ok(!/(stroke|fill)="black"/.test(dark.svg), 'black marks in the dark theme'); }
+    });
+    if (output && light.svg) { fs.writeFileSync(path.join(output, 'catalog-' + example.file.replace(/\//g, '-').replace(/\.json$/, '.svg')), light.svg); }
+  }
+
   const prefixed = await render(a, charts.heatmap, { idPrefix: 'p2' });
   check('id prefix renames gradients', () => {
     assert.ok(/id="p2-1"/.test(prefixed.svg) && /url\(#p2-1\)/.test(prefixed.svg));
@@ -96,6 +113,22 @@ const rejected = {
 
   const dark = await render(a, charts.bar, { theme: 'dark' });
   check('dark theme', () => assert.ok(dark.svg.includes('#4c9be8') && dark.svg.includes('#e6e6e6')));
+  // Rules, error bar whiskers and box plot whiskers and ticks are black in Vega-Lite; the dark theme draws them
+  // in its text color, and a chart's own colors still win.
+  const whiskers = charts['swift whiskers'];
+  const whiskersDark = await render(a, whiskers, { theme: 'dark' }), whiskersLight = await render(a, whiskers);
+  const colored = await render(a, whiskers.replace('"type": "boxplot", "ticks": true', '"type": "boxplot", "ticks": {"color": "#00aa00"}')
+    .replace('"mark": "rule"', '"mark": {"type": "rule", "color": "#aa0000"}'), { theme: 'dark' });
+  check('dark theme draws rules and whiskers light', () => {
+    assert.ok(whiskersDark.svg, whiskersDark.error);
+    assert.ok(/stroke="black"/.test(whiskersLight.svg) && /fill="black"/.test(whiskersLight.svg), 'black by default');
+    assert.ok(!/(stroke|fill)="black"/.test(whiskersDark.svg), 'black rule, whisker or tick in the dark theme');
+    assert.ok(whiskersDark.svg.includes('stroke="#e6e6e6"') && whiskersDark.svg.includes('fill="#e6e6e6"'));
+    assert.ok(colored.svg.includes('#00aa00') && colored.svg.includes('#aa0000'), 'chart colors win');
+  });
+  const brush = await render(a, { data: { values: [{ x: 1, y: 2 }, { x: 5, y: 3 }] }, mark: 'point', encoding: xy,
+    params: [{ name: 'b', select: 'interval', value: { x: [1, 3] } }] }, { theme: 'dark' });
+  check('dark theme brush is visible', () => assert.ok(brush.svg && brush.svg.includes('fill="#e6e6e6" fill-opacity="0.125"'), brush.error));
   const custom = await render(a, Object.assign({ config: { range: { category: ['#000001'] } } }, charts.bar),
     { theme: 'custom', colors: { palette: ['#123456'], text: '#654321' }, lockTheme: true });
   check('locked custom theme wins', () => assert.ok(custom.svg.includes('#123456') && custom.svg.includes('#654321')));

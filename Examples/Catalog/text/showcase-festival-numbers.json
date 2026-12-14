@@ -1,0 +1,162 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Riverside folk festival, weekend in numbers",
+    "subtitle": "Three days, two stages, one very muddy field"
+  },
+  "width": 640,
+  "height": 120,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "item": 1,
+        "value": "38,400",
+        "caption": "visitors over three days",
+        "change": "▲ 12% on last year"
+      },
+      {
+        "item": 2,
+        "value": "64",
+        "caption": "bands on two stages",
+        "change": "▲ 9 more acts"
+      },
+      {
+        "item": 3,
+        "value": "2.1 t",
+        "caption": "waste sorted for recycling",
+        "change": "▲ 31% recycled"
+      },
+      {
+        "item": 4,
+        "value": "4.7",
+        "caption": "average visitor rating",
+        "change": "▲ from 4.4"
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "item",
+      "type": "ordinal",
+      "axis": null,
+      "scale": {
+        "paddingOuter": 0.1
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 40,
+        "fontWeight": "bold",
+        "baseline": "bottom"
+      },
+      "encoding": {
+        "y": {
+          "value": 58
+        },
+        "text": {
+          "field": "value"
+        },
+        "color": {
+          "field": "item",
+          "type": "ordinal",
+          "legend": null,
+          "scale": {
+            "range": [
+              "#0D9488",
+              "#F97362",
+              "#6366F1",
+              "#F59E0B"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "baseline": "top"
+      },
+      "encoding": {
+        "y": {
+          "value": 68
+        },
+        "text": {
+          "field": "caption"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 11,
+        "baseline": "top",
+        "opacity": 0.6
+      },
+      "encoding": {
+        "y": {
+          "value": 88
+        },
+        "text": {
+          "field": "change"
+        }
+      }
+    }
+  ]
+}

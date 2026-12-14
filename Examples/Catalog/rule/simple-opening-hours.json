@@ -1,0 +1,69 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Library opening hours",
+  "data": {
+    "values": [
+      {
+        "day": "Mon",
+        "open": 9,
+        "close": 18
+      },
+      {
+        "day": "Tue",
+        "open": 9,
+        "close": 18
+      },
+      {
+        "day": "Wed",
+        "open": 9,
+        "close": 20
+      },
+      {
+        "day": "Thu",
+        "open": 9,
+        "close": 18
+      },
+      {
+        "day": "Fri",
+        "open": 9,
+        "close": 17
+      },
+      {
+        "day": "Sat",
+        "open": 10,
+        "close": 16
+      },
+      {
+        "day": "Sun",
+        "open": 12,
+        "close": 16
+      }
+    ]
+  },
+  "mark": {
+    "type": "rule",
+    "strokeWidth": 6
+  },
+  "encoding": {
+    "y": {
+      "field": "day",
+      "type": "ordinal",
+      "sort": null,
+      "title": null
+    },
+    "x": {
+      "field": "open",
+      "type": "quantitative",
+      "title": "Hour of day",
+      "scale": {
+        "domain": [
+          8,
+          21
+        ]
+      }
+    },
+    "x2": {
+      "field": "close"
+    }
+  }
+}

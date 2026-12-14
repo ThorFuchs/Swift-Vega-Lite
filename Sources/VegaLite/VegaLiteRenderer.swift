@@ -1,11 +1,15 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreGraphics
 import Foundation
+#if canImport(VectorKit)
+import VectorKit
+#endif
 
 /// Renders Vega-Lite charts into SVG, vector PDF and PNG artwork.
 ///
 /// The SVG comes from ``engine``, which runs Vega-Lite in JavaScriptCore off the
-/// main actor. An offscreen WebKit view then draws that SVG to a vector PDF.
+/// main actor. On macOS and iOS, Swift-VectorKit draws that SVG to a vector PDF,
+/// also off the main actor; on visionOS, an offscreen WebKit view draws it.
 /// Use ``shared`` for a renderer shared by ``VegaLiteView`` and other callers,
 /// or create an instance when you need a separate WebKit view and cache. Each
 /// instance serializes its WebKit work. Its APIs are isolated to the main
@@ -177,9 +181,14 @@ import Foundation
     public func prewarm() async {
         let engine = engine
         let script = Task.detached(priority: .utility) { engine.prewarm() }
+        #if canImport(VectorKit)
+        // The PDF comes from VectorKit; load the system fonts it draws with.
+        await Task.detached(priority: .utility) { _ = Self.vectorRenderer }.value
+        #else
         _ = try? await host.exclusive { view in
             try await self.host.call(view, "return { ready: typeof window.showSVG === 'function' };", arguments: [:], timeout: .seconds(30))
         }
+        #endif
         await script.value
     }
 
@@ -248,6 +257,19 @@ import Foundation
         try Task.checkCancellation()
 
         var drawn: [(Int, Result<Artwork, VegaLiteError>)] = []
+        #if canImport(VectorKit)
+        // PDF with Swift-VectorKit, off the main actor and without WebKit.
+        let vector: [Result<Artwork, VegaLiteError>] = await Task.detached(priority: Task.currentPriority) {
+            svgs.map { svg in
+                svg.flatMap { rendering in
+                    Result { try Self.vectorRenderer.pdf(from: rendering.svg) }
+                        .map { Artwork(pdf: $0.data, svg: rendering.svg, size: rendering.size, engineVersion: Self.engineVersion) }
+                        .mapError { VegaLiteError.engine(String(describing: $0)) }
+                }
+            }
+        }.value
+        drawn = Array(zip(missing, vector))
+        #else
         var toDraw: [(Int, VegaLiteEngine.Rendering)] = []
         for (index, svg) in zip(missing, svgs) {
             switch svg {
@@ -272,6 +294,7 @@ import Foundation
                 for (index, _) in toDraw where !drawn.contains(where: { $0.0 == index }) { drawn.append((index, .failure(failure))) }
             }
         }
+        #endif
         try Task.checkCancellation()
         for (index, result) in drawn {
             let job = jobs[index]
@@ -288,6 +311,11 @@ import Foundation
         }
         return results.map { $0 ?? .failure(.engine("not rendered")) }
     }
+
+    #if canImport(VectorKit)
+    /// Draws SVG to PDF with the system fonts, which measured the text through CoreText.
+    nonisolated static let vectorRenderer = VectorRenderer()
+    #endif
 
     /// Narrows a result to `VegaLiteError`, wrapping any other error as an engine failure.
     private static func typed(_ result: Result<Artwork, any Error>) -> Result<Artwork, VegaLiteError> {

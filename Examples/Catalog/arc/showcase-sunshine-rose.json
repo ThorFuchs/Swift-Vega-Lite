@@ -1,0 +1,270 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Sunshine in Port Alder",
+    "subtitle": "Average hours of bright sunshine per month",
+    "anchor": "middle"
+  },
+  "width": 360,
+  "height": 360,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "middle",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle",
+      "orient": "bottom",
+      "direction": "horizontal"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "month": "Jan",
+        "index": 0,
+        "hours": 62,
+        "season": "Winter"
+      },
+      {
+        "month": "Feb",
+        "index": 1,
+        "hours": 85,
+        "season": "Winter"
+      },
+      {
+        "month": "Mar",
+        "index": 2,
+        "hours": 128,
+        "season": "Spring"
+      },
+      {
+        "month": "Apr",
+        "index": 3,
+        "hours": 171,
+        "season": "Spring"
+      },
+      {
+        "month": "May",
+        "index": 4,
+        "hours": 214,
+        "season": "Spring"
+      },
+      {
+        "month": "Jun",
+        "index": 5,
+        "hours": 236,
+        "season": "Summer"
+      },
+      {
+        "month": "Jul",
+        "index": 6,
+        "hours": 251,
+        "season": "Summer"
+      },
+      {
+        "month": "Aug",
+        "index": 7,
+        "hours": 228,
+        "season": "Summer"
+      },
+      {
+        "month": "Sep",
+        "index": 8,
+        "hours": 170,
+        "season": "Autumn"
+      },
+      {
+        "month": "Oct",
+        "index": 9,
+        "hours": 118,
+        "season": "Autumn"
+      },
+      {
+        "month": "Nov",
+        "index": 10,
+        "hours": 71,
+        "season": "Autumn"
+      },
+      {
+        "month": "Dec",
+        "index": 11,
+        "hours": 55,
+        "season": "Winter"
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "datum.index + 1",
+      "as": "end"
+    },
+    {
+      "calculate": "datum.index + 0.5",
+      "as": "middle"
+    }
+  ],
+  "encoding": {
+    "radius": {
+      "field": "hours",
+      "type": "quantitative",
+      "scale": {
+        "type": "sqrt",
+        "zero": true,
+        "rangeMin": 24
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "arc",
+        "padAngle": 0.03,
+        "cornerRadius": 5,
+        "innerRadius": 22
+      },
+      "encoding": {
+        "theta": {
+          "field": "index",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              12
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          }
+        },
+        "theta2": {
+          "field": "end"
+        },
+        "color": {
+          "field": "season",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Winter",
+              "Spring",
+              "Summer",
+              "Autumn"
+            ],
+            "range": [
+              "#0EA5E9",
+              "#0D9488",
+              "#F59E0B",
+              "#F97362"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "radiusOffset": 14,
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "theta": {
+          "field": "middle",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              12
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          }
+        },
+        "text": {
+          "field": "month"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.hours > 120"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "radiusOffset": -12,
+        "fontSize": 9,
+        "fontWeight": "bold",
+        "color": "#FFFFFF"
+      },
+      "encoding": {
+        "theta": {
+          "field": "middle",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              12
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          }
+        },
+        "text": {
+          "field": "hours"
+        }
+      }
+    }
+  ]
+}

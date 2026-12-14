@@ -1,0 +1,133 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Tram boardings by line and season",
+    "subtitle": "Average weekday boardings, thousands"
+  },
+  "width": 480,
+  "height": 280,
+  "data": {
+    "values": [
+      {
+        "line": "Line 1",
+        "season": "Winter",
+        "boardings": 38.6
+      },
+      {
+        "line": "Line 1",
+        "season": "Spring",
+        "boardings": 44.7
+      },
+      {
+        "line": "Line 1",
+        "season": "Summer",
+        "boardings": 38.1
+      },
+      {
+        "line": "Line 1",
+        "season": "Autumn",
+        "boardings": 49.2
+      },
+      {
+        "line": "Line 2",
+        "season": "Winter",
+        "boardings": 35.2
+      },
+      {
+        "line": "Line 2",
+        "season": "Spring",
+        "boardings": 36.4
+      },
+      {
+        "line": "Line 2",
+        "season": "Summer",
+        "boardings": 31.1
+      },
+      {
+        "line": "Line 2",
+        "season": "Autumn",
+        "boardings": 40.5
+      },
+      {
+        "line": "Line 4",
+        "season": "Winter",
+        "boardings": 27.8
+      },
+      {
+        "line": "Line 4",
+        "season": "Spring",
+        "boardings": 32.1
+      },
+      {
+        "line": "Line 4",
+        "season": "Summer",
+        "boardings": 24.1
+      },
+      {
+        "line": "Line 4",
+        "season": "Autumn",
+        "boardings": 31.8
+      },
+      {
+        "line": "Line 7",
+        "season": "Winter",
+        "boardings": 18.5
+      },
+      {
+        "line": "Line 7",
+        "season": "Spring",
+        "boardings": 21.8
+      },
+      {
+        "line": "Line 7",
+        "season": "Summer",
+        "boardings": 19.3
+      },
+      {
+        "line": "Line 7",
+        "season": "Autumn",
+        "boardings": 20.9
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "line",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "xOffset": {
+      "field": "season",
+      "type": "nominal",
+      "sort": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Autumn"
+      ]
+    },
+    "y": {
+      "field": "boardings",
+      "type": "quantitative",
+      "title": "Boardings (thousands)"
+    },
+    "color": {
+      "field": "season",
+      "type": "nominal",
+      "sort": [
+        "Winter",
+        "Spring",
+        "Summer",
+        "Autumn"
+      ],
+      "title": "Season"
+    }
+  }
+}

@@ -1,0 +1,766 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Saturday matinee, stalls",
+    "subtitle": "Seat availability two days before the show"
+  },
+  "width": 420,
+  "height": 250,
+  "data": {
+    "values": [
+      {
+        "row": "A",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "A",
+        "seat": 2,
+        "position": 2,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 3,
+        "position": 3,
+        "status": "Open"
+      },
+      {
+        "row": "A",
+        "seat": 4,
+        "position": 4,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 5,
+        "position": 5,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 6,
+        "position": 6,
+        "status": "Held"
+      },
+      {
+        "row": "A",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 8,
+        "position": 9,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 9,
+        "position": 10,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 10,
+        "position": 11,
+        "status": "Open"
+      },
+      {
+        "row": "A",
+        "seat": 11,
+        "position": 12,
+        "status": "Held"
+      },
+      {
+        "row": "A",
+        "seat": 12,
+        "position": 13,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 13,
+        "position": 14,
+        "status": "Sold"
+      },
+      {
+        "row": "A",
+        "seat": 14,
+        "position": 15,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "B",
+        "seat": 2,
+        "position": 2,
+        "status": "Open"
+      },
+      {
+        "row": "B",
+        "seat": 3,
+        "position": 3,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 4,
+        "position": 4,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 5,
+        "position": 5,
+        "status": "Open"
+      },
+      {
+        "row": "B",
+        "seat": 6,
+        "position": 6,
+        "status": "Open"
+      },
+      {
+        "row": "B",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 8,
+        "position": 9,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 9,
+        "position": 10,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 10,
+        "position": 11,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 11,
+        "position": 12,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 12,
+        "position": 13,
+        "status": "Sold"
+      },
+      {
+        "row": "B",
+        "seat": 13,
+        "position": 14,
+        "status": "Held"
+      },
+      {
+        "row": "B",
+        "seat": 14,
+        "position": 15,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 2,
+        "position": 2,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 3,
+        "position": 3,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 4,
+        "position": 4,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 5,
+        "position": 5,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 6,
+        "position": 6,
+        "status": "Held"
+      },
+      {
+        "row": "C",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 8,
+        "position": 9,
+        "status": "Held"
+      },
+      {
+        "row": "C",
+        "seat": 9,
+        "position": 10,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 10,
+        "position": 11,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 11,
+        "position": 12,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 12,
+        "position": 13,
+        "status": "Sold"
+      },
+      {
+        "row": "C",
+        "seat": 13,
+        "position": 14,
+        "status": "Open"
+      },
+      {
+        "row": "C",
+        "seat": 14,
+        "position": 15,
+        "status": "Open"
+      },
+      {
+        "row": "D",
+        "seat": 1,
+        "position": 1,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 2,
+        "position": 2,
+        "status": "Held"
+      },
+      {
+        "row": "D",
+        "seat": 3,
+        "position": 3,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 4,
+        "position": 4,
+        "status": "Held"
+      },
+      {
+        "row": "D",
+        "seat": 5,
+        "position": 5,
+        "status": "Held"
+      },
+      {
+        "row": "D",
+        "seat": 6,
+        "position": 6,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 8,
+        "position": 9,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 9,
+        "position": 10,
+        "status": "Held"
+      },
+      {
+        "row": "D",
+        "seat": 10,
+        "position": 11,
+        "status": "Open"
+      },
+      {
+        "row": "D",
+        "seat": 11,
+        "position": 12,
+        "status": "Open"
+      },
+      {
+        "row": "D",
+        "seat": 12,
+        "position": 13,
+        "status": "Sold"
+      },
+      {
+        "row": "D",
+        "seat": 13,
+        "position": 14,
+        "status": "Open"
+      },
+      {
+        "row": "D",
+        "seat": 14,
+        "position": 15,
+        "status": "Held"
+      },
+      {
+        "row": "E",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "E",
+        "seat": 2,
+        "position": 2,
+        "status": "Held"
+      },
+      {
+        "row": "E",
+        "seat": 3,
+        "position": 3,
+        "status": "Sold"
+      },
+      {
+        "row": "E",
+        "seat": 4,
+        "position": 4,
+        "status": "Held"
+      },
+      {
+        "row": "E",
+        "seat": 5,
+        "position": 5,
+        "status": "Held"
+      },
+      {
+        "row": "E",
+        "seat": 6,
+        "position": 6,
+        "status": "Sold"
+      },
+      {
+        "row": "E",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "E",
+        "seat": 8,
+        "position": 9,
+        "status": "Open"
+      },
+      {
+        "row": "E",
+        "seat": 9,
+        "position": 10,
+        "status": "Sold"
+      },
+      {
+        "row": "E",
+        "seat": 10,
+        "position": 11,
+        "status": "Sold"
+      },
+      {
+        "row": "E",
+        "seat": 11,
+        "position": 12,
+        "status": "Held"
+      },
+      {
+        "row": "E",
+        "seat": 12,
+        "position": 13,
+        "status": "Open"
+      },
+      {
+        "row": "E",
+        "seat": 13,
+        "position": 14,
+        "status": "Open"
+      },
+      {
+        "row": "E",
+        "seat": 14,
+        "position": 15,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 1,
+        "position": 1,
+        "status": "Held"
+      },
+      {
+        "row": "F",
+        "seat": 2,
+        "position": 2,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 3,
+        "position": 3,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 4,
+        "position": 4,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 5,
+        "position": 5,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 6,
+        "position": 6,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 7,
+        "position": 7,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 8,
+        "position": 9,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 9,
+        "position": 10,
+        "status": "Held"
+      },
+      {
+        "row": "F",
+        "seat": 10,
+        "position": 11,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 11,
+        "position": 12,
+        "status": "Open"
+      },
+      {
+        "row": "F",
+        "seat": 12,
+        "position": 13,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 13,
+        "position": 14,
+        "status": "Sold"
+      },
+      {
+        "row": "F",
+        "seat": 14,
+        "position": 15,
+        "status": "Open"
+      },
+      {
+        "row": "G",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "G",
+        "seat": 2,
+        "position": 2,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 3,
+        "position": 3,
+        "status": "Open"
+      },
+      {
+        "row": "G",
+        "seat": 4,
+        "position": 4,
+        "status": "Held"
+      },
+      {
+        "row": "G",
+        "seat": 5,
+        "position": 5,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 6,
+        "position": 6,
+        "status": "Held"
+      },
+      {
+        "row": "G",
+        "seat": 7,
+        "position": 7,
+        "status": "Held"
+      },
+      {
+        "row": "G",
+        "seat": 8,
+        "position": 9,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 9,
+        "position": 10,
+        "status": "Held"
+      },
+      {
+        "row": "G",
+        "seat": 10,
+        "position": 11,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 11,
+        "position": 12,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 12,
+        "position": 13,
+        "status": "Open"
+      },
+      {
+        "row": "G",
+        "seat": 13,
+        "position": 14,
+        "status": "Sold"
+      },
+      {
+        "row": "G",
+        "seat": 14,
+        "position": 15,
+        "status": "Sold"
+      },
+      {
+        "row": "H",
+        "seat": 1,
+        "position": 1,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 2,
+        "position": 2,
+        "status": "Held"
+      },
+      {
+        "row": "H",
+        "seat": 3,
+        "position": 3,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 4,
+        "position": 4,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 5,
+        "position": 5,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 6,
+        "position": 6,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 7,
+        "position": 7,
+        "status": "Sold"
+      },
+      {
+        "row": "H",
+        "seat": 8,
+        "position": 9,
+        "status": "Held"
+      },
+      {
+        "row": "H",
+        "seat": 9,
+        "position": 10,
+        "status": "Sold"
+      },
+      {
+        "row": "H",
+        "seat": 10,
+        "position": 11,
+        "status": "Held"
+      },
+      {
+        "row": "H",
+        "seat": 11,
+        "position": 12,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 12,
+        "position": 13,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 13,
+        "position": 14,
+        "status": "Open"
+      },
+      {
+        "row": "H",
+        "seat": 14,
+        "position": 15,
+        "status": "Open"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "square",
+        "size": 260,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "position",
+          "type": "quantitative",
+          "axis": null,
+          "scale": {
+            "domain": [
+              0,
+              16
+            ]
+          }
+        },
+        "y": {
+          "field": "row",
+          "type": "ordinal",
+          "title": null,
+          "axis": {
+            "domain": false,
+            "ticks": false,
+            "labelFontWeight": "bold"
+          }
+        },
+        "color": {
+          "field": "status",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Sold",
+              "Held",
+              "Open"
+            ],
+            "range": [
+              "#64748B",
+              "#F59E0B",
+              "#0D9488"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "symbolType": "square"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "label": "Stage"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "fontWeight": "bold",
+        "opacity": 0.7,
+        "baseline": "bottom"
+      },
+      "encoding": {
+        "text": {
+          "field": "label"
+        },
+        "x": {
+          "datum": 8
+        },
+        "y": {
+          "value": -10
+        }
+      }
+    }
+  ]
+}

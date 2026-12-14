@@ -1,0 +1,83 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Sun and soil moisture in the allotment",
+  "data": {
+    "values": [
+      {
+        "plot": 1,
+        "sun": 7.5,
+        "moisture": 31,
+        "crop": "Beans"
+      },
+      {
+        "plot": 2,
+        "sun": 6.2,
+        "moisture": 42,
+        "crop": "Lettuce"
+      },
+      {
+        "plot": 3,
+        "sun": 8.1,
+        "moisture": 27,
+        "crop": "Squash"
+      },
+      {
+        "plot": 4,
+        "sun": 5.1,
+        "moisture": 48,
+        "crop": "Lettuce"
+      },
+      {
+        "plot": 5,
+        "sun": 7,
+        "moisture": 36,
+        "crop": "Beans"
+      },
+      {
+        "plot": 6,
+        "sun": 8.6,
+        "moisture": 24,
+        "crop": "Squash"
+      },
+      {
+        "plot": 7,
+        "sun": 6.6,
+        "moisture": 39,
+        "crop": "Beans"
+      },
+      {
+        "plot": 8,
+        "sun": 4.6,
+        "moisture": 52,
+        "crop": "Lettuce"
+      }
+    ]
+  },
+  "mark": {
+    "type": "square",
+    "size": 110
+  },
+  "encoding": {
+    "x": {
+      "field": "sun",
+      "type": "quantitative",
+      "title": "Sun per day (h)",
+      "scale": {
+        "zero": false
+      }
+    },
+    "y": {
+      "field": "moisture",
+      "type": "quantitative",
+      "title": "Soil moisture (%)",
+      "scale": {
+        "zero": false
+      }
+    },
+    "color": {
+      "field": "crop",
+      "type": "nominal",
+      "title": "Crop"
+    }
+  }
+}

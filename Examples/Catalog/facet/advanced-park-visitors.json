@@ -1,0 +1,431 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Visitors in six country parks",
+    "subtitle": "Thousands per month, 2026"
+  },
+  "data": {
+    "values": [
+      {
+        "park": "Alder wood",
+        "month": 1,
+        "visitors": 12
+      },
+      {
+        "park": "Alder wood",
+        "month": 2,
+        "visitors": 15.9
+      },
+      {
+        "park": "Alder wood",
+        "month": 3,
+        "visitors": 18
+      },
+      {
+        "park": "Alder wood",
+        "month": 4,
+        "visitors": 19.7
+      },
+      {
+        "park": "Alder wood",
+        "month": 5,
+        "visitors": 20.7
+      },
+      {
+        "park": "Alder wood",
+        "month": 6,
+        "visitors": 22.7
+      },
+      {
+        "park": "Alder wood",
+        "month": 7,
+        "visitors": 22.3
+      },
+      {
+        "park": "Alder wood",
+        "month": 8,
+        "visitors": 21.1
+      },
+      {
+        "park": "Alder wood",
+        "month": 9,
+        "visitors": 19.3
+      },
+      {
+        "park": "Alder wood",
+        "month": 10,
+        "visitors": 18.4
+      },
+      {
+        "park": "Alder wood",
+        "month": 11,
+        "visitors": 15.5
+      },
+      {
+        "park": "Alder wood",
+        "month": 12,
+        "visitors": 12.4
+      },
+      {
+        "park": "Beacon hill",
+        "month": 1,
+        "visitors": 8
+      },
+      {
+        "park": "Beacon hill",
+        "month": 2,
+        "visitors": 12.4
+      },
+      {
+        "park": "Beacon hill",
+        "month": 3,
+        "visitors": 14.9
+      },
+      {
+        "park": "Beacon hill",
+        "month": 4,
+        "visitors": 16.9
+      },
+      {
+        "park": "Beacon hill",
+        "month": 5,
+        "visitors": 18.2
+      },
+      {
+        "park": "Beacon hill",
+        "month": 6,
+        "visitors": 20.3
+      },
+      {
+        "park": "Beacon hill",
+        "month": 7,
+        "visitors": 19.9
+      },
+      {
+        "park": "Beacon hill",
+        "month": 8,
+        "visitors": 18.6
+      },
+      {
+        "park": "Beacon hill",
+        "month": 9,
+        "visitors": 16.5
+      },
+      {
+        "park": "Beacon hill",
+        "month": 10,
+        "visitors": 15.3
+      },
+      {
+        "park": "Beacon hill",
+        "month": 11,
+        "visitors": 12
+      },
+      {
+        "park": "Beacon hill",
+        "month": 12,
+        "visitors": 8.4
+      },
+      {
+        "park": "Clearwater",
+        "month": 1,
+        "visitors": 15
+      },
+      {
+        "park": "Clearwater",
+        "month": 2,
+        "visitors": 20.8
+      },
+      {
+        "park": "Clearwater",
+        "month": 3,
+        "visitors": 24.7
+      },
+      {
+        "park": "Clearwater",
+        "month": 4,
+        "visitors": 27.9
+      },
+      {
+        "park": "Clearwater",
+        "month": 5,
+        "visitors": 30
+      },
+      {
+        "park": "Clearwater",
+        "month": 6,
+        "visitors": 32.5
+      },
+      {
+        "park": "Clearwater",
+        "month": 7,
+        "visitors": 32.1
+      },
+      {
+        "park": "Clearwater",
+        "month": 8,
+        "visitors": 30.4
+      },
+      {
+        "park": "Clearwater",
+        "month": 9,
+        "visitors": 27.5
+      },
+      {
+        "park": "Clearwater",
+        "month": 10,
+        "visitors": 25.1
+      },
+      {
+        "park": "Clearwater",
+        "month": 11,
+        "visitors": 20.4
+      },
+      {
+        "park": "Clearwater",
+        "month": 12,
+        "visitors": 15.4
+      },
+      {
+        "park": "Dunmoor",
+        "month": 1,
+        "visitors": 5
+      },
+      {
+        "park": "Dunmoor",
+        "month": 2,
+        "visitors": 7.6
+      },
+      {
+        "park": "Dunmoor",
+        "month": 3,
+        "visitors": 8.5
+      },
+      {
+        "park": "Dunmoor",
+        "month": 4,
+        "visitors": 9.2
+      },
+      {
+        "park": "Dunmoor",
+        "month": 5,
+        "visitors": 9.5
+      },
+      {
+        "park": "Dunmoor",
+        "month": 6,
+        "visitors": 11.1
+      },
+      {
+        "park": "Dunmoor",
+        "month": 7,
+        "visitors": 10.7
+      },
+      {
+        "park": "Dunmoor",
+        "month": 8,
+        "visitors": 9.9
+      },
+      {
+        "park": "Dunmoor",
+        "month": 9,
+        "visitors": 8.8
+      },
+      {
+        "park": "Dunmoor",
+        "month": 10,
+        "visitors": 8.9
+      },
+      {
+        "park": "Dunmoor",
+        "month": 11,
+        "visitors": 7.2
+      },
+      {
+        "park": "Dunmoor",
+        "month": 12,
+        "visitors": 5.4
+      },
+      {
+        "park": "Eastmere",
+        "month": 1,
+        "visitors": 10
+      },
+      {
+        "park": "Eastmere",
+        "month": 2,
+        "visitors": 12.9
+      },
+      {
+        "park": "Eastmere",
+        "month": 3,
+        "visitors": 14
+      },
+      {
+        "park": "Eastmere",
+        "month": 4,
+        "visitors": 14.9
+      },
+      {
+        "park": "Eastmere",
+        "month": 5,
+        "visitors": 15.5
+      },
+      {
+        "park": "Eastmere",
+        "month": 6,
+        "visitors": 17.1
+      },
+      {
+        "park": "Eastmere",
+        "month": 7,
+        "visitors": 16.7
+      },
+      {
+        "park": "Eastmere",
+        "month": 8,
+        "visitors": 15.9
+      },
+      {
+        "park": "Eastmere",
+        "month": 9,
+        "visitors": 14.5
+      },
+      {
+        "park": "Eastmere",
+        "month": 10,
+        "visitors": 14.4
+      },
+      {
+        "park": "Eastmere",
+        "month": 11,
+        "visitors": 12.5
+      },
+      {
+        "park": "Eastmere",
+        "month": 12,
+        "visitors": 10.4
+      },
+      {
+        "park": "Foxglove",
+        "month": 1,
+        "visitors": 7
+      },
+      {
+        "park": "Foxglove",
+        "month": 2,
+        "visitors": 10.6
+      },
+      {
+        "park": "Foxglove",
+        "month": 3,
+        "visitors": 12.3
+      },
+      {
+        "park": "Foxglove",
+        "month": 4,
+        "visitors": 13.7
+      },
+      {
+        "park": "Foxglove",
+        "month": 5,
+        "visitors": 14.6
+      },
+      {
+        "park": "Foxglove",
+        "month": 6,
+        "visitors": 16.5
+      },
+      {
+        "park": "Foxglove",
+        "month": 7,
+        "visitors": 16.1
+      },
+      {
+        "park": "Foxglove",
+        "month": 8,
+        "visitors": 15
+      },
+      {
+        "park": "Foxglove",
+        "month": 9,
+        "visitors": 13.3
+      },
+      {
+        "park": "Foxglove",
+        "month": 10,
+        "visitors": 12.7
+      },
+      {
+        "park": "Foxglove",
+        "month": 11,
+        "visitors": 10.2
+      },
+      {
+        "park": "Foxglove",
+        "month": 12,
+        "visitors": 7.4
+      }
+    ]
+  },
+  "facet": {
+    "field": "park",
+    "type": "nominal",
+    "title": null,
+    "header": {
+      "labelFontSize": 12,
+      "labelFontWeight": "bold",
+      "labelAnchor": "start"
+    }
+  },
+  "columns": 3,
+  "spec": {
+    "width": 170,
+    "height": 90,
+    "encoding": {
+      "x": {
+        "field": "month",
+        "type": "quantitative",
+        "title": null,
+        "scale": {
+          "domain": [
+            1,
+            12
+          ]
+        },
+        "axis": {
+          "values": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "labelExpr": "['', 'Jan', '', '', 'Apr', '', '', 'Jul', '', '', 'Oct'][datum.value]"
+        }
+      },
+      "y": {
+        "field": "visitors",
+        "type": "quantitative",
+        "title": null,
+        "axis": {
+          "tickCount": 3
+        }
+      }
+    },
+    "layer": [
+      {
+        "mark": {
+          "type": "area",
+          "opacity": 0.25,
+          "interpolate": "monotone"
+        }
+      },
+      {
+        "mark": {
+          "type": "line",
+          "interpolate": "monotone"
+        }
+      }
+    ]
+  }
+}

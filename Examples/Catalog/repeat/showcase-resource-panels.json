@@ -1,0 +1,297 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Brookvale community centre, resource use in 2026",
+    "subtitle": "Monthly totals; the dashed line and label show the yearly average"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "month": "Jan",
+        "Energy (MWh)": 60,
+        "Water (m³)": 380,
+        "Waste (t)": 9.5
+      },
+      {
+        "month": "Feb",
+        "Energy (MWh)": 58.1,
+        "Water (m³)": 425,
+        "Waste (t)": 10.1
+      },
+      {
+        "month": "Mar",
+        "Energy (MWh)": 51.5,
+        "Water (m³)": 468,
+        "Waste (t)": 9.5
+      },
+      {
+        "month": "Apr",
+        "Energy (MWh)": 39.4,
+        "Water (m³)": 504,
+        "Waste (t)": 9
+      },
+      {
+        "month": "May",
+        "Energy (MWh)": 31.2,
+        "Water (m³)": 507,
+        "Waste (t)": 8.4
+      },
+      {
+        "month": "Jun",
+        "Energy (MWh)": 26.7,
+        "Water (m³)": 525,
+        "Waste (t)": 9
+      },
+      {
+        "month": "Jul",
+        "Energy (MWh)": 24.7,
+        "Water (m³)": 531,
+        "Waste (t)": 8.4
+      },
+      {
+        "month": "Aug",
+        "Energy (MWh)": 31.2,
+        "Water (m³)": 525,
+        "Waste (t)": 7.8
+      },
+      {
+        "month": "Sep",
+        "Energy (MWh)": 41.4,
+        "Water (m³)": 486,
+        "Waste (t)": 7.3
+      },
+      {
+        "month": "Oct",
+        "Energy (MWh)": 49.5,
+        "Water (m³)": 462,
+        "Waste (t)": 7.9
+      },
+      {
+        "month": "Nov",
+        "Energy (MWh)": 58.1,
+        "Water (m³)": 431,
+        "Waste (t)": 7.3
+      },
+      {
+        "month": "Dec",
+        "Energy (MWh)": 62,
+        "Water (m³)": 398,
+        "Waste (t)": 6.7
+      }
+    ]
+  },
+  "repeat": {
+    "column": [
+      "Energy (MWh)",
+      "Water (m³)",
+      "Waste (t)"
+    ]
+  },
+  "spacing": 26,
+  "spec": {
+    "width": 190,
+    "height": 140,
+    "layer": [
+      {
+        "mark": {
+          "type": "area",
+          "opacity": 0.18,
+          "interpolate": "monotone"
+        },
+        "encoding": {
+          "x": {
+            "field": "month",
+            "type": "ordinal",
+            "sort": null,
+            "title": null,
+            "scale": {
+              "padding": 0
+            },
+            "axis": {
+              "values": [
+                "Jan",
+                "Apr",
+                "Jul",
+                "Oct"
+              ],
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": {
+              "repeat": "column"
+            },
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "tickCount": 4
+            }
+          },
+          "color": {
+            "datum": {
+              "repeat": "column"
+            },
+            "legend": null
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.5,
+          "interpolate": "monotone"
+        },
+        "encoding": {
+          "x": {
+            "field": "month",
+            "type": "ordinal",
+            "sort": null
+          },
+          "y": {
+            "field": {
+              "repeat": "column"
+            },
+            "type": "quantitative"
+          },
+          "color": {
+            "datum": {
+              "repeat": "column"
+            },
+            "legend": null
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "rule",
+          "color": "#94A3B8",
+          "strokeDash": [
+            4,
+            4
+          ]
+        },
+        "encoding": {
+          "y": {
+            "aggregate": "mean",
+            "field": {
+              "repeat": "column"
+            },
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "align": "left",
+          "baseline": "bottom",
+          "fontSize": 13,
+          "fontWeight": "bold",
+          "x": 0,
+          "y": -12
+        },
+        "encoding": {
+          "text": {
+            "datum": {
+              "repeat": "column"
+            }
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "text",
+          "align": "right",
+          "baseline": "bottom",
+          "dy": -4,
+          "fontSize": 11,
+          "fontWeight": "bold",
+          "x": "width"
+        },
+        "encoding": {
+          "y": {
+            "aggregate": "mean",
+            "field": {
+              "repeat": "column"
+            },
+            "type": "quantitative"
+          },
+          "text": {
+            "aggregate": "mean",
+            "field": {
+              "repeat": "column"
+            },
+            "type": "quantitative",
+            "format": ",.1f"
+          }
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "y": "independent",
+      "color": "shared"
+    }
+  }
+}

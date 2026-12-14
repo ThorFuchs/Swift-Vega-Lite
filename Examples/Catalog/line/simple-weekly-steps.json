@@ -1,0 +1,56 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Steps walked this week",
+  "data": {
+    "values": [
+      {
+        "day": "Mon",
+        "steps": 6200
+      },
+      {
+        "day": "Tue",
+        "steps": 7400
+      },
+      {
+        "day": "Wed",
+        "steps": 5100
+      },
+      {
+        "day": "Thu",
+        "steps": 8800
+      },
+      {
+        "day": "Fri",
+        "steps": 7900
+      },
+      {
+        "day": "Sat",
+        "steps": 12400
+      },
+      {
+        "day": "Sun",
+        "steps": 9600
+      }
+    ]
+  },
+  "mark": {
+    "type": "line",
+    "point": true
+  },
+  "encoding": {
+    "x": {
+      "field": "day",
+      "type": "ordinal",
+      "sort": null,
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "steps",
+      "type": "quantitative",
+      "title": "Steps"
+    }
+  }
+}

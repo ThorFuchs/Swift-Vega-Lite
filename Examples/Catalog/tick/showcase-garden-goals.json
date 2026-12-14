@@ -1,0 +1,200 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Community garden, season goals",
+    "subtitle": "Bar shows the result; the coral tick shows the target; shades mark poor, fair and good"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10,
+      "grid": false
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155",
+      "labelAngle": 0,
+      "labelAlign": "right",
+      "labelAnchor": "middle",
+      "labelFontSize": 12,
+      "labelPadding": 10
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "goal": "Harvest (kg)",
+        "poor": 400,
+        "fair": 650,
+        "good": 900,
+        "actual": 712,
+        "target": 800
+      },
+      {
+        "goal": "Volunteer hours",
+        "poor": 600,
+        "fair": 1000,
+        "good": 1400,
+        "actual": 1180,
+        "target": 1100
+      },
+      {
+        "goal": "Workshops held",
+        "poor": 8,
+        "fair": 14,
+        "good": 20,
+        "actual": 11,
+        "target": 16
+      },
+      {
+        "goal": "Compost made (t)",
+        "poor": 2,
+        "fair": 4,
+        "good": 6,
+        "actual": 4.6,
+        "target": 5
+      },
+      {
+        "goal": "Rainwater kept (m³)",
+        "poor": 30,
+        "fair": 55,
+        "good": 80,
+        "actual": 63,
+        "target": 60
+      }
+    ]
+  },
+  "facet": {
+    "row": {
+      "field": "goal",
+      "type": "nominal",
+      "sort": null,
+      "title": null
+    }
+  },
+  "spacing": 10,
+  "spec": {
+    "width": 420,
+    "height": 26,
+    "layer": [
+      {
+        "mark": {
+          "type": "bar",
+          "color": "#94A3B8",
+          "opacity": 0.18
+        },
+        "encoding": {
+          "x": {
+            "field": "good",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "tickCount": 5
+            }
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "bar",
+          "color": "#94A3B8",
+          "opacity": 0.3
+        },
+        "encoding": {
+          "x": {
+            "field": "fair",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "bar",
+          "color": "#94A3B8",
+          "opacity": 0.45
+        },
+        "encoding": {
+          "x": {
+            "field": "poor",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "bar",
+          "color": "#0D9488",
+          "size": 8
+        },
+        "encoding": {
+          "x": {
+            "field": "actual",
+            "type": "quantitative"
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "tick",
+          "color": "#F97362",
+          "thickness": 3,
+          "size": 20
+        },
+        "encoding": {
+          "x": {
+            "field": "target",
+            "type": "quantitative"
+          }
+        }
+      }
+    ]
+  },
+  "resolve": {
+    "scale": {
+      "x": "independent"
+    }
+  }
+}

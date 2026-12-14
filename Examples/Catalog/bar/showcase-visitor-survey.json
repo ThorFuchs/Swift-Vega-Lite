@@ -1,0 +1,380 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "What visitors think of the park",
+    "subtitle": "Share of 1,240 survey answers, centred on the neutral answer"
+  },
+  "width": 460,
+  "height": 230,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10,
+      "grid": false
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": true
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "question": "The new trail signs are easy to read",
+        "response": "Strongly disagree",
+        "order": 1,
+        "share": 3
+      },
+      {
+        "question": "The new trail signs are easy to read",
+        "response": "Disagree",
+        "order": 2,
+        "share": 6
+      },
+      {
+        "question": "The new trail signs are easy to read",
+        "response": "Neutral",
+        "order": 3,
+        "share": 11
+      },
+      {
+        "question": "The new trail signs are easy to read",
+        "response": "Agree",
+        "order": 4,
+        "share": 42
+      },
+      {
+        "question": "The new trail signs are easy to read",
+        "response": "Strongly agree",
+        "order": 5,
+        "share": 38
+      },
+      {
+        "question": "Rest areas are where I need them",
+        "response": "Strongly disagree",
+        "order": 1,
+        "share": 6
+      },
+      {
+        "question": "Rest areas are where I need them",
+        "response": "Disagree",
+        "order": 2,
+        "share": 14
+      },
+      {
+        "question": "Rest areas are where I need them",
+        "response": "Neutral",
+        "order": 3,
+        "share": 22
+      },
+      {
+        "question": "Rest areas are where I need them",
+        "response": "Agree",
+        "order": 4,
+        "share": 37
+      },
+      {
+        "question": "Rest areas are where I need them",
+        "response": "Strongly agree",
+        "order": 5,
+        "share": 21
+      },
+      {
+        "question": "The trail app helps me plan a walk",
+        "response": "Strongly disagree",
+        "order": 1,
+        "share": 9
+      },
+      {
+        "question": "The trail app helps me plan a walk",
+        "response": "Disagree",
+        "order": 2,
+        "share": 17
+      },
+      {
+        "question": "The trail app helps me plan a walk",
+        "response": "Neutral",
+        "order": 3,
+        "share": 25
+      },
+      {
+        "question": "The trail app helps me plan a walk",
+        "response": "Agree",
+        "order": 4,
+        "share": 31
+      },
+      {
+        "question": "The trail app helps me plan a walk",
+        "response": "Strongly agree",
+        "order": 5,
+        "share": 18
+      },
+      {
+        "question": "Parking at trailheads is sufficient",
+        "response": "Strongly disagree",
+        "order": 1,
+        "share": 21
+      },
+      {
+        "question": "Parking at trailheads is sufficient",
+        "response": "Disagree",
+        "order": 2,
+        "share": 31
+      },
+      {
+        "question": "Parking at trailheads is sufficient",
+        "response": "Neutral",
+        "order": 3,
+        "share": 18
+      },
+      {
+        "question": "Parking at trailheads is sufficient",
+        "response": "Agree",
+        "order": 4,
+        "share": 20
+      },
+      {
+        "question": "Parking at trailheads is sufficient",
+        "response": "Strongly agree",
+        "order": 5,
+        "share": 10
+      },
+      {
+        "question": "I would recommend the park to a friend",
+        "response": "Strongly disagree",
+        "order": 1,
+        "share": 2
+      },
+      {
+        "question": "I would recommend the park to a friend",
+        "response": "Disagree",
+        "order": 2,
+        "share": 4
+      },
+      {
+        "question": "I would recommend the park to a friend",
+        "response": "Neutral",
+        "order": 3,
+        "share": 9
+      },
+      {
+        "question": "I would recommend the park to a friend",
+        "response": "Agree",
+        "order": 4,
+        "share": 35
+      },
+      {
+        "question": "I would recommend the park to a friend",
+        "response": "Strongly agree",
+        "order": 5,
+        "share": 50
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "datum.order < 3 ? datum.share : datum.order == 3 ? datum.share / 2 : 0",
+      "as": "negative"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "negative",
+          "as": "offset"
+        }
+      ],
+      "groupby": [
+        "question"
+      ]
+    },
+    {
+      "window": [
+        {
+          "op": "sum",
+          "field": "share",
+          "as": "cumulative"
+        }
+      ],
+      "groupby": [
+        "question"
+      ],
+      "sort": [
+        {
+          "field": "order"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.cumulative - datum.share - datum.offset",
+      "as": "start"
+    },
+    {
+      "calculate": "datum.cumulative - datum.offset",
+      "as": "end"
+    },
+    {
+      "calculate": "(datum.start + datum.end) / 2",
+      "as": "middle"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "question",
+      "type": "nominal",
+      "sort": null,
+      "title": null,
+      "axis": {
+        "domain": false,
+        "ticks": false,
+        "labelPadding": 10,
+        "labelLimit": 260
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "height": {
+          "band": 0.7
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "start",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              -60,
+              100
+            ]
+          },
+          "axis": {
+            "labelExpr": "abs(datum.value) + '%'",
+            "tickCount": 8
+          }
+        },
+        "x2": {
+          "field": "end"
+        },
+        "color": {
+          "field": "response",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Strongly disagree",
+              "Disagree",
+              "Neutral",
+              "Agree",
+              "Strongly agree"
+            ],
+            "range": [
+              "#E11D48",
+              "#FDA4AF",
+              "#CBD5E1",
+              "#5EEAD4",
+              "#0D9488"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "square",
+            "labelFontSize": 11
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.share >= 9"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 10,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "middle",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "share",
+          "type": "quantitative",
+          "format": ".0f"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.order == 1 || datum.order == 5",
+            "value": "#FFFFFF"
+          },
+          "value": "#1E293B"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "datum": 0
+        }
+      }
+    }
+  ]
+}

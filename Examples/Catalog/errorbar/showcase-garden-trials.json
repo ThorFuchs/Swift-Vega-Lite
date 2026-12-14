@@ -1,0 +1,297 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Which garden practices raised yields?",
+    "subtitle": "Change in vegetable yield versus untreated beds, with 95% intervals, 64 allotments"
+  },
+  "width": 380,
+  "height": 300,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle",
+      "orient": "bottom"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisY": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 12
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "practice": "Mulching",
+        "area": "Soil",
+        "estimate": 9,
+        "low": 3,
+        "high": 15,
+        "label": "+9% (3 to 15)"
+      },
+      {
+        "practice": "Compost top-dressing",
+        "area": "Soil",
+        "estimate": 14,
+        "low": 6,
+        "high": 22,
+        "label": "+14% (6 to 22)"
+      },
+      {
+        "practice": "Cover crops",
+        "area": "Soil",
+        "estimate": 6,
+        "low": -2,
+        "high": 14,
+        "label": "+6% (−2 to 14)"
+      },
+      {
+        "practice": "Drip irrigation",
+        "area": "Water",
+        "estimate": 17,
+        "low": 11,
+        "high": 23,
+        "label": "+17% (11 to 23)"
+      },
+      {
+        "practice": "Rain barrels",
+        "area": "Water",
+        "estimate": 4,
+        "low": -3,
+        "high": 11,
+        "label": "+4% (−3 to 11)"
+      },
+      {
+        "practice": "Companion planting",
+        "area": "Pests",
+        "estimate": 3,
+        "low": -6,
+        "high": 12,
+        "label": "+3% (−6 to 12)"
+      },
+      {
+        "practice": "Insect netting",
+        "area": "Pests",
+        "estimate": 12,
+        "low": 5,
+        "high": 19,
+        "label": "+12% (5 to 19)"
+      },
+      {
+        "practice": "Beetle banks",
+        "area": "Pests",
+        "estimate": -2,
+        "low": -9,
+        "high": 5,
+        "label": "−2% (−9 to 5)"
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "practice",
+      "type": "nominal",
+      "title": null,
+      "sort": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8",
+        "strokeDash": [
+          4,
+          4
+        ]
+      },
+      "encoding": {
+        "x": {
+          "datum": 0
+        },
+        "y": null
+      }
+    },
+    {
+      "mark": {
+        "type": "errorbar",
+        "ticks": {
+          "size": 7
+        },
+        "thickness": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "low",
+          "type": "quantitative",
+          "title": "Change in yield (%)",
+          "scale": {
+            "domain": [
+              -15,
+              25
+            ]
+          }
+        },
+        "x2": {
+          "field": "high"
+        },
+        "color": {
+          "field": "area",
+          "type": "nominal",
+          "title": "Practice area"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "square",
+        "size": 80,
+        "opacity": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "estimate",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "area",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "value": 392
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": -1,
+            "text": "← lower yield",
+            "align": "right"
+          },
+          {
+            "x": 1,
+            "text": "higher yield →",
+            "align": "left"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.align == 'right'"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "baseline": "bottom",
+            "fontSize": 10,
+            "opacity": 0.6,
+            "dy": -4
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "text"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.align == 'left'"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "bottom",
+            "fontSize": 10,
+            "opacity": 0.6,
+            "dy": -4
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "text"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

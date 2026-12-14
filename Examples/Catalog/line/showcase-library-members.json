@@ -1,0 +1,747 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "The redesigned phone app pulled ahead",
+    "subtitle": "Monthly active members of the city library service, thousands, 2024–2026"
+  },
+  "width": 560,
+  "height": 300,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "month": "2024-01-01T00:00",
+        "platform": "Phone app",
+        "members": 44.6
+      },
+      {
+        "month": "2024-01-01T00:00",
+        "platform": "Website",
+        "members": 60
+      },
+      {
+        "month": "2024-01-01T00:00",
+        "platform": "Tablet app",
+        "members": 17.3
+      },
+      {
+        "month": "2024-02-01T00:00",
+        "platform": "Phone app",
+        "members": 46.7
+      },
+      {
+        "month": "2024-02-01T00:00",
+        "platform": "Website",
+        "members": 61.6
+      },
+      {
+        "month": "2024-02-01T00:00",
+        "platform": "Tablet app",
+        "members": 20.8
+      },
+      {
+        "month": "2024-03-01T00:00",
+        "platform": "Phone app",
+        "members": 51.6
+      },
+      {
+        "month": "2024-03-01T00:00",
+        "platform": "Website",
+        "members": 64.8
+      },
+      {
+        "month": "2024-03-01T00:00",
+        "platform": "Tablet app",
+        "members": 21.3
+      },
+      {
+        "month": "2024-04-01T00:00",
+        "platform": "Phone app",
+        "members": 53.5
+      },
+      {
+        "month": "2024-04-01T00:00",
+        "platform": "Website",
+        "members": 65.9
+      },
+      {
+        "month": "2024-04-01T00:00",
+        "platform": "Tablet app",
+        "members": 21.6
+      },
+      {
+        "month": "2024-05-01T00:00",
+        "platform": "Phone app",
+        "members": 57.2
+      },
+      {
+        "month": "2024-05-01T00:00",
+        "platform": "Website",
+        "members": 65.2
+      },
+      {
+        "month": "2024-05-01T00:00",
+        "platform": "Tablet app",
+        "members": 21.6
+      },
+      {
+        "month": "2024-06-01T00:00",
+        "platform": "Phone app",
+        "members": 59.2
+      },
+      {
+        "month": "2024-06-01T00:00",
+        "platform": "Website",
+        "members": 65.5
+      },
+      {
+        "month": "2024-06-01T00:00",
+        "platform": "Tablet app",
+        "members": 23.7
+      },
+      {
+        "month": "2024-07-01T00:00",
+        "platform": "Phone app",
+        "members": 57.3
+      },
+      {
+        "month": "2024-07-01T00:00",
+        "platform": "Website",
+        "members": 62.4
+      },
+      {
+        "month": "2024-07-01T00:00",
+        "platform": "Tablet app",
+        "members": 22.2
+      },
+      {
+        "month": "2024-08-01T00:00",
+        "platform": "Phone app",
+        "members": 58.5
+      },
+      {
+        "month": "2024-08-01T00:00",
+        "platform": "Website",
+        "members": 64
+      },
+      {
+        "month": "2024-08-01T00:00",
+        "platform": "Tablet app",
+        "members": 22.3
+      },
+      {
+        "month": "2024-09-01T00:00",
+        "platform": "Phone app",
+        "members": 57.5
+      },
+      {
+        "month": "2024-09-01T00:00",
+        "platform": "Website",
+        "members": 59.6
+      },
+      {
+        "month": "2024-09-01T00:00",
+        "platform": "Tablet app",
+        "members": 20.9
+      },
+      {
+        "month": "2024-10-01T00:00",
+        "platform": "Phone app",
+        "members": 61.2
+      },
+      {
+        "month": "2024-10-01T00:00",
+        "platform": "Website",
+        "members": 60.2
+      },
+      {
+        "month": "2024-10-01T00:00",
+        "platform": "Tablet app",
+        "members": 19.8
+      },
+      {
+        "month": "2024-11-01T00:00",
+        "platform": "Phone app",
+        "members": 61.2
+      },
+      {
+        "month": "2024-11-01T00:00",
+        "platform": "Website",
+        "members": 61.3
+      },
+      {
+        "month": "2024-11-01T00:00",
+        "platform": "Tablet app",
+        "members": 20.7
+      },
+      {
+        "month": "2024-12-01T00:00",
+        "platform": "Phone app",
+        "members": 63
+      },
+      {
+        "month": "2024-12-01T00:00",
+        "platform": "Website",
+        "members": 63.7
+      },
+      {
+        "month": "2024-12-01T00:00",
+        "platform": "Tablet app",
+        "members": 23.6
+      },
+      {
+        "month": "2025-01-01T00:00",
+        "platform": "Phone app",
+        "members": 67.1
+      },
+      {
+        "month": "2025-01-01T00:00",
+        "platform": "Website",
+        "members": 62.7
+      },
+      {
+        "month": "2025-01-01T00:00",
+        "platform": "Tablet app",
+        "members": 25.3
+      },
+      {
+        "month": "2025-02-01T00:00",
+        "platform": "Phone app",
+        "members": 70.9
+      },
+      {
+        "month": "2025-02-01T00:00",
+        "platform": "Website",
+        "members": 67.6
+      },
+      {
+        "month": "2025-02-01T00:00",
+        "platform": "Tablet app",
+        "members": 24.7
+      },
+      {
+        "month": "2025-03-01T00:00",
+        "platform": "Phone app",
+        "members": 72.7
+      },
+      {
+        "month": "2025-03-01T00:00",
+        "platform": "Website",
+        "members": 70.6
+      },
+      {
+        "month": "2025-03-01T00:00",
+        "platform": "Tablet app",
+        "members": 26.1
+      },
+      {
+        "month": "2025-04-01T00:00",
+        "platform": "Phone app",
+        "members": 83
+      },
+      {
+        "month": "2025-04-01T00:00",
+        "platform": "Website",
+        "members": 66.2
+      },
+      {
+        "month": "2025-04-01T00:00",
+        "platform": "Tablet app",
+        "members": 30.2
+      },
+      {
+        "month": "2025-05-01T00:00",
+        "platform": "Phone app",
+        "members": 85
+      },
+      {
+        "month": "2025-05-01T00:00",
+        "platform": "Website",
+        "members": 67.9
+      },
+      {
+        "month": "2025-05-01T00:00",
+        "platform": "Tablet app",
+        "members": 28.8
+      },
+      {
+        "month": "2025-06-01T00:00",
+        "platform": "Phone app",
+        "members": 88.2
+      },
+      {
+        "month": "2025-06-01T00:00",
+        "platform": "Website",
+        "members": 65.3
+      },
+      {
+        "month": "2025-06-01T00:00",
+        "platform": "Tablet app",
+        "members": 30.9
+      },
+      {
+        "month": "2025-07-01T00:00",
+        "platform": "Phone app",
+        "members": 92.6
+      },
+      {
+        "month": "2025-07-01T00:00",
+        "platform": "Website",
+        "members": 64.3
+      },
+      {
+        "month": "2025-07-01T00:00",
+        "platform": "Tablet app",
+        "members": 29
+      },
+      {
+        "month": "2025-08-01T00:00",
+        "platform": "Phone app",
+        "members": 93.4
+      },
+      {
+        "month": "2025-08-01T00:00",
+        "platform": "Website",
+        "members": 63.9
+      },
+      {
+        "month": "2025-08-01T00:00",
+        "platform": "Tablet app",
+        "members": 27.6
+      },
+      {
+        "month": "2025-09-01T00:00",
+        "platform": "Phone app",
+        "members": 94.3
+      },
+      {
+        "month": "2025-09-01T00:00",
+        "platform": "Website",
+        "members": 63.3
+      },
+      {
+        "month": "2025-09-01T00:00",
+        "platform": "Tablet app",
+        "members": 27
+      },
+      {
+        "month": "2025-10-01T00:00",
+        "platform": "Phone app",
+        "members": 94.9
+      },
+      {
+        "month": "2025-10-01T00:00",
+        "platform": "Website",
+        "members": 62.9
+      },
+      {
+        "month": "2025-10-01T00:00",
+        "platform": "Tablet app",
+        "members": 27.6
+      },
+      {
+        "month": "2025-11-01T00:00",
+        "platform": "Phone app",
+        "members": 100.8
+      },
+      {
+        "month": "2025-11-01T00:00",
+        "platform": "Website",
+        "members": 62.9
+      },
+      {
+        "month": "2025-11-01T00:00",
+        "platform": "Tablet app",
+        "members": 26.7
+      },
+      {
+        "month": "2025-12-01T00:00",
+        "platform": "Phone app",
+        "members": 104.3
+      },
+      {
+        "month": "2025-12-01T00:00",
+        "platform": "Website",
+        "members": 61
+      },
+      {
+        "month": "2025-12-01T00:00",
+        "platform": "Tablet app",
+        "members": 28.8
+      },
+      {
+        "month": "2026-01-01T00:00",
+        "platform": "Phone app",
+        "members": 109.5
+      },
+      {
+        "month": "2026-01-01T00:00",
+        "platform": "Website",
+        "members": 63.5
+      },
+      {
+        "month": "2026-01-01T00:00",
+        "platform": "Tablet app",
+        "members": 30.1
+      },
+      {
+        "month": "2026-02-01T00:00",
+        "platform": "Phone app",
+        "members": 111.8
+      },
+      {
+        "month": "2026-02-01T00:00",
+        "platform": "Website",
+        "members": 66.5
+      },
+      {
+        "month": "2026-02-01T00:00",
+        "platform": "Tablet app",
+        "members": 30.6
+      },
+      {
+        "month": "2026-03-01T00:00",
+        "platform": "Phone app",
+        "members": 114
+      },
+      {
+        "month": "2026-03-01T00:00",
+        "platform": "Website",
+        "members": 69.3
+      },
+      {
+        "month": "2026-03-01T00:00",
+        "platform": "Tablet app",
+        "members": 33.4
+      },
+      {
+        "month": "2026-04-01T00:00",
+        "platform": "Phone app",
+        "members": 119.3
+      },
+      {
+        "month": "2026-04-01T00:00",
+        "platform": "Website",
+        "members": 67
+      },
+      {
+        "month": "2026-04-01T00:00",
+        "platform": "Tablet app",
+        "members": 34.4
+      },
+      {
+        "month": "2026-05-01T00:00",
+        "platform": "Phone app",
+        "members": 122.8
+      },
+      {
+        "month": "2026-05-01T00:00",
+        "platform": "Website",
+        "members": 68.6
+      },
+      {
+        "month": "2026-05-01T00:00",
+        "platform": "Tablet app",
+        "members": 35.9
+      },
+      {
+        "month": "2026-06-01T00:00",
+        "platform": "Phone app",
+        "members": 124.7
+      },
+      {
+        "month": "2026-06-01T00:00",
+        "platform": "Website",
+        "members": 71.3
+      },
+      {
+        "month": "2026-06-01T00:00",
+        "platform": "Tablet app",
+        "members": 37.8
+      },
+      {
+        "month": "2026-07-01T00:00",
+        "platform": "Phone app",
+        "members": 128.4
+      },
+      {
+        "month": "2026-07-01T00:00",
+        "platform": "Website",
+        "members": 66.2
+      },
+      {
+        "month": "2026-07-01T00:00",
+        "platform": "Tablet app",
+        "members": 36.4
+      },
+      {
+        "month": "2026-08-01T00:00",
+        "platform": "Phone app",
+        "members": 129.5
+      },
+      {
+        "month": "2026-08-01T00:00",
+        "platform": "Website",
+        "members": 66.4
+      },
+      {
+        "month": "2026-08-01T00:00",
+        "platform": "Tablet app",
+        "members": 37.3
+      },
+      {
+        "month": "2026-09-01T00:00",
+        "platform": "Phone app",
+        "members": 131.7
+      },
+      {
+        "month": "2026-09-01T00:00",
+        "platform": "Website",
+        "members": 64.7
+      },
+      {
+        "month": "2026-09-01T00:00",
+        "platform": "Tablet app",
+        "members": 33.9
+      },
+      {
+        "month": "2026-10-01T00:00",
+        "platform": "Phone app",
+        "members": 131.5
+      },
+      {
+        "month": "2026-10-01T00:00",
+        "platform": "Website",
+        "members": 64.1
+      },
+      {
+        "month": "2026-10-01T00:00",
+        "platform": "Tablet app",
+        "members": 34.6
+      },
+      {
+        "month": "2026-11-01T00:00",
+        "platform": "Phone app",
+        "members": 132.1
+      },
+      {
+        "month": "2026-11-01T00:00",
+        "platform": "Website",
+        "members": 59.9
+      },
+      {
+        "month": "2026-11-01T00:00",
+        "platform": "Tablet app",
+        "members": 34
+      },
+      {
+        "month": "2026-12-01T00:00",
+        "platform": "Phone app",
+        "members": 137.6
+      },
+      {
+        "month": "2026-12-01T00:00",
+        "platform": "Website",
+        "members": 60.5
+      },
+      {
+        "month": "2026-12-01T00:00",
+        "platform": "Tablet app",
+        "members": 34.3
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "format": "%b %Y",
+        "tickCount": {
+          "interval": "month",
+          "step": 6
+        }
+      }
+    },
+    "y": {
+      "field": "members",
+      "type": "quantitative",
+      "title": null
+    },
+    "color": {
+      "field": "platform",
+      "type": "nominal",
+      "legend": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5,
+        "interpolate": "monotone"
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "month",
+            "equal": {
+              "year": 2026,
+              "month": 12,
+              "date": 1
+            }
+          }
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "size": 70,
+        "opacity": 1
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "month",
+            "equal": {
+              "year": 2026,
+              "month": 12,
+              "date": 1
+            }
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "platform"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "month": "2025-04-01T00:00",
+            "note": "Phone app redesign"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              4,
+              4
+            ]
+          },
+          "encoding": {
+            "x": {
+              "field": "month",
+              "type": "temporal"
+            },
+            "color": {
+              "value": "#94A3B8"
+            },
+            "y": null
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 6,
+            "dy": 2,
+            "fontSize": 11,
+            "fontStyle": "italic"
+          },
+          "encoding": {
+            "x": {
+              "field": "month",
+              "type": "temporal"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "note"
+            },
+            "color": null
+          }
+        }
+      ]
+    }
+  ]
+}

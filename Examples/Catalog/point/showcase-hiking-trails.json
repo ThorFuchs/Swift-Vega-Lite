@@ -1,0 +1,365 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Fourteen trails, three landscapes",
+    "subtitle": "Length against climbing; bubble area shows visitors per summer weekend"
+  },
+  "width": 520,
+  "height": 320,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle",
+      "orient": "top"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "trail": "Fern gully",
+        "length": 6.5,
+        "gain": 240,
+        "visitors": 31,
+        "region": "Lake district"
+      },
+      {
+        "trail": "Heron walk",
+        "length": 4.2,
+        "gain": 60,
+        "visitors": 54,
+        "region": "Lake district"
+      },
+      {
+        "trail": "Two lakes",
+        "length": 13.8,
+        "gain": 410,
+        "visitors": 22,
+        "region": "Lake district"
+      },
+      {
+        "trail": "Birch circuit",
+        "length": 9.1,
+        "gain": 330,
+        "visitors": 18,
+        "region": "Lake district"
+      },
+      {
+        "trail": "Granite stairs",
+        "length": 7.9,
+        "gain": 880,
+        "visitors": 14,
+        "region": "North ridge"
+      },
+      {
+        "trail": "Eagle crest",
+        "length": 16.5,
+        "gain": 1240,
+        "visitors": 9,
+        "region": "North ridge"
+      },
+      {
+        "trail": "Saddle traverse",
+        "length": 21,
+        "gain": 1460,
+        "visitors": 6,
+        "region": "North ridge"
+      },
+      {
+        "trail": "Cloud meadow",
+        "length": 11.2,
+        "gain": 720,
+        "visitors": 17,
+        "region": "North ridge"
+      },
+      {
+        "trail": "Lookout spur",
+        "length": 3.6,
+        "gain": 410,
+        "visitors": 26,
+        "region": "North ridge"
+      },
+      {
+        "trail": "Dune path",
+        "length": 5.4,
+        "gain": 90,
+        "visitors": 47,
+        "region": "Coast"
+      },
+      {
+        "trail": "Lighthouse loop",
+        "length": 8.8,
+        "gain": 180,
+        "visitors": 38,
+        "region": "Coast"
+      },
+      {
+        "trail": "Cliff top",
+        "length": 14.6,
+        "gain": 520,
+        "visitors": 19,
+        "region": "Coast"
+      },
+      {
+        "trail": "Seal bay",
+        "length": 3.1,
+        "gain": 40,
+        "visitors": 41,
+        "region": "Coast"
+      },
+      {
+        "trail": "Smugglers cove",
+        "length": 18.2,
+        "gain": 690,
+        "visitors": 8,
+        "region": "Coast"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8",
+        "strokeDash": [
+          4,
+          4
+        ]
+      },
+      "encoding": {
+        "x": {
+          "aggregate": "median",
+          "field": "length",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8",
+        "strokeDash": [
+          4,
+          4
+        ]
+      },
+      "encoding": {
+        "y": {
+          "aggregate": "median",
+          "field": "gain",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "opacity": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "length",
+          "type": "quantitative",
+          "title": "Length (km)",
+          "scale": {
+            "domain": [
+              0,
+              24
+            ]
+          }
+        },
+        "y": {
+          "field": "gain",
+          "type": "quantitative",
+          "title": "Total climb (m)",
+          "scale": {
+            "domain": [
+              0,
+              1600
+            ]
+          }
+        },
+        "size": {
+          "field": "visitors",
+          "type": "quantitative",
+          "title": "Visitors (hundreds)",
+          "scale": {
+            "range": [
+              40,
+              900
+            ]
+          },
+          "legend": {
+            "values": [
+              10,
+              30,
+              50
+            ],
+            "symbolFillColor": "#94A3B8",
+            "symbolStrokeColor": "#94A3B8"
+          }
+        },
+        "color": {
+          "field": "region",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Lake district",
+            "North ridge",
+            "Coast"
+          ]
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "trail",
+            "oneOf": [
+              "Saddle traverse",
+              "Eagle crest",
+              "Granite stairs",
+              "Smugglers cove",
+              "Lighthouse loop",
+              "Two lakes"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 10,
+        "dy": -8,
+        "fontSize": 11
+      },
+      "encoding": {
+        "x": {
+          "field": "length",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "gain",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "trail"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 23.5,
+            "y": 1560,
+            "note": "Long and steep"
+          },
+          {
+            "x": 23.5,
+            "y": 40,
+            "note": "Long and gentle"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "fontSize": 11,
+        "fontStyle": "italic",
+        "opacity": 0.6
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "note"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 0.5,
+            "y": 1560,
+            "note": "Short and steep"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "fontSize": 11,
+        "fontStyle": "italic",
+        "opacity": 0.6
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "note"
+        }
+      }
+    }
+  ]
+}

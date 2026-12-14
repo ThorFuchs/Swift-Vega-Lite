@@ -2,6 +2,27 @@
 
 ## 0.1.0 (2026-12-14)
 
+- The dark theme, and a custom theme with a text color, draw rules, error bar
+  whiskers, box plot whiskers and whisker ticks and the interval selection brush
+  in the text color instead of Vega-Lite's black, which was nearly invisible on
+  a dark background. Colors set on the mark still win. All 63 catalogue
+  examples are now dark-safe.
+- The Chart options guide and the README list the `config` settings each theme
+  sets, and so what `lockTheme` overrides and what a chart keeps.
+- `Documentation/KNOWN-UPSTREAM-ISSUES.md` lists the Vega-Lite 6.5.0 behaviours
+  that charts need to work around.
+
+- An example catalogue in `Examples/Catalog`: 63 charts in three tiers
+  (simple, advanced, showcase) for every mark the package draws and for the
+  composition operators and transforms, with a `catalog.json` manifest.
+  `CatalogTests` and the Node engine test render every example in CI;
+  Swift-Diagram-Gallery copies the folder.
+- On macOS and iOS, the PDF of `Artwork` comes from
+  [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) 0.1.0: drawn
+  off the main actor, with searchable text, and without starting a web view.
+  visionOS keeps the WebKit path, because VectorKit's Rust bridge isn't built
+  for it.
+
 First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
 

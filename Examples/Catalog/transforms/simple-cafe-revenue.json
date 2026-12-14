@@ -1,0 +1,84 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Café revenue per item on Saturday",
+  "width": 280,
+  "data": {
+    "values": [
+      {
+        "item": "Scone",
+        "quantity": 14,
+        "price": 2.5
+      },
+      {
+        "item": "Muffin",
+        "quantity": 9,
+        "price": 3
+      },
+      {
+        "item": "Scone",
+        "quantity": 11,
+        "price": 2.5
+      },
+      {
+        "item": "Brownie",
+        "quantity": 7,
+        "price": 3.5
+      },
+      {
+        "item": "Muffin",
+        "quantity": 12,
+        "price": 3
+      },
+      {
+        "item": "Tart",
+        "quantity": 4,
+        "price": 4.5
+      },
+      {
+        "item": "Brownie",
+        "quantity": 10,
+        "price": 3.5
+      },
+      {
+        "item": "Tart",
+        "quantity": 6,
+        "price": 4.5
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "datum.quantity * datum.price",
+      "as": "revenue"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "sum",
+          "field": "revenue",
+          "as": "total"
+        }
+      ],
+      "groupby": [
+        "item"
+      ]
+    }
+  ],
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "item",
+      "type": "nominal",
+      "sort": "-y",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "total",
+      "type": "quantitative",
+      "title": "Revenue"
+    }
+  }
+}

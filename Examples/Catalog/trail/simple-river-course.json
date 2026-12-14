@@ -1,0 +1,76 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "The Wend from spring to sea",
+  "data": {
+    "values": [
+      {
+        "km": 0,
+        "elevation": 620,
+        "width": 3
+      },
+      {
+        "km": 8,
+        "elevation": 456,
+        "width": 4
+      },
+      {
+        "km": 16,
+        "elevation": 335,
+        "width": 7
+      },
+      {
+        "km": 24,
+        "elevation": 246,
+        "width": 11
+      },
+      {
+        "km": 32,
+        "elevation": 181,
+        "width": 17
+      },
+      {
+        "km": 40,
+        "elevation": 133,
+        "width": 26
+      },
+      {
+        "km": 48,
+        "elevation": 98,
+        "width": 35
+      },
+      {
+        "km": 56,
+        "elevation": 72,
+        "width": 47
+      },
+      {
+        "km": 64,
+        "elevation": 53,
+        "width": 61
+      },
+      {
+        "km": 72,
+        "elevation": 39,
+        "width": 76
+      }
+    ]
+  },
+  "mark": "trail",
+  "encoding": {
+    "x": {
+      "field": "km",
+      "type": "quantitative",
+      "title": "Distance from the spring (km)"
+    },
+    "y": {
+      "field": "elevation",
+      "type": "quantitative",
+      "title": "Elevation (m)"
+    },
+    "size": {
+      "field": "width",
+      "type": "quantitative",
+      "title": "River width (m)"
+    }
+  }
+}

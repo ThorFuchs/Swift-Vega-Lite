@@ -1,0 +1,118 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Honey harvest per hive",
+  "data": {
+    "values": [
+      {
+        "apiary": "Orchard",
+        "frames": 5,
+        "honey": 12.6
+      },
+      {
+        "apiary": "Orchard",
+        "frames": 9,
+        "honey": 24.2
+      },
+      {
+        "apiary": "Orchard",
+        "frames": 9,
+        "honey": 25.3
+      },
+      {
+        "apiary": "Orchard",
+        "frames": 5,
+        "honey": 14.8
+      },
+      {
+        "apiary": "Orchard",
+        "frames": 7,
+        "honey": 18.6
+      },
+      {
+        "apiary": "Orchard",
+        "frames": 5,
+        "honey": 9.9
+      },
+      {
+        "apiary": "Heath",
+        "frames": 4,
+        "honey": 8.6
+      },
+      {
+        "apiary": "Heath",
+        "frames": 6,
+        "honey": 9.7
+      },
+      {
+        "apiary": "Heath",
+        "frames": 4,
+        "honey": 10.3
+      },
+      {
+        "apiary": "Heath",
+        "frames": 7,
+        "honey": 13.7
+      },
+      {
+        "apiary": "Heath",
+        "frames": 10,
+        "honey": 20.4
+      },
+      {
+        "apiary": "Heath",
+        "frames": 5,
+        "honey": 12.8
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 8,
+        "honey": 17.7
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 5,
+        "honey": 17.6
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 12,
+        "honey": 35.2
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 10,
+        "honey": 28
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 6,
+        "honey": 19
+      },
+      {
+        "apiary": "Riverside",
+        "frames": 5,
+        "honey": 11.5
+      }
+    ]
+  },
+  "mark": "point",
+  "width": 140,
+  "height": 140,
+  "encoding": {
+    "column": {
+      "field": "apiary",
+      "type": "nominal",
+      "title": null
+    },
+    "x": {
+      "field": "frames",
+      "type": "quantitative",
+      "title": "Brood frames"
+    },
+    "y": {
+      "field": "honey",
+      "type": "quantitative",
+      "title": "Honey (kg)"
+    }
+  }
+}

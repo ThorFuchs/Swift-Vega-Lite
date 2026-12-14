@@ -19,6 +19,9 @@ enum Samples {
     /// A chart without axes or padding, whose layout is exactly 480 × 300 points.
     static let fixedSize = #"{"width": 480, "height": 300, "padding": 0, "autosize": {"type": "none"}, "title": "Fixed", "data": {"values": [{"a": 1, "b": 2}, {"a": 2, "b": 4}]}, "mark": "line", "encoding": {"x": {"field": "a", "type": "quantitative", "axis": null}, "y": {"field": "b", "type": "quantitative", "axis": null}}}"#
 
+    /// Rules, error bar whiskers and ticks, and box plot whiskers and ticks without colors of their own.
+    static let whiskers = #"{"data": {"values": [{"g": "a", "v": 1}, {"g": "a", "v": 4}, {"g": "a", "v": 6}, {"g": "a", "v": 9}, {"g": "a", "v": 20}, {"g": "b", "v": 2}, {"g": "b", "v": 5}, {"g": "b", "v": 7}, {"g": "b", "v": 8}]}, "hconcat": [{"mark": "rule", "encoding": {"y": {"field": "v", "type": "quantitative"}}}, {"mark": {"type": "errorbar", "ticks": true}, "encoding": {"x": {"field": "g", "type": "nominal"}, "y": {"field": "v", "type": "quantitative"}}}, {"layer": [{"mark": {"type": "boxplot", "ticks": true}, "encoding": {"x": {"field": "g", "type": "nominal"}, "y": {"field": "v", "type": "quantitative"}}}]}]}"#
+
     static let all: [(String, String)] = [
         ("bar", bar), ("line", line), ("scatter", scatter), ("pie", pie), ("heatmap", heatmap), ("area", area),
         ("histogram", histogram), ("boxplot", boxplot), ("facet", facet), ("layered", layered), ("expressions", expressions),

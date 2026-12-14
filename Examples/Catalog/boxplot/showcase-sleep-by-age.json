@@ -1,0 +1,1004 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "How long people sleep",
+    "subtitle": "Self-reported nightly sleep, 200 people in a neighbourhood health survey"
+  },
+  "width": 500,
+  "height": 280,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisY": {
+      "grid": false,
+      "domain": false,
+      "ticks": false,
+      "labelFontSize": 12
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "age": "18–29",
+        "hours": 7.3
+      },
+      {
+        "age": "18–29",
+        "hours": 5.6
+      },
+      {
+        "age": "18–29",
+        "hours": 6.4
+      },
+      {
+        "age": "18–29",
+        "hours": 7.9
+      },
+      {
+        "age": "18–29",
+        "hours": 9.2
+      },
+      {
+        "age": "18–29",
+        "hours": 7.7
+      },
+      {
+        "age": "18–29",
+        "hours": 7.4
+      },
+      {
+        "age": "18–29",
+        "hours": 4.7
+      },
+      {
+        "age": "18–29",
+        "hours": 6.7
+      },
+      {
+        "age": "18–29",
+        "hours": 8.2
+      },
+      {
+        "age": "18–29",
+        "hours": 6.9
+      },
+      {
+        "age": "18–29",
+        "hours": 7.7
+      },
+      {
+        "age": "18–29",
+        "hours": 6.9
+      },
+      {
+        "age": "18–29",
+        "hours": 6.9
+      },
+      {
+        "age": "18–29",
+        "hours": 8.2
+      },
+      {
+        "age": "18–29",
+        "hours": 6.6
+      },
+      {
+        "age": "18–29",
+        "hours": 7
+      },
+      {
+        "age": "18–29",
+        "hours": 4.9
+      },
+      {
+        "age": "18–29",
+        "hours": 6
+      },
+      {
+        "age": "18–29",
+        "hours": 8.1
+      },
+      {
+        "age": "18–29",
+        "hours": 8.3
+      },
+      {
+        "age": "18–29",
+        "hours": 7.3
+      },
+      {
+        "age": "18–29",
+        "hours": 6.5
+      },
+      {
+        "age": "18–29",
+        "hours": 6.5
+      },
+      {
+        "age": "18–29",
+        "hours": 7.2
+      },
+      {
+        "age": "18–29",
+        "hours": 8.8
+      },
+      {
+        "age": "18–29",
+        "hours": 8.9
+      },
+      {
+        "age": "18–29",
+        "hours": 6.8
+      },
+      {
+        "age": "18–29",
+        "hours": 7
+      },
+      {
+        "age": "18–29",
+        "hours": 6.7
+      },
+      {
+        "age": "18–29",
+        "hours": 7.1
+      },
+      {
+        "age": "18–29",
+        "hours": 5.6
+      },
+      {
+        "age": "18–29",
+        "hours": 7
+      },
+      {
+        "age": "18–29",
+        "hours": 6.5
+      },
+      {
+        "age": "18–29",
+        "hours": 7.1
+      },
+      {
+        "age": "18–29",
+        "hours": 7.1
+      },
+      {
+        "age": "18–29",
+        "hours": 9.4
+      },
+      {
+        "age": "18–29",
+        "hours": 5.5
+      },
+      {
+        "age": "18–29",
+        "hours": 5.4
+      },
+      {
+        "age": "18–29",
+        "hours": 7.2
+      },
+      {
+        "age": "30–44",
+        "hours": 6.8
+      },
+      {
+        "age": "30–44",
+        "hours": 7
+      },
+      {
+        "age": "30–44",
+        "hours": 5.9
+      },
+      {
+        "age": "30–44",
+        "hours": 5.4
+      },
+      {
+        "age": "30–44",
+        "hours": 8.1
+      },
+      {
+        "age": "30–44",
+        "hours": 7.2
+      },
+      {
+        "age": "30–44",
+        "hours": 6.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7.9
+      },
+      {
+        "age": "30–44",
+        "hours": 6.9
+      },
+      {
+        "age": "30–44",
+        "hours": 6.5
+      },
+      {
+        "age": "30–44",
+        "hours": 6
+      },
+      {
+        "age": "30–44",
+        "hours": 6.8
+      },
+      {
+        "age": "30–44",
+        "hours": 6.5
+      },
+      {
+        "age": "30–44",
+        "hours": 7.4
+      },
+      {
+        "age": "30–44",
+        "hours": 5.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7.8
+      },
+      {
+        "age": "30–44",
+        "hours": 7.1
+      },
+      {
+        "age": "30–44",
+        "hours": 9.5
+      },
+      {
+        "age": "30–44",
+        "hours": 5.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7.6
+      },
+      {
+        "age": "30–44",
+        "hours": 8.3
+      },
+      {
+        "age": "30–44",
+        "hours": 6.7
+      },
+      {
+        "age": "30–44",
+        "hours": 6.3
+      },
+      {
+        "age": "30–44",
+        "hours": 6.5
+      },
+      {
+        "age": "30–44",
+        "hours": 7.4
+      },
+      {
+        "age": "30–44",
+        "hours": 7.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7
+      },
+      {
+        "age": "30–44",
+        "hours": 5.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7.5
+      },
+      {
+        "age": "30–44",
+        "hours": 7.8
+      },
+      {
+        "age": "30–44",
+        "hours": 6.5
+      },
+      {
+        "age": "30–44",
+        "hours": 8.2
+      },
+      {
+        "age": "30–44",
+        "hours": 5.7
+      },
+      {
+        "age": "30–44",
+        "hours": 6.7
+      },
+      {
+        "age": "30–44",
+        "hours": 8.1
+      },
+      {
+        "age": "30–44",
+        "hours": 7.9
+      },
+      {
+        "age": "30–44",
+        "hours": 7.6
+      },
+      {
+        "age": "30–44",
+        "hours": 7.2
+      },
+      {
+        "age": "30–44",
+        "hours": 7.1
+      },
+      {
+        "age": "30–44",
+        "hours": 6.9
+      },
+      {
+        "age": "45–59",
+        "hours": 5
+      },
+      {
+        "age": "45–59",
+        "hours": 7.2
+      },
+      {
+        "age": "45–59",
+        "hours": 6.1
+      },
+      {
+        "age": "45–59",
+        "hours": 4.8
+      },
+      {
+        "age": "45–59",
+        "hours": 6.9
+      },
+      {
+        "age": "45–59",
+        "hours": 6.8
+      },
+      {
+        "age": "45–59",
+        "hours": 7.7
+      },
+      {
+        "age": "45–59",
+        "hours": 8.1
+      },
+      {
+        "age": "45–59",
+        "hours": 7
+      },
+      {
+        "age": "45–59",
+        "hours": 7.5
+      },
+      {
+        "age": "45–59",
+        "hours": 7
+      },
+      {
+        "age": "45–59",
+        "hours": 6.2
+      },
+      {
+        "age": "45–59",
+        "hours": 7.7
+      },
+      {
+        "age": "45–59",
+        "hours": 7.3
+      },
+      {
+        "age": "45–59",
+        "hours": 6.5
+      },
+      {
+        "age": "45–59",
+        "hours": 7.5
+      },
+      {
+        "age": "45–59",
+        "hours": 5.4
+      },
+      {
+        "age": "45–59",
+        "hours": 6.4
+      },
+      {
+        "age": "45–59",
+        "hours": 6
+      },
+      {
+        "age": "45–59",
+        "hours": 7
+      },
+      {
+        "age": "45–59",
+        "hours": 6.2
+      },
+      {
+        "age": "45–59",
+        "hours": 6.2
+      },
+      {
+        "age": "45–59",
+        "hours": 4.9
+      },
+      {
+        "age": "45–59",
+        "hours": 6.5
+      },
+      {
+        "age": "45–59",
+        "hours": 6.9
+      },
+      {
+        "age": "45–59",
+        "hours": 5.5
+      },
+      {
+        "age": "45–59",
+        "hours": 5.8
+      },
+      {
+        "age": "45–59",
+        "hours": 5.4
+      },
+      {
+        "age": "45–59",
+        "hours": 6.1
+      },
+      {
+        "age": "45–59",
+        "hours": 6.2
+      },
+      {
+        "age": "45–59",
+        "hours": 5.3
+      },
+      {
+        "age": "45–59",
+        "hours": 6.5
+      },
+      {
+        "age": "45–59",
+        "hours": 6.4
+      },
+      {
+        "age": "45–59",
+        "hours": 7.3
+      },
+      {
+        "age": "45–59",
+        "hours": 6.4
+      },
+      {
+        "age": "45–59",
+        "hours": 5.6
+      },
+      {
+        "age": "45–59",
+        "hours": 6.6
+      },
+      {
+        "age": "45–59",
+        "hours": 7.7
+      },
+      {
+        "age": "45–59",
+        "hours": 5.1
+      },
+      {
+        "age": "45–59",
+        "hours": 6.4
+      },
+      {
+        "age": "60–74",
+        "hours": 6.5
+      },
+      {
+        "age": "60–74",
+        "hours": 6.3
+      },
+      {
+        "age": "60–74",
+        "hours": 7.2
+      },
+      {
+        "age": "60–74",
+        "hours": 6
+      },
+      {
+        "age": "60–74",
+        "hours": 7
+      },
+      {
+        "age": "60–74",
+        "hours": 8.2
+      },
+      {
+        "age": "60–74",
+        "hours": 7.6
+      },
+      {
+        "age": "60–74",
+        "hours": 6.1
+      },
+      {
+        "age": "60–74",
+        "hours": 7.5
+      },
+      {
+        "age": "60–74",
+        "hours": 7.3
+      },
+      {
+        "age": "60–74",
+        "hours": 6.7
+      },
+      {
+        "age": "60–74",
+        "hours": 6.6
+      },
+      {
+        "age": "60–74",
+        "hours": 7
+      },
+      {
+        "age": "60–74",
+        "hours": 8.3
+      },
+      {
+        "age": "60–74",
+        "hours": 8.1
+      },
+      {
+        "age": "60–74",
+        "hours": 6.8
+      },
+      {
+        "age": "60–74",
+        "hours": 6.5
+      },
+      {
+        "age": "60–74",
+        "hours": 6.4
+      },
+      {
+        "age": "60–74",
+        "hours": 6.4
+      },
+      {
+        "age": "60–74",
+        "hours": 8.4
+      },
+      {
+        "age": "60–74",
+        "hours": 7.4
+      },
+      {
+        "age": "60–74",
+        "hours": 7.3
+      },
+      {
+        "age": "60–74",
+        "hours": 7.2
+      },
+      {
+        "age": "60–74",
+        "hours": 6.5
+      },
+      {
+        "age": "60–74",
+        "hours": 6.7
+      },
+      {
+        "age": "60–74",
+        "hours": 6.9
+      },
+      {
+        "age": "60–74",
+        "hours": 6.9
+      },
+      {
+        "age": "60–74",
+        "hours": 8.1
+      },
+      {
+        "age": "60–74",
+        "hours": 7.2
+      },
+      {
+        "age": "60–74",
+        "hours": 6.8
+      },
+      {
+        "age": "60–74",
+        "hours": 7.7
+      },
+      {
+        "age": "60–74",
+        "hours": 6
+      },
+      {
+        "age": "60–74",
+        "hours": 8.4
+      },
+      {
+        "age": "60–74",
+        "hours": 8
+      },
+      {
+        "age": "60–74",
+        "hours": 7.3
+      },
+      {
+        "age": "60–74",
+        "hours": 9.1
+      },
+      {
+        "age": "60–74",
+        "hours": 6.7
+      },
+      {
+        "age": "60–74",
+        "hours": 7.3
+      },
+      {
+        "age": "60–74",
+        "hours": 6.8
+      },
+      {
+        "age": "60–74",
+        "hours": 6.5
+      },
+      {
+        "age": "75+",
+        "hours": 7.2
+      },
+      {
+        "age": "75+",
+        "hours": 7.3
+      },
+      {
+        "age": "75+",
+        "hours": 6.5
+      },
+      {
+        "age": "75+",
+        "hours": 7.6
+      },
+      {
+        "age": "75+",
+        "hours": 7.3
+      },
+      {
+        "age": "75+",
+        "hours": 7.9
+      },
+      {
+        "age": "75+",
+        "hours": 8.6
+      },
+      {
+        "age": "75+",
+        "hours": 6
+      },
+      {
+        "age": "75+",
+        "hours": 5.9
+      },
+      {
+        "age": "75+",
+        "hours": 8.3
+      },
+      {
+        "age": "75+",
+        "hours": 7.2
+      },
+      {
+        "age": "75+",
+        "hours": 7
+      },
+      {
+        "age": "75+",
+        "hours": 8
+      },
+      {
+        "age": "75+",
+        "hours": 6.1
+      },
+      {
+        "age": "75+",
+        "hours": 6.5
+      },
+      {
+        "age": "75+",
+        "hours": 8.9
+      },
+      {
+        "age": "75+",
+        "hours": 8.2
+      },
+      {
+        "age": "75+",
+        "hours": 7
+      },
+      {
+        "age": "75+",
+        "hours": 6.2
+      },
+      {
+        "age": "75+",
+        "hours": 7
+      },
+      {
+        "age": "75+",
+        "hours": 7
+      },
+      {
+        "age": "75+",
+        "hours": 9.3
+      },
+      {
+        "age": "75+",
+        "hours": 7.4
+      },
+      {
+        "age": "75+",
+        "hours": 7.6
+      },
+      {
+        "age": "75+",
+        "hours": 7.8
+      },
+      {
+        "age": "75+",
+        "hours": 8
+      },
+      {
+        "age": "75+",
+        "hours": 6.7
+      },
+      {
+        "age": "75+",
+        "hours": 7.1
+      },
+      {
+        "age": "75+",
+        "hours": 6.3
+      },
+      {
+        "age": "75+",
+        "hours": 8
+      },
+      {
+        "age": "75+",
+        "hours": 8.5
+      },
+      {
+        "age": "75+",
+        "hours": 8.4
+      },
+      {
+        "age": "75+",
+        "hours": 7.5
+      },
+      {
+        "age": "75+",
+        "hours": 8.9
+      },
+      {
+        "age": "75+",
+        "hours": 5.2
+      },
+      {
+        "age": "75+",
+        "hours": 8.3
+      },
+      {
+        "age": "75+",
+        "hours": 6.7
+      },
+      {
+        "age": "75+",
+        "hours": 7
+      },
+      {
+        "age": "75+",
+        "hours": 7.5
+      },
+      {
+        "age": "75+",
+        "hours": 7.9
+      }
+    ]
+  },
+  "transform": [
+    {
+      "calculate": "random() - 0.5",
+      "as": "jitter"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "age",
+      "type": "nominal",
+      "title": "Age",
+      "sort": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "circle",
+        "size": 16,
+        "opacity": 0.35
+      },
+      "encoding": {
+        "x": {
+          "field": "hours",
+          "type": "quantitative",
+          "title": "Hours of sleep",
+          "scale": {
+            "domain": [
+              4,
+              10.5
+            ]
+          }
+        },
+        "yOffset": {
+          "field": "jitter",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              -1,
+              1
+            ]
+          }
+        },
+        "color": {
+          "field": "age",
+          "type": "nominal",
+          "legend": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "boxplot",
+        "extent": 1.5,
+        "size": 16,
+        "outliers": false,
+        "opacity": 0.85,
+        "median": {
+          "color": "#FFFFFF",
+          "strokeWidth": 2
+        },
+        "rule": {
+          "color": "#94A3B8"
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "hours",
+          "type": "quantitative",
+          "title": "Hours of sleep"
+        },
+        "color": {
+          "field": "age",
+          "type": "nominal",
+          "legend": null
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "hours": 8,
+            "note": "Recommended: 7 to 9 hours"
+          }
+        ]
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              4,
+              4
+            ]
+          },
+          "encoding": {
+            "x": {
+              "field": "hours",
+              "type": "quantitative",
+              "title": "Hours of sleep"
+            },
+            "y": null
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 6,
+            "dy": -14,
+            "fontSize": 11,
+            "fontStyle": "italic"
+          },
+          "encoding": {
+            "x": {
+              "field": "hours",
+              "type": "quantitative"
+            },
+            "y": {
+              "value": 0
+            },
+            "text": {
+              "field": "note"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "A week at the corner bakery",
+  "data": {
+    "values": [
+      {
+        "day": "Mon",
+        "loaves": 64,
+        "revenue": 290
+      },
+      {
+        "day": "Tue",
+        "loaves": 58,
+        "revenue": 262
+      },
+      {
+        "day": "Wed",
+        "loaves": 71,
+        "revenue": 318
+      },
+      {
+        "day": "Thu",
+        "loaves": 69,
+        "revenue": 305
+      },
+      {
+        "day": "Fri",
+        "loaves": 92,
+        "revenue": 431
+      },
+      {
+        "day": "Sat",
+        "loaves": 118,
+        "revenue": 566
+      }
+    ]
+  },
+  "hconcat": [
+    {
+      "width": 200,
+      "height": 160,
+      "mark": "bar",
+      "encoding": {
+        "x": {
+          "field": "day",
+          "type": "ordinal",
+          "sort": null,
+          "title": null,
+          "axis": {
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "loaves",
+          "type": "quantitative",
+          "title": "Loaves sold"
+        }
+      }
+    },
+    {
+      "width": 200,
+      "height": 160,
+      "mark": {
+        "type": "line",
+        "point": true
+      },
+      "encoding": {
+        "x": {
+          "field": "day",
+          "type": "ordinal",
+          "sort": null,
+          "title": null,
+          "axis": {
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "revenue",
+          "type": "quantitative",
+          "title": "Revenue"
+        }
+      }
+    }
+  ]
+}

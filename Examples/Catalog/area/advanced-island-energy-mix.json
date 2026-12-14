@@ -1,0 +1,309 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Energy mix of an island grid",
+    "subtitle": "Share of monthly generation by source, 2026"
+  },
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "month": "Jan",
+        "source": "Solar",
+        "gwh": 8
+      },
+      {
+        "month": "Jan",
+        "source": "Wind",
+        "gwh": 38
+      },
+      {
+        "month": "Jan",
+        "source": "Hydro",
+        "gwh": 28
+      },
+      {
+        "month": "Jan",
+        "source": "Diesel",
+        "gwh": 22
+      },
+      {
+        "month": "Feb",
+        "source": "Solar",
+        "gwh": 16.5
+      },
+      {
+        "month": "Feb",
+        "source": "Wind",
+        "gwh": 33.5
+      },
+      {
+        "month": "Feb",
+        "source": "Hydro",
+        "gwh": 26.2
+      },
+      {
+        "month": "Feb",
+        "source": "Diesel",
+        "gwh": 18.6
+      },
+      {
+        "month": "Mar",
+        "source": "Solar",
+        "gwh": 24.2
+      },
+      {
+        "month": "Mar",
+        "source": "Wind",
+        "gwh": 29.3
+      },
+      {
+        "month": "Mar",
+        "source": "Hydro",
+        "gwh": 22.3
+      },
+      {
+        "month": "Mar",
+        "source": "Diesel",
+        "gwh": 15.5
+      },
+      {
+        "month": "Apr",
+        "source": "Solar",
+        "gwh": 30.7
+      },
+      {
+        "month": "Apr",
+        "source": "Wind",
+        "gwh": 25.9
+      },
+      {
+        "month": "Apr",
+        "source": "Hydro",
+        "gwh": 20
+      },
+      {
+        "month": "Apr",
+        "source": "Diesel",
+        "gwh": 12.9
+      },
+      {
+        "month": "May",
+        "source": "Solar",
+        "gwh": 35.3
+      },
+      {
+        "month": "May",
+        "source": "Wind",
+        "gwh": 23.4
+      },
+      {
+        "month": "May",
+        "source": "Hydro",
+        "gwh": 21.4
+      },
+      {
+        "month": "May",
+        "source": "Diesel",
+        "gwh": 11.1
+      },
+      {
+        "month": "Jun",
+        "source": "Solar",
+        "gwh": 37.7
+      },
+      {
+        "month": "Jun",
+        "source": "Wind",
+        "gwh": 22.2
+      },
+      {
+        "month": "Jun",
+        "source": "Hydro",
+        "gwh": 25.1
+      },
+      {
+        "month": "Jun",
+        "source": "Diesel",
+        "gwh": 10.1
+      },
+      {
+        "month": "Jul",
+        "source": "Solar",
+        "gwh": 37.7
+      },
+      {
+        "month": "Jul",
+        "source": "Wind",
+        "gwh": 22.2
+      },
+      {
+        "month": "Jul",
+        "source": "Hydro",
+        "gwh": 27.8
+      },
+      {
+        "month": "Jul",
+        "source": "Diesel",
+        "gwh": 10.1
+      },
+      {
+        "month": "Aug",
+        "source": "Solar",
+        "gwh": 35.3
+      },
+      {
+        "month": "Aug",
+        "source": "Wind",
+        "gwh": 23.4
+      },
+      {
+        "month": "Aug",
+        "source": "Hydro",
+        "gwh": 27
+      },
+      {
+        "month": "Aug",
+        "source": "Diesel",
+        "gwh": 11.1
+      },
+      {
+        "month": "Sep",
+        "source": "Solar",
+        "gwh": 30.7
+      },
+      {
+        "month": "Sep",
+        "source": "Wind",
+        "gwh": 25.9
+      },
+      {
+        "month": "Sep",
+        "source": "Hydro",
+        "gwh": 23.4
+      },
+      {
+        "month": "Sep",
+        "source": "Diesel",
+        "gwh": 12.9
+      },
+      {
+        "month": "Oct",
+        "source": "Solar",
+        "gwh": 24.2
+      },
+      {
+        "month": "Oct",
+        "source": "Wind",
+        "gwh": 29.3
+      },
+      {
+        "month": "Oct",
+        "source": "Hydro",
+        "gwh": 20.4
+      },
+      {
+        "month": "Oct",
+        "source": "Diesel",
+        "gwh": 15.5
+      },
+      {
+        "month": "Nov",
+        "source": "Solar",
+        "gwh": 16.5
+      },
+      {
+        "month": "Nov",
+        "source": "Wind",
+        "gwh": 33.5
+      },
+      {
+        "month": "Nov",
+        "source": "Hydro",
+        "gwh": 20.6
+      },
+      {
+        "month": "Nov",
+        "source": "Diesel",
+        "gwh": 18.6
+      },
+      {
+        "month": "Dec",
+        "source": "Solar",
+        "gwh": 8
+      },
+      {
+        "month": "Dec",
+        "source": "Wind",
+        "gwh": 38
+      },
+      {
+        "month": "Dec",
+        "source": "Hydro",
+        "gwh": 24
+      },
+      {
+        "month": "Dec",
+        "source": "Diesel",
+        "gwh": 22
+      }
+    ]
+  },
+  "mark": {
+    "type": "area",
+    "interpolate": "monotone"
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "ordinal",
+      "sort": null,
+      "title": null,
+      "scale": {
+        "padding": 0
+      },
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "gwh",
+      "type": "quantitative",
+      "stack": "normalize",
+      "title": null,
+      "axis": {
+        "format": ".0%"
+      }
+    },
+    "color": {
+      "field": "source",
+      "type": "nominal",
+      "title": "Source",
+      "sort": [
+        "Solar",
+        "Wind",
+        "Hydro",
+        "Diesel"
+      ],
+      "scale": {
+        "domain": [
+          "Solar",
+          "Wind",
+          "Hydro",
+          "Diesel"
+        ],
+        "range": [
+          "#F59E0B",
+          "#0EA5E9",
+          "#0D9488",
+          "#94A3B8"
+        ]
+      }
+    },
+    "order": {
+      "field": "source",
+      "sort": "descending"
+    }
+  }
+}
