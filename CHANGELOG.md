@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (0.1.0)
+## 0.1.0 (2026-12-14)
 
 First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
