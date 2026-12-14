@@ -1,0 +1,282 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Days from flowering to ripe fruit",
+    "subtitle": "Twelve plants of each variety"
+  },
+  "width": 440,
+  "height": 200,
+  "data": {
+    "values": [
+      {
+        "variety": "Cherry",
+        "days": 60
+      },
+      {
+        "variety": "Cherry",
+        "days": 62
+      },
+      {
+        "variety": "Cherry",
+        "days": 54
+      },
+      {
+        "variety": "Cherry",
+        "days": 68
+      },
+      {
+        "variety": "Cherry",
+        "days": 56
+      },
+      {
+        "variety": "Cherry",
+        "days": 57
+      },
+      {
+        "variety": "Cherry",
+        "days": 53
+      },
+      {
+        "variety": "Cherry",
+        "days": 62
+      },
+      {
+        "variety": "Cherry",
+        "days": 58
+      },
+      {
+        "variety": "Cherry",
+        "days": 57
+      },
+      {
+        "variety": "Cherry",
+        "days": 59
+      },
+      {
+        "variety": "Cherry",
+        "days": 59
+      },
+      {
+        "variety": "Plum",
+        "days": 69
+      },
+      {
+        "variety": "Plum",
+        "days": 75
+      },
+      {
+        "variety": "Plum",
+        "days": 74
+      },
+      {
+        "variety": "Plum",
+        "days": 69
+      },
+      {
+        "variety": "Plum",
+        "days": 66
+      },
+      {
+        "variety": "Plum",
+        "days": 75
+      },
+      {
+        "variety": "Plum",
+        "days": 72
+      },
+      {
+        "variety": "Plum",
+        "days": 69
+      },
+      {
+        "variety": "Plum",
+        "days": 65
+      },
+      {
+        "variety": "Plum",
+        "days": 76
+      },
+      {
+        "variety": "Plum",
+        "days": 57
+      },
+      {
+        "variety": "Plum",
+        "days": 58
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 86
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 86
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 80
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 93
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 88
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 84
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 81
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 85
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 82
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 89
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 85
+      },
+      {
+        "variety": "Beefsteak",
+        "days": 87
+      },
+      {
+        "variety": "Heirloom",
+        "days": 99
+      },
+      {
+        "variety": "Heirloom",
+        "days": 95
+      },
+      {
+        "variety": "Heirloom",
+        "days": 95
+      },
+      {
+        "variety": "Heirloom",
+        "days": 84
+      },
+      {
+        "variety": "Heirloom",
+        "days": 87
+      },
+      {
+        "variety": "Heirloom",
+        "days": 82
+      },
+      {
+        "variety": "Heirloom",
+        "days": 84
+      },
+      {
+        "variety": "Heirloom",
+        "days": 85
+      },
+      {
+        "variety": "Heirloom",
+        "days": 81
+      },
+      {
+        "variety": "Heirloom",
+        "days": 87
+      },
+      {
+        "variety": "Heirloom",
+        "days": 92
+      },
+      {
+        "variety": "Heirloom",
+        "days": 94
+      },
+      {
+        "variety": "Green zebra",
+        "days": 79
+      },
+      {
+        "variety": "Green zebra",
+        "days": 75
+      },
+      {
+        "variety": "Green zebra",
+        "days": 69
+      },
+      {
+        "variety": "Green zebra",
+        "days": 71
+      },
+      {
+        "variety": "Green zebra",
+        "days": 81
+      },
+      {
+        "variety": "Green zebra",
+        "days": 73
+      },
+      {
+        "variety": "Green zebra",
+        "days": 71
+      },
+      {
+        "variety": "Green zebra",
+        "days": 71
+      },
+      {
+        "variety": "Green zebra",
+        "days": 75
+      },
+      {
+        "variety": "Green zebra",
+        "days": 72
+      },
+      {
+        "variety": "Green zebra",
+        "days": 75
+      },
+      {
+        "variety": "Green zebra",
+        "days": 69
+      }
+    ]
+  },
+  "mark": {
+    "type": "tick",
+    "thickness": 2,
+    "opacity": 0.75
+  },
+  "encoding": {
+    "y": {
+      "field": "variety",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "op": "median",
+        "field": "days"
+      }
+    },
+    "x": {
+      "field": "days",
+      "type": "quantitative",
+      "title": "Days",
+      "scale": {
+        "zero": false
+      }
+    },
+    "color": {
+      "field": "variety",
+      "type": "nominal",
+      "legend": null
+    }
+  }
+}

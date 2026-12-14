@@ -1,0 +1,236 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Forty apples from one tree",
+  "data": {
+    "values": [
+      {
+        "weight": 145,
+        "diameter": 59,
+        "sugar": 13.2
+      },
+      {
+        "weight": 148,
+        "diameter": 62,
+        "sugar": 11.1
+      },
+      {
+        "weight": 147,
+        "diameter": 61,
+        "sugar": 13.9
+      },
+      {
+        "weight": 125,
+        "diameter": 61,
+        "sugar": 12.3
+      },
+      {
+        "weight": 144,
+        "diameter": 60,
+        "sugar": 11.1
+      },
+      {
+        "weight": 177,
+        "diameter": 62,
+        "sugar": 12.2
+      },
+      {
+        "weight": 121,
+        "diameter": 57,
+        "sugar": 11
+      },
+      {
+        "weight": 157,
+        "diameter": 60,
+        "sugar": 14.1
+      },
+      {
+        "weight": 156,
+        "diameter": 63,
+        "sugar": 11.2
+      },
+      {
+        "weight": 137,
+        "diameter": 62,
+        "sugar": 11.9
+      },
+      {
+        "weight": 94,
+        "diameter": 47,
+        "sugar": 12
+      },
+      {
+        "weight": 129,
+        "diameter": 57,
+        "sugar": 11.9
+      },
+      {
+        "weight": 157,
+        "diameter": 58,
+        "sugar": 12.6
+      },
+      {
+        "weight": 159,
+        "diameter": 69,
+        "sugar": 11.2
+      },
+      {
+        "weight": 159,
+        "diameter": 62,
+        "sugar": 12.4
+      },
+      {
+        "weight": 163,
+        "diameter": 65,
+        "sugar": 14.2
+      },
+      {
+        "weight": 158,
+        "diameter": 60,
+        "sugar": 12.5
+      },
+      {
+        "weight": 124,
+        "diameter": 55,
+        "sugar": 11
+      },
+      {
+        "weight": 164,
+        "diameter": 67,
+        "sugar": 13.1
+      },
+      {
+        "weight": 123,
+        "diameter": 59,
+        "sugar": 12.3
+      },
+      {
+        "weight": 122,
+        "diameter": 61,
+        "sugar": 11.5
+      },
+      {
+        "weight": 122,
+        "diameter": 57,
+        "sugar": 14.5
+      },
+      {
+        "weight": 135,
+        "diameter": 60,
+        "sugar": 12.1
+      },
+      {
+        "weight": 197,
+        "diameter": 72,
+        "sugar": 12.9
+      },
+      {
+        "weight": 115,
+        "diameter": 62,
+        "sugar": 12.9
+      },
+      {
+        "weight": 159,
+        "diameter": 63,
+        "sugar": 10.5
+      },
+      {
+        "weight": 181,
+        "diameter": 64,
+        "sugar": 13.1
+      },
+      {
+        "weight": 125,
+        "diameter": 61,
+        "sugar": 14.6
+      },
+      {
+        "weight": 196,
+        "diameter": 73,
+        "sugar": 10.4
+      },
+      {
+        "weight": 140,
+        "diameter": 61,
+        "sugar": 11.8
+      },
+      {
+        "weight": 165,
+        "diameter": 62,
+        "sugar": 11.8
+      },
+      {
+        "weight": 102,
+        "diameter": 55,
+        "sugar": 11.7
+      },
+      {
+        "weight": 130,
+        "diameter": 60,
+        "sugar": 11.6
+      },
+      {
+        "weight": 151,
+        "diameter": 67,
+        "sugar": 11.7
+      },
+      {
+        "weight": 150,
+        "diameter": 63,
+        "sugar": 12.9
+      },
+      {
+        "weight": 100,
+        "diameter": 52,
+        "sugar": 10.8
+      },
+      {
+        "weight": 129,
+        "diameter": 52,
+        "sugar": 11.6
+      },
+      {
+        "weight": 170,
+        "diameter": 59,
+        "sugar": 10.6
+      },
+      {
+        "weight": 119,
+        "diameter": 63,
+        "sugar": 13.3
+      },
+      {
+        "weight": 145,
+        "diameter": 62,
+        "sugar": 13.8
+      }
+    ]
+  },
+  "repeat": {
+    "column": [
+      "weight",
+      "diameter",
+      "sugar"
+    ]
+  },
+  "spec": {
+    "width": 150,
+    "height": 120,
+    "mark": "bar",
+    "encoding": {
+      "x": {
+        "field": {
+          "repeat": "column"
+        },
+        "type": "quantitative",
+        "bin": {
+          "maxbins": 10
+        }
+      },
+      "y": {
+        "aggregate": "count",
+        "type": "quantitative",
+        "title": "Apples"
+      }
+    }
+  }
+}

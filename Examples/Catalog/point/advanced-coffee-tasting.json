@@ -1,0 +1,213 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Coffee tasting notes",
+    "subtitle": "Thirty cups scored by the tasting panel, 0–10"
+  },
+  "width": 420,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "roast": "Light",
+        "acidity": 8.8,
+        "body": 4
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.6,
+        "body": 5
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.8,
+        "body": 4.3
+      },
+      {
+        "roast": "Light",
+        "acidity": 8.9,
+        "body": 3.8
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.9,
+        "body": 3.7
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.4,
+        "body": 4.3
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.7,
+        "body": 3.9
+      },
+      {
+        "roast": "Light",
+        "acidity": 6.4,
+        "body": 4.2
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.7,
+        "body": 4.4
+      },
+      {
+        "roast": "Light",
+        "acidity": 7.5,
+        "body": 3.1
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.4,
+        "body": 5.5
+      },
+      {
+        "roast": "Medium",
+        "acidity": 7,
+        "body": 4.8
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.3,
+        "body": 6.3
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.6,
+        "body": 5.1
+      },
+      {
+        "roast": "Medium",
+        "acidity": 5.8,
+        "body": 6.8
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.7,
+        "body": 6.4
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.8,
+        "body": 6
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6,
+        "body": 5.5
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.9,
+        "body": 6.1
+      },
+      {
+        "roast": "Medium",
+        "acidity": 6.7,
+        "body": 5.1
+      },
+      {
+        "roast": "Dark",
+        "acidity": 4.4,
+        "body": 7.7
+      },
+      {
+        "roast": "Dark",
+        "acidity": 3.2,
+        "body": 7.7
+      },
+      {
+        "roast": "Dark",
+        "acidity": 3.7,
+        "body": 9
+      },
+      {
+        "roast": "Dark",
+        "acidity": 4,
+        "body": 7.6
+      },
+      {
+        "roast": "Dark",
+        "acidity": 4.5,
+        "body": 8
+      },
+      {
+        "roast": "Dark",
+        "acidity": 3.7,
+        "body": 7.4
+      },
+      {
+        "roast": "Dark",
+        "acidity": 3.7,
+        "body": 7.5
+      },
+      {
+        "roast": "Dark",
+        "acidity": 5.5,
+        "body": 8.1
+      },
+      {
+        "roast": "Dark",
+        "acidity": 5.5,
+        "body": 6.3
+      },
+      {
+        "roast": "Dark",
+        "acidity": 4.1,
+        "body": 8.6
+      }
+    ]
+  },
+  "mark": {
+    "type": "point",
+    "filled": true,
+    "size": 70,
+    "opacity": 0.85
+  },
+  "encoding": {
+    "x": {
+      "field": "acidity",
+      "type": "quantitative",
+      "title": "Acidity",
+      "scale": {
+        "domain": [
+          2,
+          10
+        ]
+      }
+    },
+    "y": {
+      "field": "body",
+      "type": "quantitative",
+      "title": "Body",
+      "scale": {
+        "domain": [
+          2,
+          10
+        ]
+      }
+    },
+    "color": {
+      "field": "roast",
+      "type": "nominal",
+      "title": "Roast",
+      "sort": [
+        "Light",
+        "Medium",
+        "Dark"
+      ]
+    },
+    "shape": {
+      "field": "roast",
+      "type": "nominal",
+      "title": "Roast",
+      "sort": [
+        "Light",
+        "Medium",
+        "Dark"
+      ]
+    }
+  }
+}

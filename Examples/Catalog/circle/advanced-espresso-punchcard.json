@@ -1,0 +1,485 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "When the café pulls espresso shots",
+    "subtitle": "Average cups per hour"
+  },
+  "width": 480,
+  "height": 220,
+  "data": {
+    "values": [
+      {
+        "day": "Mon",
+        "hour": 7,
+        "cups": 31
+      },
+      {
+        "day": "Mon",
+        "hour": 8,
+        "cups": 50
+      },
+      {
+        "day": "Mon",
+        "hour": 9,
+        "cups": 29
+      },
+      {
+        "day": "Mon",
+        "hour": 10,
+        "cups": 9
+      },
+      {
+        "day": "Mon",
+        "hour": 11,
+        "cups": 7
+      },
+      {
+        "day": "Mon",
+        "hour": 12,
+        "cups": 8
+      },
+      {
+        "day": "Mon",
+        "hour": 13,
+        "cups": 22
+      },
+      {
+        "day": "Mon",
+        "hour": 14,
+        "cups": 34
+      },
+      {
+        "day": "Mon",
+        "hour": 15,
+        "cups": 24
+      },
+      {
+        "day": "Mon",
+        "hour": 16,
+        "cups": 8
+      },
+      {
+        "day": "Mon",
+        "hour": 17,
+        "cups": 5
+      },
+      {
+        "day": "Mon",
+        "hour": 18,
+        "cups": 6
+      },
+      {
+        "day": "Tue",
+        "hour": 7,
+        "cups": 28
+      },
+      {
+        "day": "Tue",
+        "hour": 8,
+        "cups": 51
+      },
+      {
+        "day": "Tue",
+        "hour": 9,
+        "cups": 30
+      },
+      {
+        "day": "Tue",
+        "hour": 10,
+        "cups": 10
+      },
+      {
+        "day": "Tue",
+        "hour": 11,
+        "cups": 4
+      },
+      {
+        "day": "Tue",
+        "hour": 12,
+        "cups": 9
+      },
+      {
+        "day": "Tue",
+        "hour": 13,
+        "cups": 23
+      },
+      {
+        "day": "Tue",
+        "hour": 14,
+        "cups": 35
+      },
+      {
+        "day": "Tue",
+        "hour": 15,
+        "cups": 21
+      },
+      {
+        "day": "Tue",
+        "hour": 16,
+        "cups": 9
+      },
+      {
+        "day": "Tue",
+        "hour": 17,
+        "cups": 6
+      },
+      {
+        "day": "Tue",
+        "hour": 18,
+        "cups": 7
+      },
+      {
+        "day": "Wed",
+        "hour": 7,
+        "cups": 29
+      },
+      {
+        "day": "Wed",
+        "hour": 8,
+        "cups": 52
+      },
+      {
+        "day": "Wed",
+        "hour": 9,
+        "cups": 31
+      },
+      {
+        "day": "Wed",
+        "hour": 10,
+        "cups": 7
+      },
+      {
+        "day": "Wed",
+        "hour": 11,
+        "cups": 5
+      },
+      {
+        "day": "Wed",
+        "hour": 12,
+        "cups": 10
+      },
+      {
+        "day": "Wed",
+        "hour": 13,
+        "cups": 24
+      },
+      {
+        "day": "Wed",
+        "hour": 14,
+        "cups": 32
+      },
+      {
+        "day": "Wed",
+        "hour": 15,
+        "cups": 22
+      },
+      {
+        "day": "Wed",
+        "hour": 16,
+        "cups": 10
+      },
+      {
+        "day": "Wed",
+        "hour": 17,
+        "cups": 7
+      },
+      {
+        "day": "Wed",
+        "hour": 18,
+        "cups": 4
+      },
+      {
+        "day": "Thu",
+        "hour": 7,
+        "cups": 30
+      },
+      {
+        "day": "Thu",
+        "hour": 8,
+        "cups": 53
+      },
+      {
+        "day": "Thu",
+        "hour": 9,
+        "cups": 28
+      },
+      {
+        "day": "Thu",
+        "hour": 10,
+        "cups": 8
+      },
+      {
+        "day": "Thu",
+        "hour": 11,
+        "cups": 6
+      },
+      {
+        "day": "Thu",
+        "hour": 12,
+        "cups": 11
+      },
+      {
+        "day": "Thu",
+        "hour": 13,
+        "cups": 21
+      },
+      {
+        "day": "Thu",
+        "hour": 14,
+        "cups": 33
+      },
+      {
+        "day": "Thu",
+        "hour": 15,
+        "cups": 23
+      },
+      {
+        "day": "Thu",
+        "hour": 16,
+        "cups": 11
+      },
+      {
+        "day": "Thu",
+        "hour": 17,
+        "cups": 4
+      },
+      {
+        "day": "Thu",
+        "hour": 18,
+        "cups": 5
+      },
+      {
+        "day": "Fri",
+        "hour": 7,
+        "cups": 31
+      },
+      {
+        "day": "Fri",
+        "hour": 8,
+        "cups": 50
+      },
+      {
+        "day": "Fri",
+        "hour": 9,
+        "cups": 29
+      },
+      {
+        "day": "Fri",
+        "hour": 10,
+        "cups": 9
+      },
+      {
+        "day": "Fri",
+        "hour": 11,
+        "cups": 7
+      },
+      {
+        "day": "Fri",
+        "hour": 12,
+        "cups": 8
+      },
+      {
+        "day": "Fri",
+        "hour": 13,
+        "cups": 22
+      },
+      {
+        "day": "Fri",
+        "hour": 14,
+        "cups": 34
+      },
+      {
+        "day": "Fri",
+        "hour": 15,
+        "cups": 24
+      },
+      {
+        "day": "Fri",
+        "hour": 16,
+        "cups": 8
+      },
+      {
+        "day": "Fri",
+        "hour": 17,
+        "cups": 5
+      },
+      {
+        "day": "Fri",
+        "hour": 18,
+        "cups": 6
+      },
+      {
+        "day": "Sat",
+        "hour": 7,
+        "cups": 12
+      },
+      {
+        "day": "Sat",
+        "hour": 8,
+        "cups": 24
+      },
+      {
+        "day": "Sat",
+        "hour": 9,
+        "cups": 30
+      },
+      {
+        "day": "Sat",
+        "hour": 10,
+        "cups": 44
+      },
+      {
+        "day": "Sat",
+        "hour": 11,
+        "cups": 50
+      },
+      {
+        "day": "Sat",
+        "hour": 12,
+        "cups": 45
+      },
+      {
+        "day": "Sat",
+        "hour": 13,
+        "cups": 40
+      },
+      {
+        "day": "Sat",
+        "hour": 14,
+        "cups": 39
+      },
+      {
+        "day": "Sat",
+        "hour": 15,
+        "cups": 22
+      },
+      {
+        "day": "Sat",
+        "hour": 16,
+        "cups": 9
+      },
+      {
+        "day": "Sat",
+        "hour": 17,
+        "cups": 6
+      },
+      {
+        "day": "Sat",
+        "hour": 18,
+        "cups": 7
+      },
+      {
+        "day": "Sun",
+        "hour": 7,
+        "cups": 13
+      },
+      {
+        "day": "Sun",
+        "hour": 8,
+        "cups": 25
+      },
+      {
+        "day": "Sun",
+        "hour": 9,
+        "cups": 31
+      },
+      {
+        "day": "Sun",
+        "hour": 10,
+        "cups": 41
+      },
+      {
+        "day": "Sun",
+        "hour": 11,
+        "cups": 51
+      },
+      {
+        "day": "Sun",
+        "hour": 12,
+        "cups": 46
+      },
+      {
+        "day": "Sun",
+        "hour": 13,
+        "cups": 41
+      },
+      {
+        "day": "Sun",
+        "hour": 14,
+        "cups": 36
+      },
+      {
+        "day": "Sun",
+        "hour": 15,
+        "cups": 23
+      },
+      {
+        "day": "Sun",
+        "hour": 16,
+        "cups": 10
+      },
+      {
+        "day": "Sun",
+        "hour": 17,
+        "cups": 7
+      },
+      {
+        "day": "Sun",
+        "hour": 18,
+        "cups": 4
+      }
+    ]
+  },
+  "mark": {
+    "type": "circle",
+    "opacity": 0.85
+  },
+  "encoding": {
+    "x": {
+      "field": "hour",
+      "type": "ordinal",
+      "title": "Hour",
+      "axis": {
+        "labelAngle": 0,
+        "grid": true
+      }
+    },
+    "y": {
+      "field": "day",
+      "type": "ordinal",
+      "sort": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "title": null,
+      "axis": {
+        "grid": true
+      }
+    },
+    "size": {
+      "field": "cups",
+      "type": "quantitative",
+      "title": "Cups",
+      "scale": {
+        "range": [
+          0,
+          420
+        ]
+      },
+      "legend": {
+        "orient": "bottom",
+        "direction": "horizontal",
+        "symbolFillColor": "#94A3B8",
+        "symbolStrokeColor": "#94A3B8"
+      }
+    },
+    "color": {
+      "value": "#F97362"
+    }
+  }
+}

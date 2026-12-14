@@ -1,0 +1,238 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Island ferry, weekday sailings",
+    "subtitle": "Express sailings in teal skip Gull island and Old fort"
+  },
+  "width": 480,
+  "height": 180,
+  "data": {
+    "values": [
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 1",
+        "time": "07:10",
+        "express": false
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 1",
+        "time": "07:28",
+        "express": false
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 1",
+        "time": "07:41",
+        "express": false
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 1",
+        "time": "07:54",
+        "express": false
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 1",
+        "time": "08:12",
+        "express": false
+      },
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 2",
+        "time": "08:40",
+        "express": true
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 2",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 2",
+        "time": "09:05",
+        "express": true
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 2",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 2",
+        "time": "09:30",
+        "express": true
+      },
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 3",
+        "time": "10:15",
+        "express": false
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 3",
+        "time": "10:33",
+        "express": false
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 3",
+        "time": "10:46",
+        "express": false
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 3",
+        "time": "10:59",
+        "express": false
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 3",
+        "time": "11:17",
+        "express": false
+      },
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 4",
+        "time": "12:30",
+        "express": true
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 4",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 4",
+        "time": "12:55",
+        "express": true
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 4",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 4",
+        "time": "13:20",
+        "express": true
+      },
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 5",
+        "time": "15:05",
+        "express": false
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 5",
+        "time": "15:23",
+        "express": false
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 5",
+        "time": "15:36",
+        "express": false
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 5",
+        "time": "15:49",
+        "express": false
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 5",
+        "time": "16:07",
+        "express": false
+      },
+      {
+        "stop": "Harbour pier",
+        "sailing": "Sailing 6",
+        "time": "17:45",
+        "express": true
+      },
+      {
+        "stop": "Gull island",
+        "sailing": "Sailing 6",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Rocky point",
+        "sailing": "Sailing 6",
+        "time": "18:10",
+        "express": true
+      },
+      {
+        "stop": "Old fort",
+        "sailing": "Sailing 6",
+        "time": "—",
+        "express": true
+      },
+      {
+        "stop": "Pine bay",
+        "sailing": "Sailing 6",
+        "time": "18:35",
+        "express": true
+      }
+    ]
+  },
+  "mark": {
+    "type": "text",
+    "fontSize": 13
+  },
+  "encoding": {
+    "x": {
+      "field": "sailing",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "orient": "top",
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false,
+        "labelFontWeight": "bold"
+      }
+    },
+    "y": {
+      "field": "stop",
+      "type": "ordinal",
+      "sort": [
+        "Harbour pier",
+        "Gull island",
+        "Rocky point",
+        "Old fort",
+        "Pine bay"
+      ],
+      "title": null,
+      "axis": {
+        "domain": false,
+        "ticks": false,
+        "labelFontWeight": "bold",
+        "labelPadding": 12
+      }
+    },
+    "text": {
+      "field": "time"
+    },
+    "color": {
+      "condition": {
+        "test": "datum.express",
+        "value": "#0D9488"
+      }
+    }
+  }
+}

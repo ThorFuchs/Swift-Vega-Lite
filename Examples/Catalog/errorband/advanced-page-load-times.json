@@ -1,0 +1,346 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Page load time on two server clusters",
+    "subtitle": "Median line with the 10th to 90th percentile band, milliseconds"
+  },
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "week": 1,
+        "server": "Harbour cluster",
+        "median": 426,
+        "p10": 307,
+        "p90": 626
+      },
+      {
+        "week": 1,
+        "server": "Valley cluster",
+        "median": 517,
+        "p10": 362,
+        "p90": 823
+      },
+      {
+        "week": 2,
+        "server": "Harbour cluster",
+        "median": 431,
+        "p10": 310,
+        "p90": 633
+      },
+      {
+        "week": 2,
+        "server": "Valley cluster",
+        "median": 499,
+        "p10": 349,
+        "p90": 792
+      },
+      {
+        "week": 3,
+        "server": "Harbour cluster",
+        "median": 433,
+        "p10": 312,
+        "p90": 630
+      },
+      {
+        "week": 3,
+        "server": "Valley cluster",
+        "median": 478,
+        "p10": 335,
+        "p90": 756
+      },
+      {
+        "week": 4,
+        "server": "Harbour cluster",
+        "median": 433,
+        "p10": 312,
+        "p90": 621
+      },
+      {
+        "week": 4,
+        "server": "Valley cluster",
+        "median": 458,
+        "p10": 320,
+        "p90": 720
+      },
+      {
+        "week": 5,
+        "server": "Harbour cluster",
+        "median": 430,
+        "p10": 310,
+        "p90": 614
+      },
+      {
+        "week": 5,
+        "server": "Valley cluster",
+        "median": 439,
+        "p10": 307,
+        "p90": 687
+      },
+      {
+        "week": 6,
+        "server": "Harbour cluster",
+        "median": 423,
+        "p10": 305,
+        "p90": 611
+      },
+      {
+        "week": 6,
+        "server": "Valley cluster",
+        "median": 424,
+        "p10": 297,
+        "p90": 661
+      },
+      {
+        "week": 7,
+        "server": "Harbour cluster",
+        "median": 414,
+        "p10": 298,
+        "p90": 606
+      },
+      {
+        "week": 7,
+        "server": "Valley cluster",
+        "median": 414,
+        "p10": 290,
+        "p90": 642
+      },
+      {
+        "week": 8,
+        "server": "Harbour cluster",
+        "median": 402,
+        "p10": 289,
+        "p90": 592
+      },
+      {
+        "week": 8,
+        "server": "Valley cluster",
+        "median": 409,
+        "p10": 286,
+        "p90": 630
+      },
+      {
+        "week": 9,
+        "server": "Harbour cluster",
+        "median": 388,
+        "p10": 280,
+        "p90": 567
+      },
+      {
+        "week": 9,
+        "server": "Valley cluster",
+        "median": 407,
+        "p10": 285,
+        "p90": 624
+      },
+      {
+        "week": 10,
+        "server": "Harbour cluster",
+        "median": 374,
+        "p10": 269,
+        "p90": 537
+      },
+      {
+        "week": 10,
+        "server": "Valley cluster",
+        "median": 406,
+        "p10": 284,
+        "p90": 619
+      },
+      {
+        "week": 11,
+        "server": "Harbour cluster",
+        "median": 361,
+        "p10": 260,
+        "p90": 513
+      },
+      {
+        "week": 11,
+        "server": "Valley cluster",
+        "median": 403,
+        "p10": 282,
+        "p90": 612
+      },
+      {
+        "week": 12,
+        "server": "Harbour cluster",
+        "median": 349,
+        "p10": 251,
+        "p90": 501
+      },
+      {
+        "week": 12,
+        "server": "Valley cluster",
+        "median": 397,
+        "p10": 278,
+        "p90": 600
+      },
+      {
+        "week": 13,
+        "server": "Harbour cluster",
+        "median": 340,
+        "p10": 245,
+        "p90": 497
+      },
+      {
+        "week": 13,
+        "server": "Valley cluster",
+        "median": 387,
+        "p10": 271,
+        "p90": 579
+      },
+      {
+        "week": 14,
+        "server": "Harbour cluster",
+        "median": 334,
+        "p10": 241,
+        "p90": 494
+      },
+      {
+        "week": 14,
+        "server": "Valley cluster",
+        "median": 371,
+        "p10": 260,
+        "p90": 552
+      },
+      {
+        "week": 15,
+        "server": "Harbour cluster",
+        "median": 331,
+        "p10": 238,
+        "p90": 487
+      },
+      {
+        "week": 15,
+        "server": "Valley cluster",
+        "median": 352,
+        "p10": 246,
+        "p90": 518
+      },
+      {
+        "week": 16,
+        "server": "Harbour cluster",
+        "median": 332,
+        "p10": 239,
+        "p90": 478
+      },
+      {
+        "week": 16,
+        "server": "Valley cluster",
+        "median": 331,
+        "p10": 232,
+        "p90": 482
+      },
+      {
+        "week": 17,
+        "server": "Harbour cluster",
+        "median": 335,
+        "p10": 241,
+        "p90": 476
+      },
+      {
+        "week": 17,
+        "server": "Valley cluster",
+        "median": 311,
+        "p10": 218,
+        "p90": 447
+      },
+      {
+        "week": 18,
+        "server": "Harbour cluster",
+        "median": 340,
+        "p10": 245,
+        "p90": 485
+      },
+      {
+        "week": 18,
+        "server": "Valley cluster",
+        "median": 294,
+        "p10": 206,
+        "p90": 416
+      },
+      {
+        "week": 19,
+        "server": "Harbour cluster",
+        "median": 346,
+        "p10": 249,
+        "p90": 502
+      },
+      {
+        "week": 19,
+        "server": "Valley cluster",
+        "median": 281,
+        "p10": 197,
+        "p90": 393
+      },
+      {
+        "week": 20,
+        "server": "Harbour cluster",
+        "median": 351,
+        "p10": 253,
+        "p90": 518
+      },
+      {
+        "week": 20,
+        "server": "Valley cluster",
+        "median": 273,
+        "p10": 191,
+        "p90": 377
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "week",
+      "type": "quantitative",
+      "title": "Week",
+      "scale": {
+        "domain": [
+          1,
+          20
+        ]
+      }
+    },
+    "color": {
+      "field": "server",
+      "type": "nominal",
+      "title": null,
+      "legend": {
+        "orient": "top"
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "errorband",
+        "opacity": 0.2,
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "p10",
+          "type": "quantitative",
+          "title": "Load time (ms)"
+        },
+        "y2": {
+          "field": "p90"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "interpolate": "monotone",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "median",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

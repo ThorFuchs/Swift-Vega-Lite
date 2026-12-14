@@ -12,7 +12,8 @@ Charts for SwiftUI and document export, drawn by the bundled
 
 - **SVG from JavaScriptCore**, callable from any thread, with text measured by
   CoreText so labels fit the fonts that draw them.
-- **Vector PDF and PNG artwork** drawn from that SVG by an offscreen WebKit view.
+- **Vector PDF and PNG artwork** drawn from that SVG by Swift-VectorKit on macOS and iOS,
+  and by an offscreen WebKit view on visionOS.
 - **A SwiftUI view** that follows light and dark mode.
 - **Data, not code**: charts are JSON with inline data; expressions are
   interpreted, never compiled to JavaScript, and nothing is loaded.
@@ -71,6 +72,14 @@ let svg = try VegaLiteEngine.shared.svg(source, options: options)
 - **Themes.** `.default`, `.dark`, or `.custom(VegaLiteThemeColors(palette:background:text:axis:grid:))`.
   `lockTheme` (default `true`) lets the theme's colors and font override the
   chart's `config` and ignores its `background`, so the app's style applies.
+  A theme sets only the font, the category palette and the colors of text,
+  rules, axes and grid lines; the rest of a chart's `config` always applies.
+  A locked dark theme therefore replaces a chart's `config.range.category`; to
+  keep a chart's own colors in every theme, put them in an encoding's
+  `scale.range` or on the mark. Rules and error bar and box plot whiskers,
+  black in Vega-Lite, take the theme's text color. The
+  [Chart options](Sources/VegaLite/VegaLite.docc/ChartOptions.md)
+  guide lists every setting.
 - **Diagnostics.** `VegaLiteError.parse` carries a `VegaLiteDiagnostic`; JSON
   errors and rejected resources have a line, column and UTF-16 offset.
 - **Caching.** Artwork and rejected charts are cached by the exact source bytes
@@ -82,6 +91,15 @@ let svg = try VegaLiteEngine.shared.svg(source, options: options)
 Data must be inline (`values`, `datasets` or `sequence`). Data URLs, image marks
 and links are rejected.
 
+## Examples
+
+[`Examples/Catalog`](Examples/Catalog) holds 63 ready-to-use charts: a simple,
+an advanced and a showcase example for each of 16 mark types (from bar, line
+and area to errorband, trail and geoshape) and for layer, facet, repeat,
+concatenation and data transforms. CI renders every one, and
+[Swift-Diagram-Gallery](https://github.com/ThorFuchs/swift-diagram-gallery)
+shows them.
+
 ## How it works
 
 1. Swift validates the JSON with exact positions and rejects the `url` and
@@ -92,10 +110,16 @@ and links are rejected.
    seed, text is measured with CoreText, and transforms are bounded. Generated
    IDs are renamed under the chart's ID prefix, and the SVG is checked to refer
    only to itself.
-3. A shared offscreen WebKit view shows that SVG and creates a vector PDF.
+3. [Swift-VectorKit](https://github.com/ThorFuchs/Swift-VectorKit) draws that SVG to a
+   vector PDF off the main actor on macOS and iOS; on visionOS, a shared
+   offscreen WebKit view does.
 
 Swift-Vega-Lite follows the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
+
+[Known upstream issues](Documentation/KNOWN-UPSTREAM-ISSUES.md) lists the
+behaviours of the bundled Vega-Lite that charts need to work around, such as
+date-only strings being read as UTC.
 
 ## Performance
 

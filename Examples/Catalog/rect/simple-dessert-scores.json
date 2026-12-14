@@ -1,0 +1,75 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Dessert tasting scores",
+  "data": {
+    "values": [
+      {
+        "dessert": "Tart",
+        "judge": "Ana",
+        "score": 7
+      },
+      {
+        "dessert": "Tart",
+        "judge": "Bo",
+        "score": 9
+      },
+      {
+        "dessert": "Tart",
+        "judge": "Cy",
+        "score": 6
+      },
+      {
+        "dessert": "Mousse",
+        "judge": "Ana",
+        "score": 8
+      },
+      {
+        "dessert": "Mousse",
+        "judge": "Bo",
+        "score": 5
+      },
+      {
+        "dessert": "Mousse",
+        "judge": "Cy",
+        "score": 9
+      },
+      {
+        "dessert": "Crumble",
+        "judge": "Ana",
+        "score": 4
+      },
+      {
+        "dessert": "Crumble",
+        "judge": "Bo",
+        "score": 7
+      },
+      {
+        "dessert": "Crumble",
+        "judge": "Cy",
+        "score": 8
+      }
+    ]
+  },
+  "mark": "rect",
+  "encoding": {
+    "x": {
+      "field": "judge",
+      "type": "nominal",
+      "title": "Judge",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "dessert",
+      "type": "nominal",
+      "title": null,
+      "sort": null
+    },
+    "color": {
+      "field": "score",
+      "type": "quantitative",
+      "title": "Score"
+    }
+  }
+}

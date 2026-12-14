@@ -1,0 +1,173 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Rain adds up faster in the hills",
+    "subtitle": "Cumulative rainfall through 2026, mm"
+  },
+  "width": 460,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "month": 1,
+        "Hill station": 142,
+        "Coast station": 71
+      },
+      {
+        "month": 2,
+        "Hill station": 118,
+        "Coast station": 58
+      },
+      {
+        "month": 3,
+        "Hill station": 104,
+        "Coast station": 52
+      },
+      {
+        "month": 4,
+        "Hill station": 76,
+        "Coast station": 41
+      },
+      {
+        "month": 5,
+        "Hill station": 64,
+        "Coast station": 36
+      },
+      {
+        "month": 6,
+        "Hill station": 52,
+        "Coast station": 29
+      },
+      {
+        "month": 7,
+        "Hill station": 47,
+        "Coast station": 22
+      },
+      {
+        "month": 8,
+        "Hill station": 61,
+        "Coast station": 30
+      },
+      {
+        "month": 9,
+        "Hill station": 88,
+        "Coast station": 46
+      },
+      {
+        "month": 10,
+        "Hill station": 131,
+        "Coast station": 69
+      },
+      {
+        "month": 11,
+        "Hill station": 158,
+        "Coast station": 82
+      },
+      {
+        "month": 12,
+        "Hill station": 150,
+        "Coast station": 77
+      }
+    ]
+  },
+  "transform": [
+    {
+      "fold": [
+        "Hill station",
+        "Coast station"
+      ],
+      "as": [
+        "station",
+        "rain"
+      ]
+    },
+    {
+      "window": [
+        {
+          "op": "sum",
+          "field": "rain",
+          "as": "cumulative"
+        }
+      ],
+      "groupby": [
+        "station"
+      ],
+      "sort": [
+        {
+          "field": "month"
+        }
+      ]
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "rain",
+          "as": "total"
+        }
+      ],
+      "groupby": [
+        "station"
+      ]
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          1,
+          12
+        ]
+      },
+      "axis": {
+        "tickCount": 12,
+        "labelExpr": "['', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][datum.value]"
+      }
+    },
+    "y": {
+      "field": "cumulative",
+      "type": "quantitative",
+      "title": "Rainfall so far (mm)"
+    },
+    "color": {
+      "field": "station",
+      "type": "nominal",
+      "legend": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5,
+        "point": true
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.month == 12"
+        },
+        {
+          "calculate": "datum.station + ': ' + format(datum.total, ',') + ' mm'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dy": -12,
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}

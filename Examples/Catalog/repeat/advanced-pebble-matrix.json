@@ -1,0 +1,310 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Pebbles from three beaches",
+    "subtitle": "Length and width in mm, weight in g"
+  },
+  "data": {
+    "values": [
+      {
+        "beach": "Shell cove",
+        "length": 27,
+        "width": 19,
+        "weight": 14
+      },
+      {
+        "beach": "Shell cove",
+        "length": 44,
+        "width": 35,
+        "weight": 47
+      },
+      {
+        "beach": "Shell cove",
+        "length": 38,
+        "width": 24,
+        "weight": 33
+      },
+      {
+        "beach": "Shell cove",
+        "length": 34,
+        "width": 25,
+        "weight": 24
+      },
+      {
+        "beach": "Shell cove",
+        "length": 40,
+        "width": 26,
+        "weight": 31
+      },
+      {
+        "beach": "Shell cove",
+        "length": 37,
+        "width": 28,
+        "weight": 21
+      },
+      {
+        "beach": "Shell cove",
+        "length": 44,
+        "width": 29,
+        "weight": 47
+      },
+      {
+        "beach": "Shell cove",
+        "length": 36,
+        "width": 21,
+        "weight": 23
+      },
+      {
+        "beach": "Shell cove",
+        "length": 37,
+        "width": 26,
+        "weight": 30
+      },
+      {
+        "beach": "Shell cove",
+        "length": 41,
+        "width": 27,
+        "weight": 40
+      },
+      {
+        "beach": "Shell cove",
+        "length": 51,
+        "width": 33,
+        "weight": 57
+      },
+      {
+        "beach": "Shell cove",
+        "length": 30,
+        "width": 24,
+        "weight": 23
+      },
+      {
+        "beach": "Shell cove",
+        "length": 37,
+        "width": 29,
+        "weight": 22
+      },
+      {
+        "beach": "Shell cove",
+        "length": 33,
+        "width": 21,
+        "weight": 22
+      },
+      {
+        "beach": "Black sands",
+        "length": 30,
+        "width": 26,
+        "weight": 19
+      },
+      {
+        "beach": "Black sands",
+        "length": 22,
+        "width": 15,
+        "weight": 9
+      },
+      {
+        "beach": "Black sands",
+        "length": 23,
+        "width": 17,
+        "weight": 12
+      },
+      {
+        "beach": "Black sands",
+        "length": 23,
+        "width": 18,
+        "weight": 10
+      },
+      {
+        "beach": "Black sands",
+        "length": 18,
+        "width": 13,
+        "weight": 6
+      },
+      {
+        "beach": "Black sands",
+        "length": 26,
+        "width": 20,
+        "weight": 13
+      },
+      {
+        "beach": "Black sands",
+        "length": 23,
+        "width": 19,
+        "weight": 11
+      },
+      {
+        "beach": "Black sands",
+        "length": 19,
+        "width": 15,
+        "weight": 7
+      },
+      {
+        "beach": "Black sands",
+        "length": 23,
+        "width": 17,
+        "weight": 12
+      },
+      {
+        "beach": "Black sands",
+        "length": 31,
+        "width": 25,
+        "weight": 16
+      },
+      {
+        "beach": "Black sands",
+        "length": 27,
+        "width": 22,
+        "weight": 12
+      },
+      {
+        "beach": "Black sands",
+        "length": 25,
+        "width": 20,
+        "weight": 11
+      },
+      {
+        "beach": "Black sands",
+        "length": 25,
+        "width": 21,
+        "weight": 12
+      },
+      {
+        "beach": "Black sands",
+        "length": 21,
+        "width": 16,
+        "weight": 10
+      },
+      {
+        "beach": "Long strand",
+        "length": 55,
+        "width": 33,
+        "weight": 64
+      },
+      {
+        "beach": "Long strand",
+        "length": 55,
+        "width": 33,
+        "weight": 53
+      },
+      {
+        "beach": "Long strand",
+        "length": 48,
+        "width": 30,
+        "weight": 47
+      },
+      {
+        "beach": "Long strand",
+        "length": 52,
+        "width": 27,
+        "weight": 59
+      },
+      {
+        "beach": "Long strand",
+        "length": 36,
+        "width": 24,
+        "weight": 32
+      },
+      {
+        "beach": "Long strand",
+        "length": 47,
+        "width": 33,
+        "weight": 48
+      },
+      {
+        "beach": "Long strand",
+        "length": 50,
+        "width": 25,
+        "weight": 49
+      },
+      {
+        "beach": "Long strand",
+        "length": 58,
+        "width": 31,
+        "weight": 57
+      },
+      {
+        "beach": "Long strand",
+        "length": 41,
+        "width": 26,
+        "weight": 32
+      },
+      {
+        "beach": "Long strand",
+        "length": 46,
+        "width": 29,
+        "weight": 51
+      },
+      {
+        "beach": "Long strand",
+        "length": 60,
+        "width": 37,
+        "weight": 79
+      },
+      {
+        "beach": "Long strand",
+        "length": 54,
+        "width": 33,
+        "weight": 74
+      },
+      {
+        "beach": "Long strand",
+        "length": 44,
+        "width": 26,
+        "weight": 42
+      },
+      {
+        "beach": "Long strand",
+        "length": 70,
+        "width": 44,
+        "weight": 108
+      }
+    ]
+  },
+  "repeat": {
+    "row": [
+      "length",
+      "width",
+      "weight"
+    ],
+    "column": [
+      "weight",
+      "width",
+      "length"
+    ]
+  },
+  "spec": {
+    "width": 120,
+    "height": 120,
+    "mark": {
+      "type": "point",
+      "filled": true,
+      "size": 24,
+      "opacity": 0.8
+    },
+    "encoding": {
+      "x": {
+        "field": {
+          "repeat": "column"
+        },
+        "type": "quantitative",
+        "scale": {
+          "zero": false
+        }
+      },
+      "y": {
+        "field": {
+          "repeat": "row"
+        },
+        "type": "quantitative",
+        "scale": {
+          "zero": false
+        }
+      },
+      "color": {
+        "field": "beach",
+        "type": "nominal",
+        "title": "Beach"
+      }
+    }
+  }
+}

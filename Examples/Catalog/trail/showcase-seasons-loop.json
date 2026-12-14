@@ -1,0 +1,323 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Two towns, two seasonal loops",
+    "subtitle": "Average daylight against average temperature, January to December; the trail thickens as the year goes on"
+  },
+  "width": 480,
+  "height": 320,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle",
+      "orient": "top"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "town": "Port Alder",
+        "month": "Jan",
+        "index": 1,
+        "daylight": 8.1,
+        "temp": 4.1
+      },
+      {
+        "town": "Port Alder",
+        "month": "Feb",
+        "index": 2,
+        "daylight": 9.8,
+        "temp": 4.6
+      },
+      {
+        "town": "Port Alder",
+        "month": "Mar",
+        "index": 3,
+        "daylight": 11.8,
+        "temp": 6.8
+      },
+      {
+        "town": "Port Alder",
+        "month": "Apr",
+        "index": 4,
+        "daylight": 13.9,
+        "temp": 9.4
+      },
+      {
+        "town": "Port Alder",
+        "month": "May",
+        "index": 5,
+        "daylight": 15.7,
+        "temp": 12.6
+      },
+      {
+        "town": "Port Alder",
+        "month": "Jun",
+        "index": 6,
+        "daylight": 16.7,
+        "temp": 15.3
+      },
+      {
+        "town": "Port Alder",
+        "month": "Jul",
+        "index": 7,
+        "daylight": 16.2,
+        "temp": 17.4
+      },
+      {
+        "town": "Port Alder",
+        "month": "Aug",
+        "index": 8,
+        "daylight": 14.6,
+        "temp": 17.2
+      },
+      {
+        "town": "Port Alder",
+        "month": "Sep",
+        "index": 9,
+        "daylight": 12.6,
+        "temp": 14.8
+      },
+      {
+        "town": "Port Alder",
+        "month": "Oct",
+        "index": 10,
+        "daylight": 10.5,
+        "temp": 11.4
+      },
+      {
+        "town": "Port Alder",
+        "month": "Nov",
+        "index": 11,
+        "daylight": 8.6,
+        "temp": 7.6
+      },
+      {
+        "town": "Port Alder",
+        "month": "Dec",
+        "index": 12,
+        "daylight": 7.6,
+        "temp": 5
+      },
+      {
+        "town": "Sunvale",
+        "month": "Jan",
+        "index": 1,
+        "daylight": 9.9,
+        "temp": 7.9
+      },
+      {
+        "town": "Sunvale",
+        "month": "Feb",
+        "index": 2,
+        "daylight": 10.9,
+        "temp": 9.1
+      },
+      {
+        "town": "Sunvale",
+        "month": "Mar",
+        "index": 3,
+        "daylight": 12,
+        "temp": 12.4
+      },
+      {
+        "town": "Sunvale",
+        "month": "Apr",
+        "index": 4,
+        "daylight": 13.2,
+        "temp": 15.6
+      },
+      {
+        "town": "Sunvale",
+        "month": "May",
+        "index": 5,
+        "daylight": 14.2,
+        "temp": 19.8
+      },
+      {
+        "town": "Sunvale",
+        "month": "Jun",
+        "index": 6,
+        "daylight": 14.8,
+        "temp": 24.2
+      },
+      {
+        "town": "Sunvale",
+        "month": "Jul",
+        "index": 7,
+        "daylight": 14.5,
+        "temp": 27.3
+      },
+      {
+        "town": "Sunvale",
+        "month": "Aug",
+        "index": 8,
+        "daylight": 13.6,
+        "temp": 27
+      },
+      {
+        "town": "Sunvale",
+        "month": "Sep",
+        "index": 9,
+        "daylight": 12.4,
+        "temp": 23.1
+      },
+      {
+        "town": "Sunvale",
+        "month": "Oct",
+        "index": 10,
+        "daylight": 11.2,
+        "temp": 18
+      },
+      {
+        "town": "Sunvale",
+        "month": "Nov",
+        "index": 11,
+        "daylight": 10.1,
+        "temp": 12.6
+      },
+      {
+        "town": "Sunvale",
+        "month": "Dec",
+        "index": 12,
+        "daylight": 9.6,
+        "temp": 8.9
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "daylight",
+      "type": "quantitative",
+      "title": "Daylight (hours)",
+      "scale": {
+        "domain": [
+          7,
+          17.5
+        ]
+      }
+    },
+    "y": {
+      "field": "temp",
+      "type": "quantitative",
+      "title": "Mean temperature (°C)",
+      "scale": {
+        "domain": [
+          0,
+          30
+        ]
+      }
+    },
+    "order": {
+      "field": "index"
+    },
+    "color": {
+      "field": "town",
+      "type": "nominal",
+      "title": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "trail",
+        "opacity": 0.85
+      },
+      "encoding": {
+        "size": {
+          "field": "index",
+          "type": "quantitative",
+          "legend": null,
+          "scale": {
+            "range": [
+              1,
+              9
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 30,
+        "opacity": 1
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": {
+            "field": "month",
+            "oneOf": [
+              "Jan",
+              "Apr",
+              "Jul",
+              "Oct"
+            ]
+          }
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dx": 10,
+        "dy": -8,
+        "align": "left",
+        "fontSize": 11,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "month"
+        }
+      }
+    }
+  ]
+}

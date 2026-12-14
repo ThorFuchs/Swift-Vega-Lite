@@ -17,7 +17,7 @@ symbol_dir=$(dirname -- "$symbol")
 # The module's own graph plus its extensions of other modules, such as VegaLite@SwiftUICore.
 python3 Scripts/check-symbol-documentation.py "$symbol_dir" VegaLite
 module_dir=$(swift build --scratch-path "$scratch" --show-bin-path)
-python3 Scripts/check-docc-examples.py "$module_dir"
+python3 Scripts/check-docc-examples.py "$module_dir" "$scratch"
 temp=$(mktemp -d "${TMPDIR:-/tmp}/swift-vega-lite-docc.XXXXXXXX")
 trap 'rm -rf "$temp"' EXIT HUP INT TERM
 cp "$symbol_dir"/VegaLite.symbols.json "$symbol_dir"/VegaLite@*.symbols.json "$temp/"

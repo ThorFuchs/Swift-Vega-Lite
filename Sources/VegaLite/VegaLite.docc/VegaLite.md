@@ -7,8 +7,8 @@ Render Vega-Lite charts in SwiftUI or export them as SVG, vector PDF and PNG.
 Swift-Vega-Lite bundles [Vega-Lite](https://vega.github.io/vega-lite/) and
 [Vega](https://vega.github.io/vega/) and runs them on the device without a
 network. A chart is a Vega-Lite specification in JSON. JavaScriptCore turns it
-into SVG, from any thread, and an offscreen WebKit view draws that SVG to
-vector PDF. Display a chart with ``VegaLiteView`` or use ``VegaLiteRenderer``
+into SVG, from any thread. Swift-VectorKit draws that SVG to vector PDF on
+macOS and iOS, and an offscreen WebKit view on visionOS. Display a chart with ``VegaLiteView`` or use ``VegaLiteRenderer``
 to obtain ``Artwork`` for export.
 
 ```swift

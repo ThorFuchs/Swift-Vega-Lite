@@ -68,6 +68,16 @@ import Testing
         #expect(!light.contains(#"fill="white""#) && !light.contains("#ffffff"), "charts have a transparent background")
     }
 
+    @Test func darkThemeDrawsRulesAndWhiskersInTheTextColor() throws {
+        let light = try engine.svg(Samples.whiskers)
+        #expect(light.contains(#"stroke="black""#) && light.contains(#"fill="black""#), "Vega-Lite's defaults in the default theme")
+        let dark = try engine.svg(Samples.whiskers, options: VegaLiteOptions(theme: .dark))
+        #expect(!dark.contains(#"="black""#), "no black rules, whiskers or ticks on a dark background")
+        #expect(dark.contains(##"stroke="#e6e6e6""##) && dark.contains(##"fill="#e6e6e6""##))
+        let custom = try engine.svg(Samples.whiskers, options: VegaLiteOptions(theme: .custom(VegaLiteThemeColors(text: "#abcdef"))))
+        #expect(!custom.contains(#"="black""#) && custom.contains(##"stroke="#abcdef""##))
+    }
+
     @Test func chartStringsCantAddMarkup() throws {
         let source = ##"{"title": "a<b>&\"c", "config": {"font": "x\" onload=\"alert(1)"}, "data": {"values": [{"k": "a\"b<", "v": 1}]}, "mark": {"type": "bar", "color": "blue\" onmouseover=\"z"}, "encoding": {"x": {"field": "k", "type": "nominal"}, "y": {"field": "v", "type": "quantitative"}}}"##
         let svg = try engine.svg(source, options: VegaLiteOptions(lockTheme: false))

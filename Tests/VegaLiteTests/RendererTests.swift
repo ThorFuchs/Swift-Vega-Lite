@@ -28,6 +28,16 @@ extension WebKitTestSuite {
         #expect(bar.size.width > 50 && bar.size.height > 50)
     }
 
+    #if canImport(VectorKit)
+    @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
+        #expect(ArtworkKey.currentRevision == 4 && VegaLiteRenderer.engineVersion.hasSuffix(".4"))
+        let artwork = try await VegaLiteRenderer().render(Samples.fixedSize)
+        let page = try #require(PDFDocument(data: artwork.pdf)?.page(at: 0))
+        let box = page.bounds(for: .mediaBox)
+        #expect(abs(box.width - 480) < 0.01 && abs(box.height - 300) < 0.01, "VectorKit gives the exact size")
+    }
+    #endif
+
     @Test func everySampleRenders() async throws {
         let renderer = VegaLiteRenderer()
         let results = try await renderer.render(batch: Samples.all.map { VegaLiteRenderer.Request($0.1) })

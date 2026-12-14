@@ -1,0 +1,124 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Commute minutes by mode",
+  "data": {
+    "values": [
+      {
+        "mode": "Bike",
+        "minutes": 18
+      },
+      {
+        "mode": "Bike",
+        "minutes": 22
+      },
+      {
+        "mode": "Bike",
+        "minutes": 25
+      },
+      {
+        "mode": "Bike",
+        "minutes": 19
+      },
+      {
+        "mode": "Bike",
+        "minutes": 31
+      },
+      {
+        "mode": "Bike",
+        "minutes": 27
+      },
+      {
+        "mode": "Bike",
+        "minutes": 21
+      },
+      {
+        "mode": "Bike",
+        "minutes": 24
+      },
+      {
+        "mode": "Bus",
+        "minutes": 28
+      },
+      {
+        "mode": "Bus",
+        "minutes": 35
+      },
+      {
+        "mode": "Bus",
+        "minutes": 31
+      },
+      {
+        "mode": "Bus",
+        "minutes": 42
+      },
+      {
+        "mode": "Bus",
+        "minutes": 30
+      },
+      {
+        "mode": "Bus",
+        "minutes": 38
+      },
+      {
+        "mode": "Bus",
+        "minutes": 33
+      },
+      {
+        "mode": "Bus",
+        "minutes": 29
+      },
+      {
+        "mode": "Car",
+        "minutes": 15
+      },
+      {
+        "mode": "Car",
+        "minutes": 26
+      },
+      {
+        "mode": "Car",
+        "minutes": 19
+      },
+      {
+        "mode": "Car",
+        "minutes": 41
+      },
+      {
+        "mode": "Car",
+        "minutes": 22
+      },
+      {
+        "mode": "Car",
+        "minutes": 34
+      },
+      {
+        "mode": "Car",
+        "minutes": 18
+      },
+      {
+        "mode": "Car",
+        "minutes": 24
+      }
+    ]
+  },
+  "width": 260,
+  "mark": {
+    "type": "boxplot",
+    "extent": "min-max"
+  },
+  "encoding": {
+    "x": {
+      "field": "mode",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "minutes",
+      "type": "quantitative",
+      "title": "Minutes"
+    }
+  }
+}

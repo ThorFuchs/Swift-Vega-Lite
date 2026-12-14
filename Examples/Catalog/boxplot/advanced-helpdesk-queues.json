@@ -1,0 +1,646 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "First response time by help desk queue",
+    "subtitle": "Thirty tickets per queue; dots are outliers beyond 1.5 × IQR"
+  },
+  "width": 460,
+  "height": 220,
+  "data": {
+    "values": [
+      {
+        "queue": "Billing",
+        "minutes": 15
+      },
+      {
+        "queue": "Billing",
+        "minutes": 17
+      },
+      {
+        "queue": "Billing",
+        "minutes": 33
+      },
+      {
+        "queue": "Billing",
+        "minutes": 19
+      },
+      {
+        "queue": "Billing",
+        "minutes": 20
+      },
+      {
+        "queue": "Billing",
+        "minutes": 19
+      },
+      {
+        "queue": "Billing",
+        "minutes": 21
+      },
+      {
+        "queue": "Billing",
+        "minutes": 10
+      },
+      {
+        "queue": "Billing",
+        "minutes": 18
+      },
+      {
+        "queue": "Billing",
+        "minutes": 59
+      },
+      {
+        "queue": "Billing",
+        "minutes": 49
+      },
+      {
+        "queue": "Billing",
+        "minutes": 23
+      },
+      {
+        "queue": "Billing",
+        "minutes": 11
+      },
+      {
+        "queue": "Billing",
+        "minutes": 19
+      },
+      {
+        "queue": "Billing",
+        "minutes": 33
+      },
+      {
+        "queue": "Billing",
+        "minutes": 37
+      },
+      {
+        "queue": "Billing",
+        "minutes": 2
+      },
+      {
+        "queue": "Billing",
+        "minutes": 29
+      },
+      {
+        "queue": "Billing",
+        "minutes": 23
+      },
+      {
+        "queue": "Billing",
+        "minutes": 27
+      },
+      {
+        "queue": "Billing",
+        "minutes": 30
+      },
+      {
+        "queue": "Billing",
+        "minutes": 31
+      },
+      {
+        "queue": "Billing",
+        "minutes": 20
+      },
+      {
+        "queue": "Billing",
+        "minutes": 21
+      },
+      {
+        "queue": "Billing",
+        "minutes": 21
+      },
+      {
+        "queue": "Billing",
+        "minutes": 20
+      },
+      {
+        "queue": "Billing",
+        "minutes": 9
+      },
+      {
+        "queue": "Billing",
+        "minutes": 29
+      },
+      {
+        "queue": "Billing",
+        "minutes": 29
+      },
+      {
+        "queue": "Billing",
+        "minutes": 57
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 26
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 5
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 8
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 20
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 29
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 15
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 16
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 23
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 23
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 17
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 18
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 21
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 19
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 11
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 12
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 21
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 16
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 15
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 23
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 2
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 23
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 7
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 11
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 11
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 20
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 18
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 21
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 14
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 14
+      },
+      {
+        "queue": "Accounts",
+        "minutes": 2
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 47
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 37
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 21
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 27
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 19
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 31
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 57
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 43
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 58
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 22
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 59
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 34
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 51
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 25
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 38
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 23
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 95
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 48
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 22
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 28
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 54
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 22
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 40
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 49
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 104
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 27
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 37
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 41
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 35
+      },
+      {
+        "queue": "Hardware",
+        "minutes": 15
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 40
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 18
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 53
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 44
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 31
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 33
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 81
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 46
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 34
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 39
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 19
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 38
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 14
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 27
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 17
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 27
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 17
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 28
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 18
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 35
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 42
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 32
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 18
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 43
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 20
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 23
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 32
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 38
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 29
+      },
+      {
+        "queue": "Shipping",
+        "minutes": 28
+      },
+      {
+        "queue": "Returns",
+        "minutes": 29
+      },
+      {
+        "queue": "Returns",
+        "minutes": 41
+      },
+      {
+        "queue": "Returns",
+        "minutes": 51
+      },
+      {
+        "queue": "Returns",
+        "minutes": 25
+      },
+      {
+        "queue": "Returns",
+        "minutes": 31
+      },
+      {
+        "queue": "Returns",
+        "minutes": 46
+      },
+      {
+        "queue": "Returns",
+        "minutes": 32
+      },
+      {
+        "queue": "Returns",
+        "minutes": 38
+      },
+      {
+        "queue": "Returns",
+        "minutes": 43
+      },
+      {
+        "queue": "Returns",
+        "minutes": 41
+      },
+      {
+        "queue": "Returns",
+        "minutes": 35
+      },
+      {
+        "queue": "Returns",
+        "minutes": 47
+      },
+      {
+        "queue": "Returns",
+        "minutes": 13
+      },
+      {
+        "queue": "Returns",
+        "minutes": 93
+      },
+      {
+        "queue": "Returns",
+        "minutes": 17
+      },
+      {
+        "queue": "Returns",
+        "minutes": 38
+      },
+      {
+        "queue": "Returns",
+        "minutes": 17
+      },
+      {
+        "queue": "Returns",
+        "minutes": 29
+      },
+      {
+        "queue": "Returns",
+        "minutes": 21
+      },
+      {
+        "queue": "Returns",
+        "minutes": 84
+      },
+      {
+        "queue": "Returns",
+        "minutes": 48
+      },
+      {
+        "queue": "Returns",
+        "minutes": 27
+      },
+      {
+        "queue": "Returns",
+        "minutes": 34
+      },
+      {
+        "queue": "Returns",
+        "minutes": 35
+      },
+      {
+        "queue": "Returns",
+        "minutes": 27
+      },
+      {
+        "queue": "Returns",
+        "minutes": 28
+      },
+      {
+        "queue": "Returns",
+        "minutes": 20
+      },
+      {
+        "queue": "Returns",
+        "minutes": 40
+      },
+      {
+        "queue": "Returns",
+        "minutes": 33
+      },
+      {
+        "queue": "Returns",
+        "minutes": 21
+      }
+    ]
+  },
+  "mark": {
+    "type": "boxplot",
+    "extent": 1.5,
+    "size": 22,
+    "rule": {
+      "color": "#94A3B8"
+    },
+    "ticks": false
+  },
+  "encoding": {
+    "y": {
+      "field": "queue",
+      "type": "nominal",
+      "title": null,
+      "sort": [
+        "Accounts",
+        "Billing",
+        "Shipping",
+        "Returns",
+        "Hardware"
+      ]
+    },
+    "x": {
+      "field": "minutes",
+      "type": "quantitative",
+      "title": "Minutes to first response"
+    },
+    "color": {
+      "field": "queue",
+      "type": "nominal",
+      "legend": null
+    }
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Wetter dough, more open crumb",
+    "subtitle": "80 sourdough loaves; crumb openness scored by image analysis, 0–10"
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "concat": {
+      "spacing": 6
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "hydration": 72.2,
+        "openness": 4.1
+      },
+      {
+        "hydration": 68,
+        "openness": 3.1
+      },
+      {
+        "hydration": 75.9,
+        "openness": 6.3
+      },
+      {
+        "hydration": 77.6,
+        "openness": 7
+      },
+      {
+        "hydration": 67.5,
+        "openness": 2.6
+      },
+      {
+        "hydration": 70.3,
+        "openness": 3.4
+      },
+      {
+        "hydration": 79.9,
+        "openness": 6.5
+      },
+      {
+        "hydration": 81.3,
+        "openness": 8
+      },
+      {
+        "hydration": 71.6,
+        "openness": 4.1
+      },
+      {
+        "hydration": 67.4,
+        "openness": 3
+      },
+      {
+        "hydration": 76.2,
+        "openness": 5.1
+      },
+      {
+        "hydration": 69,
+        "openness": 1.7
+      },
+      {
+        "hydration": 76.1,
+        "openness": 4.9
+      },
+      {
+        "hydration": 78.2,
+        "openness": 6.4
+      },
+      {
+        "hydration": 66.6,
+        "openness": 2.1
+      },
+      {
+        "hydration": 75.2,
+        "openness": 5.3
+      },
+      {
+        "hydration": 66.6,
+        "openness": 2.7
+      },
+      {
+        "hydration": 65,
+        "openness": 1.9
+      },
+      {
+        "hydration": 65.7,
+        "openness": 1.8
+      },
+      {
+        "hydration": 65.6,
+        "openness": 2.6
+      },
+      {
+        "hydration": 65.5,
+        "openness": 1
+      },
+      {
+        "hydration": 64.6,
+        "openness": 1
+      },
+      {
+        "hydration": 69.3,
+        "openness": 3.5
+      },
+      {
+        "hydration": 72.8,
+        "openness": 4.7
+      },
+      {
+        "hydration": 79.1,
+        "openness": 6.6
+      },
+      {
+        "hydration": 75.7,
+        "openness": 3
+      },
+      {
+        "hydration": 67.9,
+        "openness": 1.9
+      },
+      {
+        "hydration": 66.7,
+        "openness": 4.2
+      },
+      {
+        "hydration": 72.3,
+        "openness": 4.1
+      },
+      {
+        "hydration": 72.4,
+        "openness": 3.6
+      },
+      {
+        "hydration": 64.1,
+        "openness": 2.8
+      },
+      {
+        "hydration": 81.5,
+        "openness": 8.6
+      },
+      {
+        "hydration": 75.8,
+        "openness": 5.5
+      },
+      {
+        "hydration": 70,
+        "openness": 4.3
+      },
+      {
+        "hydration": 69.6,
+        "openness": 5.1
+      },
+      {
+        "hydration": 74.3,
+        "openness": 4.2
+      },
+      {
+        "hydration": 65.9,
+        "openness": 2
+      },
+      {
+        "hydration": 78.9,
+        "openness": 6
+      },
+      {
+        "hydration": 69.8,
+        "openness": 1.9
+      },
+      {
+        "hydration": 68.9,
+        "openness": 2.1
+      },
+      {
+        "hydration": 78.6,
+        "openness": 6.4
+      },
+      {
+        "hydration": 78.1,
+        "openness": 6
+      },
+      {
+        "hydration": 64.5,
+        "openness": 3.6
+      },
+      {
+        "hydration": 70.7,
+        "openness": 3
+      },
+      {
+        "hydration": 76.6,
+        "openness": 3.2
+      },
+      {
+        "hydration": 78.1,
+        "openness": 6.4
+      },
+      {
+        "hydration": 81.9,
+        "openness": 7.1
+      },
+      {
+        "hydration": 69.3,
+        "openness": 3.7
+      },
+      {
+        "hydration": 75.2,
+        "openness": 5.9
+      },
+      {
+        "hydration": 68.6,
+        "openness": 1.4
+      },
+      {
+        "hydration": 79.6,
+        "openness": 7.7
+      },
+      {
+        "hydration": 79.1,
+        "openness": 6.4
+      },
+      {
+        "hydration": 66.9,
+        "openness": 2.8
+      },
+      {
+        "hydration": 73.3,
+        "openness": 3.3
+      },
+      {
+        "hydration": 72.1,
+        "openness": 3.6
+      },
+      {
+        "hydration": 69,
+        "openness": 3.7
+      },
+      {
+        "hydration": 68.5,
+        "openness": 1.4
+      },
+      {
+        "hydration": 78.6,
+        "openness": 5.4
+      },
+      {
+        "hydration": 68.6,
+        "openness": 3.1
+      },
+      {
+        "hydration": 78.6,
+        "openness": 7.5
+      },
+      {
+        "hydration": 75,
+        "openness": 3.3
+      },
+      {
+        "hydration": 79,
+        "openness": 5.3
+      },
+      {
+        "hydration": 66.6,
+        "openness": 1.5
+      },
+      {
+        "hydration": 80.9,
+        "openness": 8.2
+      },
+      {
+        "hydration": 72.1,
+        "openness": 2.6
+      },
+      {
+        "hydration": 64.8,
+        "openness": 1.6
+      },
+      {
+        "hydration": 66.8,
+        "openness": 1.4
+      },
+      {
+        "hydration": 81.3,
+        "openness": 7.1
+      },
+      {
+        "hydration": 79.7,
+        "openness": 7.6
+      },
+      {
+        "hydration": 67.6,
+        "openness": 3.7
+      },
+      {
+        "hydration": 77.3,
+        "openness": 5.7
+      },
+      {
+        "hydration": 67.2,
+        "openness": 2.2
+      },
+      {
+        "hydration": 69.6,
+        "openness": 3.7
+      },
+      {
+        "hydration": 80.3,
+        "openness": 8.3
+      },
+      {
+        "hydration": 81.3,
+        "openness": 7.7
+      },
+      {
+        "hydration": 81,
+        "openness": 8.8
+      },
+      {
+        "hydration": 65.2,
+        "openness": 2.8
+      },
+      {
+        "hydration": 81.1,
+        "openness": 9
+      },
+      {
+        "hydration": 69.6,
+        "openness": 3.2
+      },
+      {
+        "hydration": 74.8,
+        "openness": 4.4
+      }
+    ]
+  },
+  "vconcat": [
+    {
+      "width": 420,
+      "height": 70,
+      "mark": {
+        "type": "bar",
+        "color": "#94A3B8",
+        "opacity": 0.6,
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "hydration",
+          "type": "quantitative",
+          "bin": {
+            "maxbins": 18,
+            "extent": [
+              62,
+              84
+            ]
+          },
+          "axis": null,
+          "scale": {
+            "domain": [
+              62,
+              84
+            ]
+          }
+        },
+        "y": {
+          "aggregate": "count",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "tickCount": 2,
+            "grid": false
+          }
+        }
+      }
+    },
+    {
+      "hconcat": [
+        {
+          "width": 420,
+          "height": 300,
+          "encoding": {
+            "x": {
+              "field": "hydration",
+              "type": "quantitative",
+              "title": "Hydration (% water to flour)",
+              "scale": {
+                "domain": [
+                  62,
+                  84
+                ]
+              }
+            },
+            "y": {
+              "field": "openness",
+              "type": "quantitative",
+              "title": "Crumb openness",
+              "scale": {
+                "domain": [
+                  0,
+                  12
+                ]
+              }
+            }
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "circle",
+                "color": "#6366F1",
+                "opacity": 0.55,
+                "size": 40
+              }
+            },
+            {
+              "transform": [
+                {
+                  "regression": "openness",
+                  "on": "hydration"
+                }
+              ],
+              "mark": {
+                "type": "line",
+                "color": "#F97362",
+                "strokeWidth": 2.5,
+                "strokeDash": [
+                  6,
+                  4
+                ]
+              }
+            },
+            {
+              "transform": [
+                {
+                  "loess": "openness",
+                  "on": "hydration",
+                  "bandwidth": 0.5
+                }
+              ],
+              "mark": {
+                "type": "line",
+                "color": "#0D9488",
+                "strokeWidth": 3
+              }
+            },
+            {
+              "data": {
+                "values": [
+                  {
+                    "x": 62.6,
+                    "y": 11.2,
+                    "note": "— loess trend",
+                    "color": "teal"
+                  },
+                  {
+                    "x": 62.6,
+                    "y": 10.3,
+                    "note": "- - linear fit",
+                    "color": "coral"
+                  }
+                ]
+              },
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "fontSize": 11,
+                "fontWeight": "bold"
+              },
+              "encoding": {
+                "x": {
+                  "field": "x",
+                  "type": "quantitative"
+                },
+                "y": {
+                  "field": "y",
+                  "type": "quantitative"
+                },
+                "text": {
+                  "field": "note"
+                },
+                "color": {
+                  "field": "color",
+                  "type": "nominal",
+                  "scale": {
+                    "domain": [
+                      "coral",
+                      "teal"
+                    ],
+                    "range": [
+                      "#F97362",
+                      "#0D9488"
+                    ]
+                  },
+                  "legend": null
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 70,
+          "height": 300,
+          "transform": [
+            {
+              "density": "openness",
+              "extent": [
+                0,
+                12
+              ],
+              "steps": 60
+            }
+          ],
+          "mark": {
+            "type": "area",
+            "orient": "horizontal",
+            "color": "#94A3B8",
+            "opacity": 0.6,
+            "interpolate": "monotone"
+          },
+          "encoding": {
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "axis": null,
+              "scale": {
+                "domain": [
+                  0,
+                  12
+                ]
+              }
+            },
+            "x": {
+              "field": "density",
+              "type": "quantitative",
+              "title": null,
+              "axis": null
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

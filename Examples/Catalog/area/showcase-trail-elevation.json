@@ -1,0 +1,409 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": {
+    "text": "Ridge loop from Mill bridge",
+    "subtitle": "24 km round trip with about 1250 m of climbing"
+  },
+  "width": 560,
+  "height": 260,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "range": {
+      "category": [
+        "#4F46E5",
+        "#0D9488",
+        "#F97362",
+        "#F59E0B",
+        "#8B5CF6",
+        "#0EA5E9",
+        "#E11D48"
+      ]
+    },
+    "title": {
+      "anchor": "start",
+      "fontSize": 17,
+      "fontWeight": "bold",
+      "color": "#334155",
+      "offset": 14,
+      "subtitleColor": "#64748B",
+      "subtitleFontSize": 12,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelColor": "#64748B",
+      "titleColor": "#475569",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "gridColor": "#E2E8F0",
+      "domainColor": "#CBD5E1",
+      "tickColor": "#CBD5E1",
+      "labelPadding": 6,
+      "titlePadding": 10
+    },
+    "legend": {
+      "labelColor": "#475569",
+      "titleColor": "#334155",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "titleFontWeight": "normal",
+      "symbolType": "circle"
+    },
+    "header": {
+      "labelColor": "#334155",
+      "titleColor": "#334155"
+    },
+    "text": {
+      "color": "#334155"
+    },
+    "axisX": {
+      "grid": false
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "km": 0,
+            "elevation": 720
+          },
+          {
+            "km": 0.5,
+            "elevation": 748
+          },
+          {
+            "km": 1,
+            "elevation": 760
+          },
+          {
+            "km": 1.5,
+            "elevation": 792
+          },
+          {
+            "km": 2,
+            "elevation": 829
+          },
+          {
+            "km": 2.5,
+            "elevation": 883
+          },
+          {
+            "km": 3,
+            "elevation": 925
+          },
+          {
+            "km": 3.5,
+            "elevation": 965
+          },
+          {
+            "km": 4,
+            "elevation": 995
+          },
+          {
+            "km": 4.5,
+            "elevation": 1033
+          },
+          {
+            "km": 5,
+            "elevation": 1040
+          },
+          {
+            "km": 5.5,
+            "elevation": 1035
+          },
+          {
+            "km": 6,
+            "elevation": 1019
+          },
+          {
+            "km": 6.5,
+            "elevation": 1030
+          },
+          {
+            "km": 7,
+            "elevation": 1077
+          },
+          {
+            "km": 7.5,
+            "elevation": 1116
+          },
+          {
+            "km": 8,
+            "elevation": 1196
+          },
+          {
+            "km": 8.5,
+            "elevation": 1287
+          },
+          {
+            "km": 9,
+            "elevation": 1385
+          },
+          {
+            "km": 9.5,
+            "elevation": 1473
+          },
+          {
+            "km": 10,
+            "elevation": 1586
+          },
+          {
+            "km": 10.5,
+            "elevation": 1676
+          },
+          {
+            "km": 11,
+            "elevation": 1740
+          },
+          {
+            "km": 11.5,
+            "elevation": 1810
+          },
+          {
+            "km": 12,
+            "elevation": 1838
+          },
+          {
+            "km": 12.5,
+            "elevation": 1837
+          },
+          {
+            "km": 13,
+            "elevation": 1829
+          },
+          {
+            "km": 13.5,
+            "elevation": 1777
+          },
+          {
+            "km": 14,
+            "elevation": 1694
+          },
+          {
+            "km": 14.5,
+            "elevation": 1619
+          },
+          {
+            "km": 15,
+            "elevation": 1516
+          },
+          {
+            "km": 15.5,
+            "elevation": 1402
+          },
+          {
+            "km": 16,
+            "elevation": 1287
+          },
+          {
+            "km": 16.5,
+            "elevation": 1151
+          },
+          {
+            "km": 17,
+            "elevation": 1056
+          },
+          {
+            "km": 17.5,
+            "elevation": 962
+          },
+          {
+            "km": 18,
+            "elevation": 888
+          },
+          {
+            "km": 18.5,
+            "elevation": 817
+          },
+          {
+            "km": 19,
+            "elevation": 772
+          },
+          {
+            "km": 19.5,
+            "elevation": 732
+          },
+          {
+            "km": 20,
+            "elevation": 708
+          },
+          {
+            "km": 20.5,
+            "elevation": 712
+          },
+          {
+            "km": 21,
+            "elevation": 719
+          },
+          {
+            "km": 21.5,
+            "elevation": 723
+          },
+          {
+            "km": 22,
+            "elevation": 736
+          },
+          {
+            "km": 22.5,
+            "elevation": 759
+          },
+          {
+            "km": 23,
+            "elevation": 802
+          },
+          {
+            "km": 23.5,
+            "elevation": 806
+          },
+          {
+            "km": 24,
+            "elevation": 816
+          }
+        ]
+      },
+      "mark": {
+        "type": "area",
+        "interpolate": "monotone",
+        "clip": true,
+        "line": {
+          "color": "#0D9488",
+          "strokeWidth": 2
+        },
+        "color": {
+          "gradient": "linear",
+          "x1": 1,
+          "y1": 1,
+          "x2": 1,
+          "y2": 0,
+          "stops": [
+            {
+              "offset": 0,
+              "color": "rgba(13, 148, 136, 0.04)"
+            },
+            {
+              "offset": 1,
+              "color": "rgba(13, 148, 136, 0.5)"
+            }
+          ]
+        }
+      },
+      "encoding": {
+        "x": {
+          "field": "km",
+          "type": "quantitative",
+          "title": "Distance (km)",
+          "scale": {
+            "domain": [
+              0,
+              24
+            ],
+            "nice": false
+          }
+        },
+        "y": {
+          "field": "elevation",
+          "type": "quantitative",
+          "title": "Elevation (m)",
+          "scale": {
+            "domain": [
+              600,
+              2000
+            ]
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "km": 0.5,
+            "name": "Mill bridge",
+            "elevation": 748
+          },
+          {
+            "km": 4,
+            "name": "Pine saddle",
+            "elevation": 995
+          },
+          {
+            "km": 11.5,
+            "name": "Summit hut",
+            "elevation": 1810
+          },
+          {
+            "km": 17,
+            "name": "Lake camp",
+            "elevation": 1056
+          }
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "km",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "elevation",
+          "type": "quantitative"
+        }
+      },
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "color": "#94A3B8",
+            "strokeDash": [
+              2,
+              3
+            ]
+          },
+          "encoding": {
+            "y2": {
+              "datum": 600
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "circle",
+            "size": 60,
+            "color": "#F97362",
+            "opacity": 1
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": -24,
+            "fontSize": 11,
+            "fontWeight": "bold"
+          },
+          "encoding": {
+            "text": {
+              "field": "name"
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "dy": -11,
+            "fontSize": 10,
+            "opacity": 0.7
+          },
+          "encoding": {
+            "text": {
+              "field": "elevation",
+              "type": "quantitative",
+              "format": ",.0f"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

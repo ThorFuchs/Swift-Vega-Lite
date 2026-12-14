@@ -1,0 +1,69 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Herb flavour map",
+  "data": {
+    "values": [
+      {
+        "herb": "Basil",
+        "sweet": 6,
+        "strength": 5
+      },
+      {
+        "herb": "Mint",
+        "sweet": 7,
+        "strength": 7
+      },
+      {
+        "herb": "Sage",
+        "sweet": 2,
+        "strength": 8
+      },
+      {
+        "herb": "Dill",
+        "sweet": 4,
+        "strength": 3
+      },
+      {
+        "herb": "Parsley",
+        "sweet": 3,
+        "strength": 2
+      },
+      {
+        "herb": "Tarragon",
+        "sweet": 8,
+        "strength": 4
+      }
+    ]
+  },
+  "mark": {
+    "type": "text",
+    "fontSize": 13
+  },
+  "encoding": {
+    "x": {
+      "field": "sweet",
+      "type": "quantitative",
+      "title": "Sweetness",
+      "scale": {
+        "domain": [
+          0,
+          10
+        ]
+      }
+    },
+    "y": {
+      "field": "strength",
+      "type": "quantitative",
+      "title": "Strength",
+      "scale": {
+        "domain": [
+          0,
+          10
+        ]
+      }
+    },
+    "text": {
+      "field": "herb"
+    }
+  }
+}

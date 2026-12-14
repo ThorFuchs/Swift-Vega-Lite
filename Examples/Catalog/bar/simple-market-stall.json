@@ -1,0 +1,46 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "title": "Crates sold at the market stall",
+  "width": 300,
+  "data": {
+    "values": [
+      {
+        "fruit": "Apples",
+        "crates": 28
+      },
+      {
+        "fruit": "Pears",
+        "crates": 17
+      },
+      {
+        "fruit": "Plums",
+        "crates": 22
+      },
+      {
+        "fruit": "Cherries",
+        "crates": 9
+      },
+      {
+        "fruit": "Figs",
+        "crates": 12
+      }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": {
+      "field": "fruit",
+      "type": "nominal",
+      "sort": null,
+      "title": "Fruit",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "crates",
+      "type": "quantitative",
+      "title": "Crates"
+    }
+  }
+}
