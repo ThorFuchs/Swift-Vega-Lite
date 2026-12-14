@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (2026-12-14)
+## 0.1.1 (2026-12-14)
 
 - The dark theme, and a custom theme with a text color, draw rules, error bar
   whiskers, box plot whiskers and whisker ticks and the interval selection brush
@@ -11,7 +11,6 @@
   sets, and so what `lockTheme` overrides and what a chart keeps.
 - `Documentation/KNOWN-UPSTREAM-ISSUES.md` lists the Vega-Lite 6.5.0 behaviours
   that charts need to work around.
-
 - An example catalogue in `Examples/Catalog`: 63 charts in three tiers
   (simple, advanced, showcase) for every mark the package draws and for the
   composition operators and transforms, with a `catalog.json` manifest.
@@ -22,6 +21,8 @@
   off the main actor, with searchable text, and without starting a web view.
   visionOS keeps the WebKit path, because VectorKit's Rust bridge isn't built
   for it.
+
+## 0.1.0 (2026-12-14)
 
 First version, following the [engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md)
 shared with Swift-Mermaid, Swift-KaTeX and Swift-ECharts.
