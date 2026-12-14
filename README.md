@@ -134,6 +134,18 @@ The numbers are published with the first release.
   Simulator and builds for the visionOS Simulator.
 - SwiftUI, WebKit and JavaScriptCore; Linux and tvOS aren't supported.
 
+## Security and limits
+
+Charts are strict JSON, so they can't contain JavaScript functions. The `url`
+and `href` keys and strings that refer to an external resource are rejected,
+expressions are interpreted by Vega's interpreter instead of being compiled to
+JavaScript, and data loading refuses every request. The SVG is checked to
+contain no links, images, scripts or style sheets.
+
+See the [security guide](Sources/VegaLite/VegaLite.docc/SecurityAndLimits.md)
+for the details and their limits, and report vulnerabilities privately as
+described in [SECURITY.md](SECURITY.md).
+
 ## Documentation
 
 The DocC reference and guides are published on the
