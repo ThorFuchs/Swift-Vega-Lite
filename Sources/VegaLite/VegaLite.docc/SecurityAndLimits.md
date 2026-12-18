@@ -28,10 +28,8 @@ Before the SVG is returned, it's checked to contain no links, images, scripts,
 style sheets, event attributes or references other than to its own elements.
 Vega escapes every attribute value and text it writes.
 
-Swift-VectorKit, on macOS and iOS, draws the finished SVG to PDF without a
-DTD, network or file access. On visionOS, WebKit draws it instead; its page loads bundled resources under a
-restrictive Content Security Policy, a content rule blocks HTTP and HTTPS, and
-navigation away from the page is rejected.
+Swift-VectorKit draws the finished SVG to PDF without a DTD, network or file
+access, on every platform.
 
 These layers reduce exposure but aren't a general-purpose sandbox. Apps that
 accept untrusted charts should apply their own size and resource policies.
@@ -48,6 +46,4 @@ ticks or legend entries. A rendered chart is at most
 a limit is rejected with ``VegaLiteError/parse(_:)``.
 
 JavaScriptCore has no deadline: within these limits, work still grows with the
-data, so very large data sets take correspondingly long. Waiting for WebKit is
-limited to 60 seconds, and loading, drawing and PDF creation each have a
-30-second deadline.
+data, so very large data sets take correspondingly long.

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- WebKit is gone. Swift-VectorKit 0.3.0 builds its Rust bridge for visionOS
+  (Rust 1.95 made the visionOS targets tier 2), so visionOS draws PDF artwork
+  with VectorKit like macOS and iOS. `WebRenderHost`, `render.html` and
+  `render.js` are removed, and the package no longer imports WebKit.
+- Requires Swift-VectorKit 0.3.0 on every platform.
+- `ArtworkKey.currentRevision` is 4 on every platform, so artwork stored on
+  visionOS at revision 3 is drawn again.
+- `VegaLiteRenderer.reset()` only empties the cache; there is no WebKit view to
+  release.
+
 ## 0.1.1 (2026-12-14)
 
 - The dark theme, and a custom theme with a text color, draw rules, error bar
