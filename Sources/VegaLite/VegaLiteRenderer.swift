@@ -1,22 +1,19 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreGraphics
 import Foundation
-#if canImport(VectorKit)
 import VectorKit
-#endif
 
 /// Renders Vega-Lite charts into SVG, vector PDF and PNG artwork.
 ///
 /// The SVG comes from ``engine``, which runs Vega-Lite in JavaScriptCore off the
-/// main actor. On macOS and iOS, Swift-VectorKit draws that SVG to a vector PDF,
-/// also off the main actor; on visionOS, an offscreen WebKit view draws it.
+/// main actor, and Swift-VectorKit draws that SVG to a vector PDF, also off the
+/// main actor and without WebKit, on every supported platform.
 /// Use ``shared`` for a renderer shared by ``VegaLiteView`` and other callers,
-/// or create an instance when you need a separate WebKit view and cache. Each
-/// instance serializes its WebKit work. Its APIs are isolated to the main
-/// actor, except ``svg(_:options:)``.
+/// or create an instance when you need a separate cache. Its APIs are
+/// isolated to the main actor, except ``svg(_:options:)``.
 ///
 /// Keep one long-lived renderer for the life of the app, or of a document
-/// window: starting WebKit and evaluating Vega is much slower than
+/// window: evaluating Vega is much slower than
 /// rendering a chart. Call ``prewarm()`` early and ``reset()`` under memory pressure.
 ///
 /// A chart is a Vega-Lite specification in JSON. JavaScript functions can't be
@@ -56,12 +53,10 @@ import VectorKit
     /// own in-memory cache don't consult the store, and ``reset()`` doesn't empty it.
     public var store: any ArtworkStore
 
-    /// The offscreen page that draws SVG to PDF; one per renderer.
-    private let host: WebRenderHost
     /// Successful renders and rejected charts, keyed by source bytes and options.
     private let cache = ArtworkCache()
 
-    /// Creates a renderer with its own WebKit view and in-memory cache.
+    /// Creates a renderer with its own in-memory cache.
     ///
     /// Prefer ``shared`` or one long-lived instance. Renderers share artwork
     /// only if they share a store.
@@ -71,8 +66,6 @@ import VectorKit
     public init(store: any ArtworkStore = MemoryArtworkStore(), engine: VegaLiteEngine = .shared) {
         self.store = store
         self.engine = engine
-        let page = Bundle.module.url(forResource: "render", withExtension: "html")!
-        host = WebRenderHost(page: page, readAccess: page.deletingLastPathComponent())
     }
 
     // MARK: Cache
@@ -108,8 +101,7 @@ import VectorKit
     /// Renders a chart into SVG, vector PDF and PNG-ready artwork.
     ///
     /// Results and rejected charts are cached by the exact UTF-8 bytes of the
-    /// source and all options. A render that times out in WebKit is tried once
-    /// more on a fresh page.
+    /// source and all options.
     /// - Parameters:
     ///   - source: The chart as a Vega-Lite specification in JSON.
     ///   - options: The theme, font and other render options.
@@ -141,9 +133,9 @@ import VectorKit
 
     /// Renders several charts in one turn of the renderer.
     ///
-    /// The WebKit view is acquired once for the whole batch. Cached results and
-    /// artwork in the ``store`` are returned without rendering. Results are in
-    /// request order; one chart's failure doesn't affect the others.
+    /// Cached results and artwork in the ``store`` are returned without
+    /// rendering. Results are in request order; one chart's failure doesn't
+    /// affect the others.
     /// - Parameter batch: The charts to render.
     /// - Returns: The artwork or error for each request, in order.
     /// - Throws: `CancellationError` only.
@@ -174,32 +166,24 @@ import VectorKit
 
     // MARK: Lifecycle
 
-    /// Loads Vega and Vega-Lite in JavaScriptCore and starts WebKit ahead of the first chart.
+    /// Loads Vega and Vega-Lite in JavaScriptCore and VectorKit's fonts ahead of the first chart.
     ///
-    /// Call this once, early, on a renderer you keep. It waits for any render
-    /// in progress. Failures are ignored; a later render reports them.
+    /// Call this once, early, on a renderer you keep. Failures are ignored; a
+    /// later render reports them.
     public func prewarm() async {
         let engine = engine
         let script = Task.detached(priority: .utility) { engine.prewarm() }
-        #if canImport(VectorKit)
         // The PDF comes from VectorKit; load the system fonts it draws with.
         await Task.detached(priority: .utility) { _ = Self.vectorRenderer }.value
-        #else
-        _ = try? await host.exclusive { view in
-            try await self.host.call(view, "return { ready: typeof window.showSVG === 'function' };", arguments: [:], timeout: .seconds(30))
-        }
-        #endif
         await script.value
     }
 
-    /// Empties the in-memory cache and releases the WebKit view to reduce memory use.
+    /// Empties the in-memory cache to reduce memory use.
     ///
-    /// Call it when the system reports memory pressure. A render in progress
-    /// completes first; the view is released once the renderer is idle. The
-    /// ``store`` and the JavaScriptCore engine are kept.
+    /// Call it when the system reports memory pressure. The ``store`` and the
+    /// JavaScriptCore engine are kept.
     public func reset() {
         cache.removeAll()
-        host.unload()
     }
 
     // MARK: Implementation
@@ -256,8 +240,6 @@ import VectorKit
         }.value
         try Task.checkCancellation()
 
-        var drawn: [(Int, Result<Artwork, VegaLiteError>)] = []
-        #if canImport(VectorKit)
         // PDF with Swift-VectorKit, off the main actor and without WebKit.
         let vector: [Result<Artwork, VegaLiteError>] = await Task.detached(priority: Task.currentPriority) {
             svgs.map { svg in
@@ -268,33 +250,7 @@ import VectorKit
                 }
             }
         }.value
-        drawn = Array(zip(missing, vector))
-        #else
-        var toDraw: [(Int, VegaLiteEngine.Rendering)] = []
-        for (index, svg) in zip(missing, svgs) {
-            switch svg {
-            case .success(let rendering): toDraw.append((index, rendering))
-            case .failure(let error): drawn.append((index, .failure(error)))
-            }
-        }
-        if !toDraw.isEmpty {
-            do {
-                try await host.exclusiveSession { view in
-                    for (index, rendering) in toDraw {
-                        try Task.checkCancellation()
-                        let result = await self.draw(rendering.svg, size: rendering.size, in: view)
-                        drawn.append((index, result))
-                    }
-                }
-            } catch is CancellationError {
-                throw CancellationError()
-            } catch {
-                try Task.checkCancellation()
-                let failure = VegaLiteError.engine(String(describing: error))
-                for (index, _) in toDraw where !drawn.contains(where: { $0.0 == index }) { drawn.append((index, .failure(failure))) }
-            }
-        }
-        #endif
+        let drawn = Array(zip(missing, vector))
         try Task.checkCancellation()
         for (index, result) in drawn {
             let job = jobs[index]
@@ -312,41 +268,14 @@ import VectorKit
         return results.map { $0 ?? .failure(.engine("not rendered")) }
     }
 
-    #if canImport(VectorKit)
-    /// Draws SVG to PDF with the system fonts, which measured the text through CoreText.
+    /// Draws SVG to PDF with the system fonts.
     nonisolated static let vectorRenderer = VectorRenderer()
-    #endif
 
     /// Narrows a result to `VegaLiteError`, wrapping any other error as an engine failure.
     private static func typed(_ result: Result<Artwork, any Error>) -> Result<Artwork, VegaLiteError> {
         result.mapError { $0 as? VegaLiteError ?? .engine(String(describing: $0)) }
     }
 
-    /// Draws one SVG to PDF; a timed-out draw is tried once more on a fresh page.
-    private func draw(_ svg: String, size: CGSize, in view: @MainActor () async throws -> WebRenderHost.View) async -> Result<Artwork, VegaLiteError> {
-        do {
-            do {
-                return .success(try await drawArtwork(svg, size: size, in: try await view()))
-            } catch WebRenderHost.Failure.timeout {
-                try Task.checkCancellation()
-                return .success(try await drawArtwork(svg, size: size, in: try await view()))
-            }
-        } catch let error as VegaLiteError {
-            return .failure(error)
-        } catch {
-            return .failure(.engine(String(describing: error)))
-        }
-    }
-
-    /// Shows the SVG on the page and creates the PDF of its box.
-    private func drawArtwork(_ svg: String, size: CGSize, in view: WebRenderHost.View) async throws -> Artwork {
-        let r = try await host.call(view, "return await window.showSVG(svg);", arguments: ["svg": svg], timeout: .seconds(30))
-        if let message = r["error"] as? String { throw VegaLiteError.engine(message) }
-        guard let x = r["x"] as? Double, let y = r["y"] as? Double, let w = r["width"] as? Double, let h = r["height"] as? Double,
-              x.isFinite, y.isFinite, w.isFinite, h.isFinite, w > 0, h > 0 else { throw VegaLiteError.engine("no measurable result") }
-        let pdf = try await host.pdf(view, rect: CGRect(x: x, y: y, width: w, height: h))
-        return Artwork(pdf: pdf, svg: svg, size: size, engineVersion: Self.engineVersion)
-    }
 }
 
 /// Validated source and the options object for `engine.js`. The dictionary holds

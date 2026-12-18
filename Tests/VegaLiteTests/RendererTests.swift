@@ -28,7 +28,6 @@ extension WebKitTestSuite {
         #expect(bar.size.width > 50 && bar.size.height > 50)
     }
 
-    #if canImport(VectorKit)
     @Test func pdfComesFromVectorKitOffTheMainActor() async throws {
         #expect(ArtworkKey.currentRevision == 4 && VegaLiteRenderer.engineVersion.hasSuffix(".4"))
         let artwork = try await VegaLiteRenderer().render(Samples.fixedSize)
@@ -36,7 +35,6 @@ extension WebKitTestSuite {
         let box = page.bounds(for: .mediaBox)
         #expect(abs(box.width - 480) < 0.01 && abs(box.height - 300) < 0.01, "VectorKit gives the exact size")
     }
-    #endif
 
     @Test func everySampleRenders() async throws {
         let renderer = VegaLiteRenderer()
@@ -138,7 +136,7 @@ extension WebKitTestSuite {
         let cold = VegaLiteRenderer(engine: VegaLiteEngine())
         start = clock.now
         _ = try await cold.render(Samples.bar)
-        lines.append("cold artwork (JavaScriptCore + WebKit + PDF): \(milliseconds(start.duration(to: clock.now)))")
+        lines.append("cold artwork (JavaScriptCore + VectorKit PDF): \(milliseconds(start.duration(to: clock.now)))")
         let renderer = VegaLiteRenderer()
         start = clock.now
         await renderer.prewarm()

@@ -17,5 +17,4 @@ with exact versions, review the diff including `Licenses/`, update
 `VegaLiteRenderer.vegaVersion` and `vegaLiteVersion`, run
 `node Tests/Engine/engine-test.js`, and bump
 `ArtworkKey.currentRevision` if output can change. `--notices` regenerates only
-the licence files. Keep `WebRenderHost.swift` identical to the shared host
-described in [the engine package contract](Documentation/ENGINE-PACKAGE-CONTRACT.md).
+the licence files.

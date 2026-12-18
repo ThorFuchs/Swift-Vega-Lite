@@ -43,6 +43,6 @@ returns the ``ArtworkKey`` it uses; its ``ArtworkKey/digest`` suits a file name.
 ## Keep one renderer
 
 Creating the JavaScriptCore context, evaluating Vega and Vega-Lite and loading
-fonts (or, on visionOS, starting WebKit) take much longer than rendering a chart. Keep one long-lived renderer,
+fonts take much longer than rendering a chart. Keep one long-lived renderer,
 call ``VegaLiteRenderer/prewarm()`` early, and ``VegaLiteRenderer/reset()``
 under memory pressure; reset keeps the store and the JavaScriptCore engine.

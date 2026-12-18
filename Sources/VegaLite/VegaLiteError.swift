@@ -20,7 +20,7 @@ public enum VegaLiteError: Error, Sendable, Equatable {
     ///
     /// The associated string describes the problem. Invalid arguments aren't cached.
     case invalidOptions(String)
-    /// JavaScriptCore or WebKit failed, timed out, or returned no result.
+    /// JavaScriptCore or Swift-VectorKit failed or returned no result.
     ///
     /// Engine failures are transient and aren't cached. The associated string
     /// is diagnostic text rather than a stable error code.
