@@ -29,7 +29,7 @@ Add `https://github.com/ThorFuchs/Swift-Vega-Lite.git` in Xcode and select the
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/ThorFuchs/Swift-Vega-Lite.git", from: "0.1.0"),
+    .package(url: "https://github.com/ThorFuchs/Swift-Vega-Lite.git", from: "0.2.0"),
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
