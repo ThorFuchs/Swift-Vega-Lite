@@ -1,0 +1,583 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 200,
+  "data": {
+    "values": [
+      {
+        "p": "Bakery",
+        "h": 6,
+        "on": 66
+      },
+      {
+        "p": "Bakery",
+        "h": 7,
+        "on": 90
+      },
+      {
+        "p": "Bakery",
+        "h": 8,
+        "on": 96
+      },
+      {
+        "p": "Bakery",
+        "h": 9,
+        "on": 85
+      },
+      {
+        "p": "Bakery",
+        "h": 10,
+        "on": 62
+      },
+      {
+        "p": "Bakery",
+        "h": 11,
+        "on": 42
+      },
+      {
+        "p": "Bakery",
+        "h": 12,
+        "on": 10
+      },
+      {
+        "p": "Bakery",
+        "h": 13,
+        "on": 9
+      },
+      {
+        "p": "Bakery",
+        "h": 14,
+        "on": 0
+      },
+      {
+        "p": "Bakery",
+        "h": 15,
+        "on": 3
+      },
+      {
+        "p": "Bakery",
+        "h": 16,
+        "on": 9
+      },
+      {
+        "p": "Bakery",
+        "h": 17,
+        "on": 1
+      },
+      {
+        "p": "Bakery",
+        "h": 18,
+        "on": 2
+      },
+      {
+        "p": "Bakery",
+        "h": 19,
+        "on": 12
+      },
+      {
+        "p": "Bakery",
+        "h": 20,
+        "on": 0
+      },
+      {
+        "p": "Bakery",
+        "h": 21,
+        "on": 5
+      },
+      {
+        "p": "Bakery",
+        "h": 22,
+        "on": 3
+      },
+      {
+        "p": "Bakery",
+        "h": 23,
+        "on": 2
+      },
+      {
+        "p": "Pool",
+        "h": 6,
+        "on": 18
+      },
+      {
+        "p": "Pool",
+        "h": 7,
+        "on": 28
+      },
+      {
+        "p": "Pool",
+        "h": 8,
+        "on": 58
+      },
+      {
+        "p": "Pool",
+        "h": 9,
+        "on": 102
+      },
+      {
+        "p": "Pool",
+        "h": 10,
+        "on": 97
+      },
+      {
+        "p": "Pool",
+        "h": 11,
+        "on": 88
+      },
+      {
+        "p": "Pool",
+        "h": 12,
+        "on": 65
+      },
+      {
+        "p": "Pool",
+        "h": 13,
+        "on": 33
+      },
+      {
+        "p": "Pool",
+        "h": 14,
+        "on": 11
+      },
+      {
+        "p": "Pool",
+        "h": 15,
+        "on": 9
+      },
+      {
+        "p": "Pool",
+        "h": 16,
+        "on": 5
+      },
+      {
+        "p": "Pool",
+        "h": 17,
+        "on": 8
+      },
+      {
+        "p": "Pool",
+        "h": 18,
+        "on": 12
+      },
+      {
+        "p": "Pool",
+        "h": 19,
+        "on": 0
+      },
+      {
+        "p": "Pool",
+        "h": 20,
+        "on": 15
+      },
+      {
+        "p": "Pool",
+        "h": 21,
+        "on": 0
+      },
+      {
+        "p": "Pool",
+        "h": 22,
+        "on": 0
+      },
+      {
+        "p": "Pool",
+        "h": 23,
+        "on": 1
+      },
+      {
+        "p": "Market",
+        "h": 6,
+        "on": 2
+      },
+      {
+        "p": "Market",
+        "h": 7,
+        "on": 25
+      },
+      {
+        "p": "Market",
+        "h": 8,
+        "on": 25
+      },
+      {
+        "p": "Market",
+        "h": 9,
+        "on": 68
+      },
+      {
+        "p": "Market",
+        "h": 10,
+        "on": 92
+      },
+      {
+        "p": "Market",
+        "h": 11,
+        "on": 99
+      },
+      {
+        "p": "Market",
+        "h": 12,
+        "on": 98
+      },
+      {
+        "p": "Market",
+        "h": 13,
+        "on": 67
+      },
+      {
+        "p": "Market",
+        "h": 14,
+        "on": 25
+      },
+      {
+        "p": "Market",
+        "h": 15,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 16,
+        "on": 9
+      },
+      {
+        "p": "Market",
+        "h": 17,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 18,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 19,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 20,
+        "on": 3
+      },
+      {
+        "p": "Market",
+        "h": 21,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 22,
+        "on": 0
+      },
+      {
+        "p": "Market",
+        "h": 23,
+        "on": 0
+      },
+      {
+        "p": "Museum",
+        "h": 6,
+        "on": 0
+      },
+      {
+        "p": "Museum",
+        "h": 7,
+        "on": 0
+      },
+      {
+        "p": "Museum",
+        "h": 8,
+        "on": 7
+      },
+      {
+        "p": "Museum",
+        "h": 9,
+        "on": 5
+      },
+      {
+        "p": "Museum",
+        "h": 10,
+        "on": 24
+      },
+      {
+        "p": "Museum",
+        "h": 11,
+        "on": 56
+      },
+      {
+        "p": "Museum",
+        "h": 12,
+        "on": 63
+      },
+      {
+        "p": "Museum",
+        "h": 13,
+        "on": 89
+      },
+      {
+        "p": "Museum",
+        "h": 14,
+        "on": 106
+      },
+      {
+        "p": "Museum",
+        "h": 15,
+        "on": 85
+      },
+      {
+        "p": "Museum",
+        "h": 16,
+        "on": 62
+      },
+      {
+        "p": "Museum",
+        "h": 17,
+        "on": 41
+      },
+      {
+        "p": "Museum",
+        "h": 18,
+        "on": 19
+      },
+      {
+        "p": "Museum",
+        "h": 19,
+        "on": 11
+      },
+      {
+        "p": "Museum",
+        "h": 20,
+        "on": 0
+      },
+      {
+        "p": "Museum",
+        "h": 21,
+        "on": 8
+      },
+      {
+        "p": "Museum",
+        "h": 22,
+        "on": 3
+      },
+      {
+        "p": "Museum",
+        "h": 23,
+        "on": 1
+      },
+      {
+        "p": "Library",
+        "h": 6,
+        "on": 13
+      },
+      {
+        "p": "Library",
+        "h": 7,
+        "on": 0
+      },
+      {
+        "p": "Library",
+        "h": 8,
+        "on": 0
+      },
+      {
+        "p": "Library",
+        "h": 9,
+        "on": 1
+      },
+      {
+        "p": "Library",
+        "h": 10,
+        "on": 9
+      },
+      {
+        "p": "Library",
+        "h": 11,
+        "on": 14
+      },
+      {
+        "p": "Library",
+        "h": 12,
+        "on": 47
+      },
+      {
+        "p": "Library",
+        "h": 13,
+        "on": 70
+      },
+      {
+        "p": "Library",
+        "h": 14,
+        "on": 79
+      },
+      {
+        "p": "Library",
+        "h": 15,
+        "on": 92
+      },
+      {
+        "p": "Library",
+        "h": 16,
+        "on": 91
+      },
+      {
+        "p": "Library",
+        "h": 17,
+        "on": 60
+      },
+      {
+        "p": "Library",
+        "h": 18,
+        "on": 35
+      },
+      {
+        "p": "Library",
+        "h": 19,
+        "on": 20
+      },
+      {
+        "p": "Library",
+        "h": 20,
+        "on": 5
+      },
+      {
+        "p": "Library",
+        "h": 21,
+        "on": 6
+      },
+      {
+        "p": "Library",
+        "h": 22,
+        "on": 0
+      },
+      {
+        "p": "Library",
+        "h": 23,
+        "on": 1
+      },
+      {
+        "p": "Cinema",
+        "h": 6,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 7,
+        "on": 10
+      },
+      {
+        "p": "Cinema",
+        "h": 8,
+        "on": 3
+      },
+      {
+        "p": "Cinema",
+        "h": 9,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 10,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 11,
+        "on": 12
+      },
+      {
+        "p": "Cinema",
+        "h": 12,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 13,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 14,
+        "on": 0
+      },
+      {
+        "p": "Cinema",
+        "h": 15,
+        "on": 7
+      },
+      {
+        "p": "Cinema",
+        "h": 16,
+        "on": 16
+      },
+      {
+        "p": "Cinema",
+        "h": 17,
+        "on": 47
+      },
+      {
+        "p": "Cinema",
+        "h": 18,
+        "on": 61
+      },
+      {
+        "p": "Cinema",
+        "h": 19,
+        "on": 93
+      },
+      {
+        "p": "Cinema",
+        "h": 20,
+        "on": 87
+      },
+      {
+        "p": "Cinema",
+        "h": 21,
+        "on": 86
+      },
+      {
+        "p": "Cinema",
+        "h": 22,
+        "on": 59
+      },
+      {
+        "p": "Cinema",
+        "h": 23,
+        "on": 31
+      }
+    ]
+  },
+  "mark": "rect",
+  "encoding": {
+    "x": {
+      "field": "h",
+      "type": "ordinal",
+      "title": "Hour",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "p",
+      "type": "nominal",
+      "title": null,
+      "sort": null
+    },
+    "color": {
+      "field": "on",
+      "type": "quantitative",
+      "title": "Full (%)",
+      "scale": {
+        "range": [
+          "#FEF3C7",
+          "#F59E0B",
+          "#F97362",
+          "#881337"
+        ]
+      },
+      "legend": {
+        "orient": "bottom",
+        "gradientLength": 240
+      }
+    }
+  }
+}

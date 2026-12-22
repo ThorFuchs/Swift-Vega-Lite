@@ -1,0 +1,117 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 360,
+  "height": 320,
+  "data": {
+    "values": [
+      {
+        "k": "Bread",
+        "v": 52
+      },
+      {
+        "k": "Pastry",
+        "v": 34
+      },
+      {
+        "k": "Coffee",
+        "v": 21
+      },
+      {
+        "k": "Cake",
+        "v": 13
+      },
+      {
+        "k": "Tea",
+        "v": 7
+      }
+    ]
+  },
+  "transform": [
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "v",
+          "as": "all"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.v / datum.all",
+      "as": "s"
+    }
+  ],
+  "encoding": {
+    "theta": {
+      "field": "v",
+      "type": "quantitative",
+      "stack": true
+    },
+    "order": {
+      "field": "v",
+      "type": "quantitative",
+      "sort": "descending"
+    },
+    "color": {
+      "field": "k",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Bread",
+          "Pastry",
+          "Coffee",
+          "Cake",
+          "Tea"
+        ],
+        "range": [
+          "#4F46E5",
+          "#F97362",
+          "#0D9488",
+          "#F59E0B",
+          "#8B5CF6"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "arc",
+        "outerRadius": 120,
+        "padAngle": 0.015
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "radius": 146,
+        "fontSize": 14
+      },
+      "encoding": {
+        "text": {
+          "field": "k",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "radius": 88,
+        "fontSize": 13,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "s",
+          "type": "quantitative",
+          "format": ".0%"
+        },
+        "color": {
+          "value": "white"
+        }
+      }
+    }
+  ]
+}

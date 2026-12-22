@@ -1,0 +1,1185 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "v": 7.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 6,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 8,
+        "g": "Weekday"
+      },
+      {
+        "v": 10.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 5.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 5.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 5.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 8,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 7,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 10.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 9,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 10.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 9,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 9,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 9.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 9,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 8.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 6.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 7.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 18,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 16,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 20.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 16,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 17,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 17,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 19,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 17,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 17,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.8,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 13.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 15,
+        "g": "Weekday"
+      },
+      {
+        "v": 16,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 18,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 16,
+        "g": "Weekday"
+      },
+      {
+        "v": 14.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.7,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.9,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 17.1,
+        "g": "Weekday"
+      },
+      {
+        "v": 15.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 20.5,
+        "g": "Weekday"
+      },
+      {
+        "v": 19.3,
+        "g": "Weekday"
+      },
+      {
+        "v": 18.4,
+        "g": "Weekday"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekday"
+      },
+      {
+        "v": 13.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 13,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 8.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 8.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 11,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 12,
+        "g": "Weekend"
+      },
+      {
+        "v": 7.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 15,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 8,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 13,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 9.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 7.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 12.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 10.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 19.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 16,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 21,
+        "g": "Weekend"
+      },
+      {
+        "v": 15,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.3,
+        "g": "Weekend"
+      },
+      {
+        "v": 21.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 14,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 17.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 16.4,
+        "g": "Weekend"
+      },
+      {
+        "v": 19.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 19.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 13.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.1,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.8,
+        "g": "Weekend"
+      },
+      {
+        "v": 18.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 11.7,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.2,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.6,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.5,
+        "g": "Weekend"
+      },
+      {
+        "v": 15.9,
+        "g": "Weekend"
+      },
+      {
+        "v": 14.3,
+        "g": "Weekend"
+      }
+    ]
+  },
+  "transform": [
+    {
+      "density": "v",
+      "groupby": [
+        "g"
+      ],
+      "extent": [
+        0,
+        24
+      ],
+      "bandwidth": 0.9
+    }
+  ],
+  "mark": {
+    "type": "area",
+    "opacity": 0.5,
+    "line": true
+  },
+  "encoding": {
+    "x": {
+      "field": "value",
+      "type": "quantitative",
+      "title": "Hour of the day",
+      "scale": {
+        "domain": [
+          0,
+          24
+        ]
+      }
+    },
+    "y": {
+      "field": "density",
+      "type": "quantitative",
+      "title": null,
+      "stack": null,
+      "axis": null
+    },
+    "color": {
+      "field": "g",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Weekday",
+          "Weekend"
+        ],
+        "range": [
+          "#4F46E5",
+          "#F59E0B"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "orient": "top"
+      }
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {
+    "values": [
+      {
+        "s": "Noise",
+        "x": 4,
+        "y": 7.9
+      },
+      {
+        "s": "Noise",
+        "x": 5,
+        "y": 6.1
+      },
+      {
+        "s": "Noise",
+        "x": 6,
+        "y": 8.9
+      },
+      {
+        "s": "Noise",
+        "x": 7,
+        "y": 5.6
+      },
+      {
+        "s": "Noise",
+        "x": 8,
+        "y": 7.2
+      },
+      {
+        "s": "Noise",
+        "x": 9,
+        "y": 8.4
+      },
+      {
+        "s": "Noise",
+        "x": 10,
+        "y": 9.9
+      },
+      {
+        "s": "Noise",
+        "x": 11,
+        "y": 7.0
+      },
+      {
+        "s": "Noise",
+        "x": 12,
+        "y": 10.4
+      },
+      {
+        "s": "Noise",
+        "x": 13,
+        "y": 9.3
+      },
+      {
+        "s": "Noise",
+        "x": 14,
+        "y": 9.9
+      },
+      {
+        "s": "Curve",
+        "x": 4,
+        "y": 4.1
+      },
+      {
+        "s": "Curve",
+        "x": 5,
+        "y": 5.6
+      },
+      {
+        "s": "Curve",
+        "x": 6,
+        "y": 6.8
+      },
+      {
+        "s": "Curve",
+        "x": 7,
+        "y": 7.8
+      },
+      {
+        "s": "Curve",
+        "x": 8,
+        "y": 8.5
+      },
+      {
+        "s": "Curve",
+        "x": 9,
+        "y": 9.0
+      },
+      {
+        "s": "Curve",
+        "x": 10,
+        "y": 9.2
+      },
+      {
+        "s": "Curve",
+        "x": 11,
+        "y": 9.2
+      },
+      {
+        "s": "Curve",
+        "x": 12,
+        "y": 8.9
+      },
+      {
+        "s": "Curve",
+        "x": 13,
+        "y": 8.4
+      },
+      {
+        "s": "Curve",
+        "x": 14,
+        "y": 7.6
+      },
+      {
+        "s": "Outlier",
+        "x": 4,
+        "y": 5.6
+      },
+      {
+        "s": "Outlier",
+        "x": 5,
+        "y": 5.9
+      },
+      {
+        "s": "Outlier",
+        "x": 6,
+        "y": 6.3
+      },
+      {
+        "s": "Outlier",
+        "x": 7,
+        "y": 6.6
+      },
+      {
+        "s": "Outlier",
+        "x": 8,
+        "y": 7.0
+      },
+      {
+        "s": "Outlier",
+        "x": 9,
+        "y": 7.3
+      },
+      {
+        "s": "Outlier",
+        "x": 10,
+        "y": 7.7
+      },
+      {
+        "s": "Outlier",
+        "x": 11,
+        "y": 8.0
+      },
+      {
+        "s": "Outlier",
+        "x": 12,
+        "y": 8.4
+      },
+      {
+        "s": "Outlier",
+        "x": 13,
+        "y": 12.4
+      },
+      {
+        "s": "Outlier",
+        "x": 14,
+        "y": 9.1
+      },
+      {
+        "s": "Wave",
+        "x": 4,
+        "y": 6.9
+      },
+      {
+        "s": "Wave",
+        "x": 5,
+        "y": 5.4
+      },
+      {
+        "s": "Wave",
+        "x": 6,
+        "y": 5.2
+      },
+      {
+        "s": "Wave",
+        "x": 7,
+        "y": 6.4
+      },
+      {
+        "s": "Wave",
+        "x": 8,
+        "y": 8.2
+      },
+      {
+        "s": "Wave",
+        "x": 9,
+        "y": 9.0
+      },
+      {
+        "s": "Wave",
+        "x": 10,
+        "y": 8.7
+      },
+      {
+        "s": "Wave",
+        "x": 11,
+        "y": 7.6
+      },
+      {
+        "s": "Wave",
+        "x": 12,
+        "y": 7.9
+      },
+      {
+        "s": "Wave",
+        "x": 13,
+        "y": 9.4
+      },
+      {
+        "s": "Wave",
+        "x": 14,
+        "y": 11.0
+      }
+    ]
+  },
+  "facet": {
+    "field": "s",
+    "type": "nominal",
+    "title": null,
+    "sort": [
+      "Noise",
+      "Curve",
+      "Outlier",
+      "Wave"
+    ]
+  },
+  "columns": 2,
+  "spec": {
+    "width": 210,
+    "height": 140,
+    "layer": [
+      {
+        "transform": [
+          {
+            "regression": "y",
+            "on": "x",
+            "groupby": [
+              "s"
+            ]
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "color": "#E11D48",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null
+          },
+          "y": {
+            "field": "y",
+            "type": "quantitative",
+            "title": null
+          }
+        }
+      },
+      {
+        "mark": {
+          "type": "point",
+          "filled": true,
+          "color": "#4F46E5",
+          "size": 70
+        },
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "domain": [
+                2,
+                16
+              ]
+            }
+          },
+          "y": {
+            "field": "y",
+            "type": "quantitative",
+            "title": null,
+            "scale": {
+              "domain": [
+                2,
+                14
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

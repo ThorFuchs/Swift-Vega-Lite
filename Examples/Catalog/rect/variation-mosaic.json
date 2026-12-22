@@ -1,0 +1,227 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "d": "Harbour",
+        "m": "On foot",
+        "n": 19.76
+      },
+      {
+        "d": "Harbour",
+        "m": "Tram",
+        "n": 11.4
+      },
+      {
+        "d": "Harbour",
+        "m": "Car",
+        "n": 6.84
+      },
+      {
+        "d": "Old Town",
+        "m": "On foot",
+        "n": 9.18
+      },
+      {
+        "d": "Old Town",
+        "m": "Tram",
+        "n": 11.07
+      },
+      {
+        "d": "Old Town",
+        "m": "Car",
+        "n": 6.75
+      },
+      {
+        "d": "Hillside",
+        "m": "On foot",
+        "n": 4.62
+      },
+      {
+        "d": "Hillside",
+        "m": "Tram",
+        "n": 7.35
+      },
+      {
+        "d": "Hillside",
+        "m": "Car",
+        "n": 9.03
+      },
+      {
+        "d": "Meadow",
+        "m": "On foot",
+        "n": 1.68
+      },
+      {
+        "d": "Meadow",
+        "m": "Tram",
+        "n": 3.92
+      },
+      {
+        "d": "Meadow",
+        "m": "Car",
+        "n": 8.4
+      }
+    ]
+  },
+  "transform": [
+    {
+      "aggregate": [
+        {
+          "op": "sum",
+          "field": "n",
+          "as": "v"
+        }
+      ],
+      "groupby": [
+        "d",
+        "m"
+      ]
+    },
+    {
+      "stack": "v",
+      "groupby": [],
+      "as": [
+        "x0",
+        "x1_"
+      ],
+      "offset": "normalize",
+      "sort": [
+        {
+          "field": "d",
+          "order": "ascending"
+        }
+      ]
+    },
+    {
+      "window": [
+        {
+          "op": "min",
+          "field": "x0",
+          "as": "x"
+        },
+        {
+          "op": "max",
+          "field": "x1_",
+          "as": "x2"
+        }
+      ],
+      "frame": [
+        null,
+        null
+      ],
+      "groupby": [
+        "d"
+      ]
+    },
+    {
+      "stack": "v",
+      "groupby": [
+        "d"
+      ],
+      "as": [
+        "y",
+        "y2"
+      ],
+      "offset": "normalize",
+      "sort": [
+        {
+          "field": "m",
+          "order": "ascending"
+        }
+      ]
+    },
+    {
+      "calculate": "(datum.x + datum.x2) / 2",
+      "as": "xm"
+    },
+    {
+      "calculate": "(datum.y + datum.y2) / 2",
+      "as": "ym"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "white",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": "Share of all trips",
+          "axis": {
+            "format": "%",
+            "grid": false
+          },
+          "scale": {
+            "nice": false
+          }
+        },
+        "x2": {
+          "field": "x2"
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "format": "%",
+            "grid": false
+          },
+          "scale": {
+            "nice": false
+          }
+        },
+        "y2": {
+          "field": "y2"
+        },
+        "color": {
+          "field": "m",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Car",
+              "On foot",
+              "Tram"
+            ],
+            "range": [
+              "#F97362",
+              "#0D9488",
+              "#4F46E5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "color": "white",
+        "fontWeight": "bold",
+        "fontSize": 12
+      },
+      "encoding": {
+        "x": {
+          "field": "xm",
+          "type": "quantitative",
+          "title": "Share of all trips"
+        },
+        "y": {
+          "field": "ym",
+          "type": "quantitative",
+          "title": null
+        },
+        "text": {
+          "field": "d",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

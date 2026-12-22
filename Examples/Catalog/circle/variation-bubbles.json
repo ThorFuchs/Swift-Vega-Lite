@@ -1,0 +1,375 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "place": 0,
+        "region": "Coast",
+        "income": 4642,
+        "years": 69.9,
+        "people": 34.9
+      },
+      {
+        "place": 1,
+        "region": "Coast",
+        "income": 4920,
+        "years": 62.3,
+        "people": 13.5
+      },
+      {
+        "place": 2,
+        "region": "Coast",
+        "income": 5994,
+        "years": 64.9,
+        "people": 47.3
+      },
+      {
+        "place": 3,
+        "region": "Coast",
+        "income": 12477,
+        "years": 74.5,
+        "people": 48.6
+      },
+      {
+        "place": 4,
+        "region": "Coast",
+        "income": 29685,
+        "years": 82.9,
+        "people": 95.1
+      },
+      {
+        "place": 5,
+        "region": "Coast",
+        "income": 4195,
+        "years": 66.9,
+        "people": 18.9
+      },
+      {
+        "place": 6,
+        "region": "Coast",
+        "income": 4103,
+        "years": 66.1,
+        "people": 9.8
+      },
+      {
+        "place": 7,
+        "region": "Coast",
+        "income": 12106,
+        "years": 74.9,
+        "people": 31.3
+      },
+      {
+        "place": 8,
+        "region": "Coast",
+        "income": 18702,
+        "years": 78.2,
+        "people": 37.8
+      },
+      {
+        "place": 9,
+        "region": "Coast",
+        "income": 17288,
+        "years": 75,
+        "people": 7.1
+      },
+      {
+        "place": 10,
+        "region": "Coast",
+        "income": 22581,
+        "years": 75.7,
+        "people": 70.8
+      },
+      {
+        "place": 0,
+        "region": "Highlands",
+        "income": 1757,
+        "years": 58,
+        "people": 20.2
+      },
+      {
+        "place": 1,
+        "region": "Highlands",
+        "income": 3351,
+        "years": 65.5,
+        "people": 18.8
+      },
+      {
+        "place": 2,
+        "region": "Highlands",
+        "income": 2100,
+        "years": 64.2,
+        "people": 14.6
+      },
+      {
+        "place": 3,
+        "region": "Highlands",
+        "income": 4364,
+        "years": 65.2,
+        "people": 19
+      },
+      {
+        "place": 4,
+        "region": "Highlands",
+        "income": 2999,
+        "years": 62.4,
+        "people": 12.5
+      },
+      {
+        "place": 5,
+        "region": "Highlands",
+        "income": 2705,
+        "years": 62.6,
+        "people": 12.9
+      },
+      {
+        "place": 6,
+        "region": "Highlands",
+        "income": 4354,
+        "years": 69.6,
+        "people": 25.3
+      },
+      {
+        "place": 7,
+        "region": "Highlands",
+        "income": 1157,
+        "years": 57.4,
+        "people": 76.5
+      },
+      {
+        "place": 8,
+        "region": "Highlands",
+        "income": 5637,
+        "years": 67.7,
+        "people": 24.3
+      },
+      {
+        "place": 9,
+        "region": "Highlands",
+        "income": 3583,
+        "years": 64.2,
+        "people": 12.7
+      },
+      {
+        "place": 10,
+        "region": "Highlands",
+        "income": 1332,
+        "years": 53.6,
+        "people": 20.2
+      },
+      {
+        "place": 0,
+        "region": "Islands",
+        "income": 54923,
+        "years": 86,
+        "people": 71.9
+      },
+      {
+        "place": 1,
+        "region": "Islands",
+        "income": 50448,
+        "years": 83.2,
+        "people": 40.6
+      },
+      {
+        "place": 2,
+        "region": "Islands",
+        "income": 42546,
+        "years": 86,
+        "people": 66.4
+      },
+      {
+        "place": 3,
+        "region": "Islands",
+        "income": 29560,
+        "years": 76.8,
+        "people": 9.3
+      },
+      {
+        "place": 4,
+        "region": "Islands",
+        "income": 15491,
+        "years": 75.3,
+        "people": 12
+      },
+      {
+        "place": 5,
+        "region": "Islands",
+        "income": 46648,
+        "years": 85.1,
+        "people": 64.4
+      },
+      {
+        "place": 6,
+        "region": "Islands",
+        "income": 45313,
+        "years": 85.5,
+        "people": 2.7
+      },
+      {
+        "place": 7,
+        "region": "Islands",
+        "income": 28382,
+        "years": 80.9,
+        "people": 44.1
+      },
+      {
+        "place": 8,
+        "region": "Islands",
+        "income": 19666,
+        "years": 75.7,
+        "people": 65.4
+      },
+      {
+        "place": 9,
+        "region": "Islands",
+        "income": 29878,
+        "years": 80,
+        "people": 16.4
+      },
+      {
+        "place": 10,
+        "region": "Islands",
+        "income": 28032,
+        "years": 81.3,
+        "people": 33.6
+      },
+      {
+        "place": 0,
+        "region": "Plains",
+        "income": 12928,
+        "years": 72.5,
+        "people": 37.5
+      },
+      {
+        "place": 1,
+        "region": "Plains",
+        "income": 9566,
+        "years": 74.7,
+        "people": 42.6
+      },
+      {
+        "place": 2,
+        "region": "Plains",
+        "income": 5174,
+        "years": 65.4,
+        "people": 8.3
+      },
+      {
+        "place": 3,
+        "region": "Plains",
+        "income": 6320,
+        "years": 68.6,
+        "people": 25.6
+      },
+      {
+        "place": 4,
+        "region": "Plains",
+        "income": 4305,
+        "years": 66.9,
+        "people": 19.7
+      },
+      {
+        "place": 5,
+        "region": "Plains",
+        "income": 5724,
+        "years": 70.2,
+        "people": 5.8
+      },
+      {
+        "place": 6,
+        "region": "Plains",
+        "income": 12154,
+        "years": 74.1,
+        "people": 42.9
+      },
+      {
+        "place": 7,
+        "region": "Plains",
+        "income": 8381,
+        "years": 72.7,
+        "people": 25.4
+      },
+      {
+        "place": 8,
+        "region": "Plains",
+        "income": 7345,
+        "years": 70.6,
+        "people": 6.6
+      },
+      {
+        "place": 9,
+        "region": "Plains",
+        "income": 9651,
+        "years": 73,
+        "people": 50.5
+      },
+      {
+        "place": 10,
+        "region": "Plains",
+        "income": 5167,
+        "years": 63.3,
+        "people": 54.2
+      }
+    ]
+  },
+  "mark": {
+    "type": "circle",
+    "opacity": 0.7,
+    "stroke": "white",
+    "strokeWidth": 1
+  },
+  "encoding": {
+    "x": {
+      "field": "income",
+      "type": "quantitative",
+      "title": "Income per person",
+      "scale": {
+        "type": "log"
+      }
+    },
+    "y": {
+      "field": "years",
+      "type": "quantitative",
+      "title": "Life span (years)",
+      "scale": {
+        "zero": false
+      }
+    },
+    "size": {
+      "field": "people",
+      "type": "quantitative",
+      "title": "People (million)",
+      "scale": {
+        "range": [
+          20,
+          1400
+        ]
+      },
+      "legend": {
+        "symbolFillColor": "#94A3B8",
+        "symbolStrokeColor": "#94A3B8"
+      }
+    },
+    "color": {
+      "field": "region",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Coast",
+          "Highlands",
+          "Islands",
+          "Plains"
+        ],
+        "range": [
+          "#F59E0B",
+          "#0EA5E9",
+          "#8B5CF6",
+          "#0D9488"
+        ]
+      }
+    }
+  }
+}

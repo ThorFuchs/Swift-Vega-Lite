@@ -1,0 +1,184 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "bike": "Wren",
+        "Price": 41,
+        "Range": 210,
+        "Comfort": 62,
+        "Load": 30
+      },
+      {
+        "bike": "Finch",
+        "Price": 33,
+        "Range": 320,
+        "Comfort": 80,
+        "Load": 55
+      },
+      {
+        "bike": "Badger",
+        "Price": 52,
+        "Range": 420,
+        "Comfort": 55,
+        "Load": 90
+      },
+      {
+        "bike": "Harebell",
+        "Price": 38,
+        "Range": 260,
+        "Comfort": 71,
+        "Load": 42
+      },
+      {
+        "bike": "Otter",
+        "Price": 47,
+        "Range": 510,
+        "Comfort": 68,
+        "Load": 75
+      },
+      {
+        "bike": "Siskin",
+        "Price": 28,
+        "Range": 180,
+        "Comfort": 88,
+        "Load": 20
+      }
+    ]
+  },
+  "transform": [
+    {
+      "fold": [
+        "Price",
+        "Range",
+        "Comfort",
+        "Load"
+      ]
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "min",
+          "field": "value",
+          "as": "lo"
+        },
+        {
+          "op": "max",
+          "field": "value",
+          "as": "hi"
+        }
+      ],
+      "groupby": [
+        "key"
+      ]
+    },
+    {
+      "calculate": "(datum.value - datum.lo) / (datum.hi - datum.lo)",
+      "as": "n"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "key",
+      "type": "nominal",
+      "title": null,
+      "sort": null,
+      "axis": {
+        "orient": "top",
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false,
+        "labelFontSize": 13
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#94A3B8"
+      },
+      "encoding": {
+        "detail": {
+          "field": "key",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3,
+        "opacity": 0.85
+      },
+      "encoding": {
+        "y": {
+          "field": "n",
+          "type": "quantitative",
+          "title": null,
+          "axis": null,
+          "scale": {
+            "domain": [
+              0,
+              1.08
+            ],
+            "nice": false
+          }
+        },
+        "color": {
+          "field": "bike",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Wren",
+              "Finch",
+              "Badger",
+              "Harebell",
+              "Otter",
+              "Siskin"
+            ],
+            "range": [
+              "#4F46E5",
+              "#0D9488",
+              "#F97362",
+              "#F59E0B",
+              "#8B5CF6",
+              "#0EA5E9"
+            ]
+          },
+          "legend": {
+            "title": null
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 70,
+        "opacity": 1
+      },
+      "encoding": {
+        "y": {
+          "field": "n",
+          "type": "quantitative",
+          "title": null,
+          "axis": null,
+          "scale": {
+            "domain": [
+              0,
+              1.08
+            ],
+            "nice": false
+          }
+        },
+        "color": {
+          "field": "bike",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

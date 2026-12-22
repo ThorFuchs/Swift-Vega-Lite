@@ -1,0 +1,1391 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 560,
+  "height": 280,
+  "data": {
+    "values": [
+      {
+        "year": 1970,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 1971,
+        "kind": "Storms",
+        "n": 11
+      },
+      {
+        "year": 1972,
+        "kind": "Storms",
+        "n": 9
+      },
+      {
+        "year": 1973,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 1974,
+        "kind": "Storms",
+        "n": 2
+      },
+      {
+        "year": 1975,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 1976,
+        "kind": "Storms",
+        "n": 10
+      },
+      {
+        "year": 1977,
+        "kind": "Storms",
+        "n": 1
+      },
+      {
+        "year": 1978,
+        "kind": "Storms",
+        "n": 6
+      },
+      {
+        "year": 1979,
+        "kind": "Storms",
+        "n": 1
+      },
+      {
+        "year": 1980,
+        "kind": "Storms",
+        "n": 1
+      },
+      {
+        "year": 1981,
+        "kind": "Storms",
+        "n": 7
+      },
+      {
+        "year": 1982,
+        "kind": "Storms",
+        "n": 9
+      },
+      {
+        "year": 1984,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 1985,
+        "kind": "Storms",
+        "n": 2
+      },
+      {
+        "year": 1986,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 1987,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 1988,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 1989,
+        "kind": "Storms",
+        "n": 12
+      },
+      {
+        "year": 1990,
+        "kind": "Storms",
+        "n": 36
+      },
+      {
+        "year": 1991,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 1992,
+        "kind": "Storms",
+        "n": 10
+      },
+      {
+        "year": 1993,
+        "kind": "Storms",
+        "n": 5
+      },
+      {
+        "year": 1994,
+        "kind": "Storms",
+        "n": 7
+      },
+      {
+        "year": 1996,
+        "kind": "Storms",
+        "n": 16
+      },
+      {
+        "year": 1997,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 1998,
+        "kind": "Storms",
+        "n": 6
+      },
+      {
+        "year": 1999,
+        "kind": "Storms",
+        "n": 25
+      },
+      {
+        "year": 2000,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 2001,
+        "kind": "Storms",
+        "n": 9
+      },
+      {
+        "year": 2002,
+        "kind": "Storms",
+        "n": 2
+      },
+      {
+        "year": 2003,
+        "kind": "Storms",
+        "n": 5
+      },
+      {
+        "year": 2004,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 2005,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 2006,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 2007,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 2008,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 2009,
+        "kind": "Storms",
+        "n": 6
+      },
+      {
+        "year": 2011,
+        "kind": "Storms",
+        "n": 2
+      },
+      {
+        "year": 2012,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 2013,
+        "kind": "Storms",
+        "n": 11
+      },
+      {
+        "year": 2014,
+        "kind": "Storms",
+        "n": 2
+      },
+      {
+        "year": 2015,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 2016,
+        "kind": "Storms",
+        "n": 9
+      },
+      {
+        "year": 2017,
+        "kind": "Storms",
+        "n": 1
+      },
+      {
+        "year": 2018,
+        "kind": "Storms",
+        "n": 8
+      },
+      {
+        "year": 2019,
+        "kind": "Storms",
+        "n": 1
+      },
+      {
+        "year": 2020,
+        "kind": "Storms",
+        "n": 7
+      },
+      {
+        "year": 2022,
+        "kind": "Storms",
+        "n": 18
+      },
+      {
+        "year": 2023,
+        "kind": "Storms",
+        "n": 5
+      },
+      {
+        "year": 2024,
+        "kind": "Storms",
+        "n": 3
+      },
+      {
+        "year": 2025,
+        "kind": "Storms",
+        "n": 7
+      },
+      {
+        "year": 2026,
+        "kind": "Storms",
+        "n": 4
+      },
+      {
+        "year": 1970,
+        "kind": "Floods",
+        "n": 10
+      },
+      {
+        "year": 1971,
+        "kind": "Floods",
+        "n": 9
+      },
+      {
+        "year": 1972,
+        "kind": "Floods",
+        "n": 13
+      },
+      {
+        "year": 1973,
+        "kind": "Floods",
+        "n": 7
+      },
+      {
+        "year": 1974,
+        "kind": "Floods",
+        "n": 13
+      },
+      {
+        "year": 1975,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 1976,
+        "kind": "Floods",
+        "n": 12
+      },
+      {
+        "year": 1977,
+        "kind": "Floods",
+        "n": 11
+      },
+      {
+        "year": 1978,
+        "kind": "Floods",
+        "n": 21
+      },
+      {
+        "year": 1979,
+        "kind": "Floods",
+        "n": 1
+      },
+      {
+        "year": 1980,
+        "kind": "Floods",
+        "n": 17
+      },
+      {
+        "year": 1981,
+        "kind": "Floods",
+        "n": 11
+      },
+      {
+        "year": 1982,
+        "kind": "Floods",
+        "n": 11
+      },
+      {
+        "year": 1983,
+        "kind": "Floods",
+        "n": 5
+      },
+      {
+        "year": 1984,
+        "kind": "Floods",
+        "n": 5
+      },
+      {
+        "year": 1985,
+        "kind": "Floods",
+        "n": 16
+      },
+      {
+        "year": 1986,
+        "kind": "Floods",
+        "n": 3
+      },
+      {
+        "year": 1987,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 1988,
+        "kind": "Floods",
+        "n": 13
+      },
+      {
+        "year": 1989,
+        "kind": "Floods",
+        "n": 16
+      },
+      {
+        "year": 1990,
+        "kind": "Floods",
+        "n": 9
+      },
+      {
+        "year": 1991,
+        "kind": "Floods",
+        "n": 19
+      },
+      {
+        "year": 1992,
+        "kind": "Floods",
+        "n": 10
+      },
+      {
+        "year": 1993,
+        "kind": "Floods",
+        "n": 3
+      },
+      {
+        "year": 1994,
+        "kind": "Floods",
+        "n": 5
+      },
+      {
+        "year": 1995,
+        "kind": "Floods",
+        "n": 9
+      },
+      {
+        "year": 1996,
+        "kind": "Floods",
+        "n": 15
+      },
+      {
+        "year": 1997,
+        "kind": "Floods",
+        "n": 11
+      },
+      {
+        "year": 1998,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 1999,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 2000,
+        "kind": "Floods",
+        "n": 4
+      },
+      {
+        "year": 2001,
+        "kind": "Floods",
+        "n": 1
+      },
+      {
+        "year": 2002,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 2003,
+        "kind": "Floods",
+        "n": 19
+      },
+      {
+        "year": 2004,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 2005,
+        "kind": "Floods",
+        "n": 15
+      },
+      {
+        "year": 2006,
+        "kind": "Floods",
+        "n": 12
+      },
+      {
+        "year": 2007,
+        "kind": "Floods",
+        "n": 48
+      },
+      {
+        "year": 2008,
+        "kind": "Floods",
+        "n": 9
+      },
+      {
+        "year": 2009,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 2010,
+        "kind": "Floods",
+        "n": 11
+      },
+      {
+        "year": 2011,
+        "kind": "Floods",
+        "n": 6
+      },
+      {
+        "year": 2012,
+        "kind": "Floods",
+        "n": 7
+      },
+      {
+        "year": 2013,
+        "kind": "Floods",
+        "n": 3
+      },
+      {
+        "year": 2014,
+        "kind": "Floods",
+        "n": 6
+      },
+      {
+        "year": 2015,
+        "kind": "Floods",
+        "n": 8
+      },
+      {
+        "year": 2016,
+        "kind": "Floods",
+        "n": 1
+      },
+      {
+        "year": 2017,
+        "kind": "Floods",
+        "n": 9
+      },
+      {
+        "year": 2018,
+        "kind": "Floods",
+        "n": 10
+      },
+      {
+        "year": 2019,
+        "kind": "Floods",
+        "n": 4
+      },
+      {
+        "year": 2020,
+        "kind": "Floods",
+        "n": 13
+      },
+      {
+        "year": 2021,
+        "kind": "Floods",
+        "n": 14
+      },
+      {
+        "year": 2022,
+        "kind": "Floods",
+        "n": 3
+      },
+      {
+        "year": 2023,
+        "kind": "Floods",
+        "n": 6
+      },
+      {
+        "year": 2024,
+        "kind": "Floods",
+        "n": 20
+      },
+      {
+        "year": 2025,
+        "kind": "Floods",
+        "n": 3
+      },
+      {
+        "year": 2026,
+        "kind": "Floods",
+        "n": 10
+      },
+      {
+        "year": 1970,
+        "kind": "Droughts",
+        "n": 7
+      },
+      {
+        "year": 1971,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1973,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 1974,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 1976,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 1977,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1978,
+        "kind": "Droughts",
+        "n": 5
+      },
+      {
+        "year": 1979,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1980,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1981,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1982,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 1983,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1984,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1985,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 1986,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1987,
+        "kind": "Droughts",
+        "n": 7
+      },
+      {
+        "year": 1988,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1989,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1990,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1991,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 1992,
+        "kind": "Droughts",
+        "n": 8
+      },
+      {
+        "year": 1993,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 1995,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1996,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 1997,
+        "kind": "Droughts",
+        "n": 1
+      },
+      {
+        "year": 1998,
+        "kind": "Droughts",
+        "n": 7
+      },
+      {
+        "year": 1999,
+        "kind": "Droughts",
+        "n": 1
+      },
+      {
+        "year": 2000,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2001,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2002,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 2003,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2004,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 2005,
+        "kind": "Droughts",
+        "n": 9
+      },
+      {
+        "year": 2006,
+        "kind": "Droughts",
+        "n": 22
+      },
+      {
+        "year": 2007,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2008,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 2009,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 2010,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 2013,
+        "kind": "Droughts",
+        "n": 1
+      },
+      {
+        "year": 2015,
+        "kind": "Droughts",
+        "n": 3
+      },
+      {
+        "year": 2016,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 2017,
+        "kind": "Droughts",
+        "n": 1
+      },
+      {
+        "year": 2018,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2019,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 2020,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2021,
+        "kind": "Droughts",
+        "n": 2
+      },
+      {
+        "year": 2022,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 2023,
+        "kind": "Droughts",
+        "n": 19
+      },
+      {
+        "year": 2024,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 2025,
+        "kind": "Droughts",
+        "n": 6
+      },
+      {
+        "year": 2026,
+        "kind": "Droughts",
+        "n": 4
+      },
+      {
+        "year": 1970,
+        "kind": "Heat waves",
+        "n": 10
+      },
+      {
+        "year": 1972,
+        "kind": "Heat waves",
+        "n": 24
+      },
+      {
+        "year": 1973,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 1974,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 1975,
+        "kind": "Heat waves",
+        "n": 9
+      },
+      {
+        "year": 1976,
+        "kind": "Heat waves",
+        "n": 6
+      },
+      {
+        "year": 1977,
+        "kind": "Heat waves",
+        "n": 8
+      },
+      {
+        "year": 1978,
+        "kind": "Heat waves",
+        "n": 27
+      },
+      {
+        "year": 1979,
+        "kind": "Heat waves",
+        "n": 8
+      },
+      {
+        "year": 1980,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 1981,
+        "kind": "Heat waves",
+        "n": 6
+      },
+      {
+        "year": 1982,
+        "kind": "Heat waves",
+        "n": 6
+      },
+      {
+        "year": 1983,
+        "kind": "Heat waves",
+        "n": 4
+      },
+      {
+        "year": 1984,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 1985,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 1986,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 1987,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 1988,
+        "kind": "Heat waves",
+        "n": 22
+      },
+      {
+        "year": 1989,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 1990,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 1991,
+        "kind": "Heat waves",
+        "n": 5
+      },
+      {
+        "year": 1992,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 1993,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 1994,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 1995,
+        "kind": "Heat waves",
+        "n": 8
+      },
+      {
+        "year": 1996,
+        "kind": "Heat waves",
+        "n": 22
+      },
+      {
+        "year": 1997,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 1998,
+        "kind": "Heat waves",
+        "n": 6
+      },
+      {
+        "year": 1999,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2000,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 2001,
+        "kind": "Heat waves",
+        "n": 4
+      },
+      {
+        "year": 2002,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 2003,
+        "kind": "Heat waves",
+        "n": 9
+      },
+      {
+        "year": 2004,
+        "kind": "Heat waves",
+        "n": 4
+      },
+      {
+        "year": 2005,
+        "kind": "Heat waves",
+        "n": 4
+      },
+      {
+        "year": 2006,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 2007,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 2008,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 2009,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2010,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 2011,
+        "kind": "Heat waves",
+        "n": 1
+      },
+      {
+        "year": 2012,
+        "kind": "Heat waves",
+        "n": 5
+      },
+      {
+        "year": 2013,
+        "kind": "Heat waves",
+        "n": 5
+      },
+      {
+        "year": 2014,
+        "kind": "Heat waves",
+        "n": 5
+      },
+      {
+        "year": 2015,
+        "kind": "Heat waves",
+        "n": 5
+      },
+      {
+        "year": 2016,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2017,
+        "kind": "Heat waves",
+        "n": 9
+      },
+      {
+        "year": 2018,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2019,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 2020,
+        "kind": "Heat waves",
+        "n": 6
+      },
+      {
+        "year": 2021,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2022,
+        "kind": "Heat waves",
+        "n": 7
+      },
+      {
+        "year": 2023,
+        "kind": "Heat waves",
+        "n": 22
+      },
+      {
+        "year": 2024,
+        "kind": "Heat waves",
+        "n": 4
+      },
+      {
+        "year": 2025,
+        "kind": "Heat waves",
+        "n": 2
+      },
+      {
+        "year": 2026,
+        "kind": "Heat waves",
+        "n": 3
+      },
+      {
+        "year": 1970,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 1971,
+        "kind": "Landslides",
+        "n": 4
+      },
+      {
+        "year": 1972,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1975,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 1976,
+        "kind": "Landslides",
+        "n": 5
+      },
+      {
+        "year": 1978,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1979,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1982,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1983,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1984,
+        "kind": "Landslides",
+        "n": 15
+      },
+      {
+        "year": 1985,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1987,
+        "kind": "Landslides",
+        "n": 5
+      },
+      {
+        "year": 1988,
+        "kind": "Landslides",
+        "n": 11
+      },
+      {
+        "year": 1989,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1990,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1991,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 1992,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1993,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1994,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1995,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 1996,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 1997,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 2000,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2001,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2002,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2003,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2004,
+        "kind": "Landslides",
+        "n": 4
+      },
+      {
+        "year": 2005,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2006,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2007,
+        "kind": "Landslides",
+        "n": 4
+      },
+      {
+        "year": 2008,
+        "kind": "Landslides",
+        "n": 3
+      },
+      {
+        "year": 2009,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2010,
+        "kind": "Landslides",
+        "n": 5
+      },
+      {
+        "year": 2012,
+        "kind": "Landslides",
+        "n": 14
+      },
+      {
+        "year": 2013,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2014,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2017,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2018,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2019,
+        "kind": "Landslides",
+        "n": 5
+      },
+      {
+        "year": 2020,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2021,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2022,
+        "kind": "Landslides",
+        "n": 2
+      },
+      {
+        "year": 2023,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2024,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2025,
+        "kind": "Landslides",
+        "n": 1
+      },
+      {
+        "year": 2026,
+        "kind": "Landslides",
+        "n": 6
+      }
+    ]
+  },
+  "mark": {
+    "type": "circle",
+    "opacity": 0.7,
+    "stroke": "white",
+    "strokeWidth": 0.8
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "format": "d",
+        "grid": false
+      },
+      "scale": {
+        "zero": false
+      }
+    },
+    "y": {
+      "field": "kind",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "grid": true,
+        "domain": false,
+        "ticks": false
+      }
+    },
+    "size": {
+      "field": "n",
+      "type": "quantitative",
+      "title": "Events",
+      "scale": {
+        "range": [
+          10,
+          1200
+        ]
+      },
+      "legend": {
+        "clipHeight": 30,
+        "symbolFillColor": "#94A3B8",
+        "symbolStrokeColor": "#94A3B8"
+      }
+    },
+    "color": {
+      "field": "kind",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Droughts",
+          "Floods",
+          "Heat waves",
+          "Landslides",
+          "Storms"
+        ],
+        "range": [
+          "#F59E0B",
+          "#0EA5E9",
+          "#F97362",
+          "#64748B",
+          "#4F46E5"
+        ]
+      }
+    }
+  }
+}

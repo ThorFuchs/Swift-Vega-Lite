@@ -1,0 +1,64 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 300,
+  "height": 300,
+  "data": {
+    "sequence": {
+      "start": 0,
+      "stop": 100,
+      "as": "i"
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datum.i % 10",
+      "as": "x"
+    },
+    {
+      "calculate": "floor(datum.i / 10)",
+      "as": "y"
+    },
+    {
+      "calculate": "datum.i < 46 ? 'On foot or by bike' : datum.i < 77 ? 'Tram' : 'Car'",
+      "as": "k"
+    }
+  ],
+  "mark": {
+    "type": "square",
+    "size": 620,
+    "opacity": 1
+  },
+  "encoding": {
+    "x": {
+      "field": "x",
+      "type": "ordinal",
+      "axis": null
+    },
+    "y": {
+      "field": "y",
+      "type": "ordinal",
+      "axis": null,
+      "sort": "descending"
+    },
+    "color": {
+      "field": "k",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "On foot or by bike",
+          "Tram",
+          "Car"
+        ],
+        "range": [
+          "#0D9488",
+          "#4F46E5",
+          "#F97362"
+        ]
+      },
+      "legend": {
+        "orient": "top"
+      }
+    }
+  }
+}

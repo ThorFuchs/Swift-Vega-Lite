@@ -1,0 +1,157 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 330,
+  "height": 320,
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "a": 0,
+            "b": 7,
+            "k": "Sleep"
+          },
+          {
+            "a": 7,
+            "b": 9,
+            "k": "Family"
+          },
+          {
+            "a": 9,
+            "b": 13,
+            "k": "Work"
+          },
+          {
+            "a": 13,
+            "b": 14,
+            "k": "Play"
+          },
+          {
+            "a": 14,
+            "b": 17,
+            "k": "Work"
+          },
+          {
+            "a": 17,
+            "b": 19,
+            "k": "Garden"
+          },
+          {
+            "a": 19,
+            "b": 22,
+            "k": "Family"
+          },
+          {
+            "a": 22,
+            "b": 24,
+            "k": "Sleep"
+          }
+        ]
+      },
+      "mark": {
+        "type": "arc",
+        "innerRadius": 60,
+        "outerRadius": 130,
+        "stroke": "white",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "theta": {
+          "field": "a",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              24
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          }
+        },
+        "theta2": {
+          "field": "b"
+        },
+        "color": {
+          "field": "k",
+          "type": "nominal",
+          "title": null,
+          "sort": null,
+          "scale": {
+            "domain": [
+              "Sleep",
+              "Family",
+              "Work",
+              "Play",
+              "Garden"
+            ],
+            "range": [
+              "#334155",
+              "#F97362",
+              "#4F46E5",
+              "#F59E0B",
+              "#0D9488"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "h": 0
+          },
+          {
+            "h": 3
+          },
+          {
+            "h": 6
+          },
+          {
+            "h": 9
+          },
+          {
+            "h": 12
+          },
+          {
+            "h": 15
+          },
+          {
+            "h": 18
+          },
+          {
+            "h": 21
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "radius": 146,
+        "fontSize": 12
+      },
+      "encoding": {
+        "theta": {
+          "field": "h",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              24
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          },
+          "stack": null
+        },
+        "text": {
+          "field": "h",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

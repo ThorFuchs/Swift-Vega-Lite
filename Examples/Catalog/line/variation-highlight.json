@@ -1,0 +1,562 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "month": 1,
+        "good": "Coffee",
+        "price": 100
+      },
+      {
+        "month": 2,
+        "good": "Coffee",
+        "price": 102.7
+      },
+      {
+        "month": 3,
+        "good": "Coffee",
+        "price": 109.2
+      },
+      {
+        "month": 4,
+        "good": "Coffee",
+        "price": 110.9
+      },
+      {
+        "month": 5,
+        "good": "Coffee",
+        "price": 114
+      },
+      {
+        "month": 6,
+        "good": "Coffee",
+        "price": 116.8
+      },
+      {
+        "month": 7,
+        "good": "Coffee",
+        "price": 118.5
+      },
+      {
+        "month": 8,
+        "good": "Coffee",
+        "price": 123.3
+      },
+      {
+        "month": 9,
+        "good": "Coffee",
+        "price": 124.2
+      },
+      {
+        "month": 10,
+        "good": "Coffee",
+        "price": 125.5
+      },
+      {
+        "month": 11,
+        "good": "Coffee",
+        "price": 127.9
+      },
+      {
+        "month": 12,
+        "good": "Coffee",
+        "price": 130.1
+      },
+      {
+        "month": 13,
+        "good": "Coffee",
+        "price": 134.9
+      },
+      {
+        "month": 14,
+        "good": "Coffee",
+        "price": 137.1
+      },
+      {
+        "month": 15,
+        "good": "Coffee",
+        "price": 140.9
+      },
+      {
+        "month": 16,
+        "good": "Coffee",
+        "price": 143.2
+      },
+      {
+        "month": 17,
+        "good": "Coffee",
+        "price": 148.2
+      },
+      {
+        "month": 18,
+        "good": "Coffee",
+        "price": 151.2
+      },
+      {
+        "month": 19,
+        "good": "Coffee",
+        "price": 154.6
+      },
+      {
+        "month": 20,
+        "good": "Coffee",
+        "price": 155
+      },
+      {
+        "month": 21,
+        "good": "Coffee",
+        "price": 159.1
+      },
+      {
+        "month": 22,
+        "good": "Coffee",
+        "price": 161.1
+      },
+      {
+        "month": 23,
+        "good": "Coffee",
+        "price": 165.5
+      },
+      {
+        "month": 24,
+        "good": "Coffee",
+        "price": 169.3
+      },
+      {
+        "month": 1,
+        "good": "Honey",
+        "price": 100
+      },
+      {
+        "month": 2,
+        "good": "Honey",
+        "price": 102.2
+      },
+      {
+        "month": 3,
+        "good": "Honey",
+        "price": 105.3
+      },
+      {
+        "month": 4,
+        "good": "Honey",
+        "price": 107.2
+      },
+      {
+        "month": 5,
+        "good": "Honey",
+        "price": 107.1
+      },
+      {
+        "month": 6,
+        "good": "Honey",
+        "price": 108.7
+      },
+      {
+        "month": 7,
+        "good": "Honey",
+        "price": 110.3
+      },
+      {
+        "month": 8,
+        "good": "Honey",
+        "price": 109.7
+      },
+      {
+        "month": 9,
+        "good": "Honey",
+        "price": 112
+      },
+      {
+        "month": 10,
+        "good": "Honey",
+        "price": 115.6
+      },
+      {
+        "month": 11,
+        "good": "Honey",
+        "price": 117.3
+      },
+      {
+        "month": 12,
+        "good": "Honey",
+        "price": 118.8
+      },
+      {
+        "month": 13,
+        "good": "Honey",
+        "price": 120.8
+      },
+      {
+        "month": 14,
+        "good": "Honey",
+        "price": 123.8
+      },
+      {
+        "month": 15,
+        "good": "Honey",
+        "price": 124.2
+      },
+      {
+        "month": 16,
+        "good": "Honey",
+        "price": 127
+      },
+      {
+        "month": 17,
+        "good": "Honey",
+        "price": 127.1
+      },
+      {
+        "month": 18,
+        "good": "Honey",
+        "price": 129.2
+      },
+      {
+        "month": 19,
+        "good": "Honey",
+        "price": 131.3
+      },
+      {
+        "month": 20,
+        "good": "Honey",
+        "price": 130.6
+      },
+      {
+        "month": 21,
+        "good": "Honey",
+        "price": 132.9
+      },
+      {
+        "month": 22,
+        "good": "Honey",
+        "price": 134.5
+      },
+      {
+        "month": 23,
+        "good": "Honey",
+        "price": 133.2
+      },
+      {
+        "month": 24,
+        "good": "Honey",
+        "price": 133.8
+      },
+      {
+        "month": 1,
+        "good": "Oats",
+        "price": 100
+      },
+      {
+        "month": 2,
+        "good": "Oats",
+        "price": 99.6
+      },
+      {
+        "month": 3,
+        "good": "Oats",
+        "price": 98.8
+      },
+      {
+        "month": 4,
+        "good": "Oats",
+        "price": 100.1
+      },
+      {
+        "month": 5,
+        "good": "Oats",
+        "price": 99.4
+      },
+      {
+        "month": 6,
+        "good": "Oats",
+        "price": 100.1
+      },
+      {
+        "month": 7,
+        "good": "Oats",
+        "price": 99
+      },
+      {
+        "month": 8,
+        "good": "Oats",
+        "price": 99.2
+      },
+      {
+        "month": 9,
+        "good": "Oats",
+        "price": 102.7
+      },
+      {
+        "month": 10,
+        "good": "Oats",
+        "price": 104
+      },
+      {
+        "month": 11,
+        "good": "Oats",
+        "price": 102.1
+      },
+      {
+        "month": 12,
+        "good": "Oats",
+        "price": 101.2
+      },
+      {
+        "month": 13,
+        "good": "Oats",
+        "price": 101.6
+      },
+      {
+        "month": 14,
+        "good": "Oats",
+        "price": 99.6
+      },
+      {
+        "month": 15,
+        "good": "Oats",
+        "price": 101.8
+      },
+      {
+        "month": 16,
+        "good": "Oats",
+        "price": 102.3
+      },
+      {
+        "month": 17,
+        "good": "Oats",
+        "price": 102.8
+      },
+      {
+        "month": 18,
+        "good": "Oats",
+        "price": 103.5
+      },
+      {
+        "month": 19,
+        "good": "Oats",
+        "price": 103
+      },
+      {
+        "month": 20,
+        "good": "Oats",
+        "price": 101.8
+      },
+      {
+        "month": 21,
+        "good": "Oats",
+        "price": 97.5
+      },
+      {
+        "month": 22,
+        "good": "Oats",
+        "price": 95.5
+      },
+      {
+        "month": 23,
+        "good": "Oats",
+        "price": 96.5
+      },
+      {
+        "month": 24,
+        "good": "Oats",
+        "price": 98.2
+      },
+      {
+        "month": 1,
+        "good": "Tea",
+        "price": 100
+      },
+      {
+        "month": 2,
+        "good": "Tea",
+        "price": 98.9
+      },
+      {
+        "month": 3,
+        "good": "Tea",
+        "price": 95.2
+      },
+      {
+        "month": 4,
+        "good": "Tea",
+        "price": 93.9
+      },
+      {
+        "month": 5,
+        "good": "Tea",
+        "price": 93.2
+      },
+      {
+        "month": 6,
+        "good": "Tea",
+        "price": 90.3
+      },
+      {
+        "month": 7,
+        "good": "Tea",
+        "price": 91.7
+      },
+      {
+        "month": 8,
+        "good": "Tea",
+        "price": 89.1
+      },
+      {
+        "month": 9,
+        "good": "Tea",
+        "price": 88.3
+      },
+      {
+        "month": 10,
+        "good": "Tea",
+        "price": 85.8
+      },
+      {
+        "month": 11,
+        "good": "Tea",
+        "price": 86.4
+      },
+      {
+        "month": 12,
+        "good": "Tea",
+        "price": 83.6
+      },
+      {
+        "month": 13,
+        "good": "Tea",
+        "price": 81.4
+      },
+      {
+        "month": 14,
+        "good": "Tea",
+        "price": 82.4
+      },
+      {
+        "month": 15,
+        "good": "Tea",
+        "price": 79.6
+      },
+      {
+        "month": 16,
+        "good": "Tea",
+        "price": 77.9
+      },
+      {
+        "month": 17,
+        "good": "Tea",
+        "price": 78
+      },
+      {
+        "month": 18,
+        "good": "Tea",
+        "price": 77.8
+      },
+      {
+        "month": 19,
+        "good": "Tea",
+        "price": 74.2
+      },
+      {
+        "month": 20,
+        "good": "Tea",
+        "price": 74.4
+      },
+      {
+        "month": 21,
+        "good": "Tea",
+        "price": 73.1
+      },
+      {
+        "month": 22,
+        "good": "Tea",
+        "price": 74.2
+      },
+      {
+        "month": 23,
+        "good": "Tea",
+        "price": 70.6
+      },
+      {
+        "month": 24,
+        "good": "Tea",
+        "price": 71
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "month",
+      "type": "quantitative",
+      "title": "Months since January 2025",
+      "scale": {
+        "domain": [
+          1,
+          26.5
+        ],
+        "nice": false
+      },
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "price",
+      "type": "quantitative",
+      "title": "Price index",
+      "scale": {
+        "domain": [
+          65,
+          175
+        ]
+      }
+    },
+    "color": {
+      "condition": {
+        "test": "datum.good === 'Coffee'",
+        "value": "#F97362"
+      },
+      "value": "#94A3B8"
+    },
+    "detail": {
+      "field": "good",
+      "type": "nominal"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line"
+      },
+      "encoding": {
+        "strokeWidth": {
+          "condition": {
+            "test": "datum.good === 'Coffee'",
+            "value": 4
+          },
+          "value": 1.8
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.month === 24"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6
+      },
+      "encoding": {
+        "text": {
+          "field": "good",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

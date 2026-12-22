@@ -1,0 +1,499 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 380,
+  "height": 330,
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "x": 0,
+            "y": 0,
+            "i": 0
+          },
+          {
+            "x": 1,
+            "y": 0,
+            "i": 1
+          },
+          {
+            "x": 0.5,
+            "y": 0.866,
+            "i": 2
+          },
+          {
+            "x": 0,
+            "y": 0,
+            "i": 3
+          }
+        ]
+      },
+      "mark": {
+        "type": "line",
+        "color": "#94A3B8",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": null,
+          "axis": null
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "title": null,
+          "axis": null
+        },
+        "order": {
+          "field": "i",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "sand": 0.37,
+            "silt": 0.33,
+            "clay": 0.3
+          },
+          {
+            "sand": 0.46,
+            "silt": 0.53,
+            "clay": 0.01
+          },
+          {
+            "sand": 0.47,
+            "silt": 0.33,
+            "clay": 0.2
+          },
+          {
+            "sand": 0.01,
+            "silt": 0.5,
+            "clay": 0.49
+          },
+          {
+            "sand": 0.19,
+            "silt": 0.19,
+            "clay": 0.62
+          },
+          {
+            "sand": 0.17,
+            "silt": 0.27,
+            "clay": 0.56
+          },
+          {
+            "sand": 0.87,
+            "silt": 0.03,
+            "clay": 0.1
+          },
+          {
+            "sand": 0.12,
+            "silt": 0.12,
+            "clay": 0.76
+          },
+          {
+            "sand": 0.02,
+            "silt": 0.46,
+            "clay": 0.52
+          },
+          {
+            "sand": 0.85,
+            "silt": 0.11,
+            "clay": 0.04
+          },
+          {
+            "sand": 0.78,
+            "silt": 0.2,
+            "clay": 0.02
+          },
+          {
+            "sand": 0.41,
+            "silt": 0.28,
+            "clay": 0.31
+          },
+          {
+            "sand": 0.27,
+            "silt": 0.26,
+            "clay": 0.47
+          },
+          {
+            "sand": 0.32,
+            "silt": 0.63,
+            "clay": 0.05
+          },
+          {
+            "sand": 0.17,
+            "silt": 0.81,
+            "clay": 0.02
+          },
+          {
+            "sand": 0.65,
+            "silt": 0.09,
+            "clay": 0.26
+          },
+          {
+            "sand": 0.59,
+            "silt": 0.35,
+            "clay": 0.06
+          },
+          {
+            "sand": 0.01,
+            "silt": 0.45,
+            "clay": 0.54
+          },
+          {
+            "sand": 0.57,
+            "silt": 0.32,
+            "clay": 0.11
+          },
+          {
+            "sand": 0.4,
+            "silt": 0.47,
+            "clay": 0.13
+          },
+          {
+            "sand": 0.28,
+            "silt": 0.53,
+            "clay": 0.19
+          },
+          {
+            "sand": 0.75,
+            "silt": 0.03,
+            "clay": 0.22
+          },
+          {
+            "sand": 0.12,
+            "silt": 0.67,
+            "clay": 0.21
+          },
+          {
+            "sand": 0.26,
+            "silt": 0.07,
+            "clay": 0.67
+          },
+          {
+            "sand": 0.86,
+            "silt": 0.1,
+            "clay": 0.04
+          },
+          {
+            "sand": 0.05,
+            "silt": 0.62,
+            "clay": 0.33
+          },
+          {
+            "sand": 0.28,
+            "silt": 0.11,
+            "clay": 0.61
+          },
+          {
+            "sand": 0.66,
+            "silt": 0.22,
+            "clay": 0.12
+          },
+          {
+            "sand": 0.3,
+            "silt": 0.21,
+            "clay": 0.49
+          },
+          {
+            "sand": 0.02,
+            "silt": 0.25,
+            "clay": 0.73
+          },
+          {
+            "sand": 0.06,
+            "silt": 0.52,
+            "clay": 0.42
+          },
+          {
+            "sand": 0.33,
+            "silt": 0.63,
+            "clay": 0.04
+          },
+          {
+            "sand": 0.61,
+            "silt": 0.1,
+            "clay": 0.29
+          },
+          {
+            "sand": 0.41,
+            "silt": 0.31,
+            "clay": 0.28
+          },
+          {
+            "sand": 0.02,
+            "silt": 0.23,
+            "clay": 0.75
+          },
+          {
+            "sand": 0.57,
+            "silt": 0.08,
+            "clay": 0.35
+          },
+          {
+            "sand": 0.28,
+            "silt": 0.46,
+            "clay": 0.26
+          },
+          {
+            "sand": 0.58,
+            "silt": 0.12,
+            "clay": 0.3
+          },
+          {
+            "sand": 0.46,
+            "silt": 0.44,
+            "clay": 0.1
+          },
+          {
+            "sand": 0.04,
+            "silt": 0.92,
+            "clay": 0.04
+          },
+          {
+            "sand": 0.07,
+            "silt": 0.23,
+            "clay": 0.7
+          },
+          {
+            "sand": 0.06,
+            "silt": 0.61,
+            "clay": 0.33
+          },
+          {
+            "sand": 0.02,
+            "silt": 0.42,
+            "clay": 0.56
+          },
+          {
+            "sand": 0.61,
+            "silt": 0.24,
+            "clay": 0.15
+          },
+          {
+            "sand": 0.42,
+            "silt": 0.33,
+            "clay": 0.25
+          },
+          {
+            "sand": 0.17,
+            "silt": 0.08,
+            "clay": 0.75
+          },
+          {
+            "sand": 0.64,
+            "silt": 0.18,
+            "clay": 0.18
+          },
+          {
+            "sand": 0.34,
+            "silt": 0.22,
+            "clay": 0.44
+          },
+          {
+            "sand": 0.4,
+            "silt": 0.4,
+            "clay": 0.2
+          },
+          {
+            "sand": 0.65,
+            "silt": 0.27,
+            "clay": 0.08
+          },
+          {
+            "sand": 0.09,
+            "silt": 0.28,
+            "clay": 0.63
+          },
+          {
+            "sand": 0.33,
+            "silt": 0.18,
+            "clay": 0.49
+          },
+          {
+            "sand": 0.34,
+            "silt": 0.1,
+            "clay": 0.56
+          },
+          {
+            "sand": 0.05,
+            "silt": 0.3,
+            "clay": 0.65
+          },
+          {
+            "sand": 0.09,
+            "silt": 0.82,
+            "clay": 0.09
+          },
+          {
+            "sand": 0.19,
+            "silt": 0.57,
+            "clay": 0.24
+          },
+          {
+            "sand": 0.11,
+            "silt": 0.55,
+            "clay": 0.34
+          },
+          {
+            "sand": 0.36,
+            "silt": 0.09,
+            "clay": 0.55
+          },
+          {
+            "sand": 0.09,
+            "silt": 0.53,
+            "clay": 0.38
+          },
+          {
+            "sand": 0.66,
+            "silt": 0.02,
+            "clay": 0.32
+          },
+          {
+            "sand": 0.04,
+            "silt": 0.21,
+            "clay": 0.75
+          },
+          {
+            "sand": 0.47,
+            "silt": 0.46,
+            "clay": 0.07
+          },
+          {
+            "sand": 0.33,
+            "silt": 0.44,
+            "clay": 0.23
+          },
+          {
+            "sand": 0.2,
+            "silt": 0.77,
+            "clay": 0.03
+          },
+          {
+            "sand": 0.04,
+            "silt": 0.69,
+            "clay": 0.27
+          },
+          {
+            "sand": 0,
+            "silt": 0.41,
+            "clay": 0.59
+          },
+          {
+            "sand": 0.11,
+            "silt": 0.34,
+            "clay": 0.55
+          },
+          {
+            "sand": 0.45,
+            "silt": 0.38,
+            "clay": 0.17
+          },
+          {
+            "sand": 0,
+            "silt": 0.57,
+            "clay": 0.43
+          },
+          {
+            "sand": 0.4,
+            "silt": 0.46,
+            "clay": 0.14
+          }
+        ]
+      },
+      "transform": [
+        {
+          "calculate": "datum.silt + datum.clay / 2",
+          "as": "x"
+        },
+        {
+          "calculate": "datum.clay * 0.866",
+          "as": "y"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 70
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": null
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "title": null
+        },
+        "color": {
+          "field": "clay",
+          "type": "quantitative",
+          "title": "Clay",
+          "scale": {
+            "range": [
+              "#F59E0B",
+              "#F97362",
+              "#881337"
+            ]
+          },
+          "legend": {
+            "format": "%"
+          }
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": -0.03,
+            "y": -0.06,
+            "t": "Sand"
+          },
+          {
+            "x": 1.03,
+            "y": -0.06,
+            "t": "Silt"
+          },
+          {
+            "x": 0.5,
+            "y": 0.92,
+            "t": "Clay"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "fontWeight": "bold",
+        "fontSize": 14
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "title": null
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "title": null
+        },
+        "text": {
+          "field": "t",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "view": {
+    "stroke": null
+  }
+}

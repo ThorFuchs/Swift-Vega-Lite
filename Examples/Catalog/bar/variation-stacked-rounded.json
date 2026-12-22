@@ -1,0 +1,169 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "year": "2019",
+        "source": "Wind",
+        "gwh": 9
+      },
+      {
+        "year": "2019",
+        "source": "Sun",
+        "gwh": 3
+      },
+      {
+        "year": "2019",
+        "source": "Diesel",
+        "gwh": 22
+      },
+      {
+        "year": "2020",
+        "source": "Wind",
+        "gwh": 11
+      },
+      {
+        "year": "2020",
+        "source": "Sun",
+        "gwh": 4
+      },
+      {
+        "year": "2020",
+        "source": "Diesel",
+        "gwh": 20
+      },
+      {
+        "year": "2021",
+        "source": "Wind",
+        "gwh": 13
+      },
+      {
+        "year": "2021",
+        "source": "Sun",
+        "gwh": 6
+      },
+      {
+        "year": "2021",
+        "source": "Diesel",
+        "gwh": 17
+      },
+      {
+        "year": "2022",
+        "source": "Wind",
+        "gwh": 15
+      },
+      {
+        "year": "2022",
+        "source": "Sun",
+        "gwh": 8
+      },
+      {
+        "year": "2022",
+        "source": "Diesel",
+        "gwh": 15
+      },
+      {
+        "year": "2023",
+        "source": "Wind",
+        "gwh": 16
+      },
+      {
+        "year": "2023",
+        "source": "Sun",
+        "gwh": 11
+      },
+      {
+        "year": "2023",
+        "source": "Diesel",
+        "gwh": 12
+      },
+      {
+        "year": "2024",
+        "source": "Wind",
+        "gwh": 19
+      },
+      {
+        "year": "2024",
+        "source": "Sun",
+        "gwh": 13
+      },
+      {
+        "year": "2024",
+        "source": "Diesel",
+        "gwh": 9
+      },
+      {
+        "year": "2025",
+        "source": "Wind",
+        "gwh": 21
+      },
+      {
+        "year": "2025",
+        "source": "Sun",
+        "gwh": 15
+      },
+      {
+        "year": "2025",
+        "source": "Diesel",
+        "gwh": 7
+      },
+      {
+        "year": "2026",
+        "source": "Wind",
+        "gwh": 23
+      },
+      {
+        "year": "2026",
+        "source": "Sun",
+        "gwh": 18
+      },
+      {
+        "year": "2026",
+        "source": "Diesel",
+        "gwh": 4
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "cornerRadiusTopLeft": 5,
+    "cornerRadiusTopRight": 5
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "field": "gwh",
+      "type": "quantitative",
+      "title": "GWh"
+    },
+    "color": {
+      "field": "source",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Wind",
+          "Sun",
+          "Diesel"
+        ],
+        "range": [
+          "#0D9488",
+          "#F59E0B",
+          "#64748B"
+        ]
+      },
+      "legend": {
+        "title": null,
+        "orient": "top"
+      }
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {
+    "values": [
+      {
+        "site": "Dunmere",
+        "kind": "Millet",
+        "year": "2025",
+        "t": 6.3
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Millet",
+        "year": "2026",
+        "t": 6.3
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Wheat",
+        "year": "2025",
+        "t": 5.4
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Wheat",
+        "year": "2026",
+        "t": 6
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Spelt",
+        "year": "2025",
+        "t": 5.1
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Spelt",
+        "year": "2026",
+        "t": 5.8
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Oats",
+        "year": "2025",
+        "t": 4.8
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Oats",
+        "year": "2026",
+        "t": 5.7
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Barley",
+        "year": "2025",
+        "t": 3.6
+      },
+      {
+        "site": "Dunmere",
+        "kind": "Barley",
+        "year": "2026",
+        "t": 4.5
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Millet",
+        "year": "2025",
+        "t": 5.3
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Millet",
+        "year": "2026",
+        "t": 5.9
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Wheat",
+        "year": "2025",
+        "t": 5
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Wheat",
+        "year": "2026",
+        "t": 5
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Spelt",
+        "year": "2025",
+        "t": 4.8
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Spelt",
+        "year": "2026",
+        "t": 4.9
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Oats",
+        "year": "2025",
+        "t": 3.8
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Oats",
+        "year": "2026",
+        "t": 4.7
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Barley",
+        "year": "2025",
+        "t": 3
+      },
+      {
+        "site": "Birch Hill",
+        "kind": "Barley",
+        "year": "2026",
+        "t": 3.3
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Millet",
+        "year": "2025",
+        "t": 4.7
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Millet",
+        "year": "2026",
+        "t": 4.4
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Wheat",
+        "year": "2025",
+        "t": 4
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Wheat",
+        "year": "2026",
+        "t": 4.1
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Spelt",
+        "year": "2025",
+        "t": 3.8
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Spelt",
+        "year": "2026",
+        "t": 4.3
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Oats",
+        "year": "2025",
+        "t": 3.1
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Oats",
+        "year": "2026",
+        "t": 4.3
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Barley",
+        "year": "2025",
+        "t": 3.1
+      },
+      {
+        "site": "Copper Ford",
+        "kind": "Barley",
+        "year": "2026",
+        "t": 2.9
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Millet",
+        "year": "2025",
+        "t": 3.8
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Millet",
+        "year": "2026",
+        "t": 4.4
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Wheat",
+        "year": "2025",
+        "t": 3.6
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Wheat",
+        "year": "2026",
+        "t": 3.7
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Spelt",
+        "year": "2025",
+        "t": 2.8
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Spelt",
+        "year": "2026",
+        "t": 3.6
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Oats",
+        "year": "2025",
+        "t": 2.9
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Oats",
+        "year": "2026",
+        "t": 2.7
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Barley",
+        "year": "2025",
+        "t": 2.5
+      },
+      {
+        "site": "Ashdown",
+        "kind": "Barley",
+        "year": "2026",
+        "t": 2.1
+      }
+    ]
+  },
+  "facet": {
+    "field": "site",
+    "type": "nominal",
+    "title": null
+  },
+  "columns": 2,
+  "spec": {
+    "width": 230,
+    "height": 110,
+    "mark": {
+      "type": "point",
+      "filled": true,
+      "size": 80,
+      "opacity": 0.9
+    },
+    "encoding": {
+      "x": {
+        "field": "t",
+        "type": "quantitative",
+        "title": "Tonnes per hectare",
+        "scale": {
+          "zero": false
+        }
+      },
+      "y": {
+        "field": "kind",
+        "type": "nominal",
+        "title": null,
+        "sort": "-x"
+      },
+      "color": {
+        "field": "year",
+        "type": "nominal",
+        "title": null,
+        "scale": {
+          "domain": [
+            "2025",
+            "2026"
+          ],
+          "range": [
+            "#F59E0B",
+            "#4F46E5"
+          ]
+        },
+        "legend": {
+          "orient": "top"
+        }
+      }
+    }
+  }
+}

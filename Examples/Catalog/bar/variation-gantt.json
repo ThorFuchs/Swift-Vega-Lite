@@ -1,0 +1,110 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "task": "Plan",
+        "start": "2026-03-02T00:00",
+        "end": "2026-03-13T00:00",
+        "state": "done"
+      },
+      {
+        "task": "Soil and beds",
+        "start": "2026-03-10T00:00",
+        "end": "2026-04-03T00:00",
+        "state": "done"
+      },
+      {
+        "task": "Sowing",
+        "start": "2026-03-30T00:00",
+        "end": "2026-05-08T00:00",
+        "state": "now"
+      },
+      {
+        "task": "Paths",
+        "start": "2026-04-13T00:00",
+        "end": "2026-05-01T00:00",
+        "state": "now"
+      },
+      {
+        "task": "Greenhouse",
+        "start": "2026-04-27T00:00",
+        "end": "2026-06-12T00:00",
+        "state": "next"
+      },
+      {
+        "task": "Opening days",
+        "start": "2026-06-13T00:00",
+        "end": "2026-06-21T00:00",
+        "state": "next"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadius": 5,
+        "height": 20
+      },
+      "encoding": {
+        "y": {
+          "field": "task",
+          "type": "nominal",
+          "sort": null,
+          "title": null
+        },
+        "x": {
+          "field": "start",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "format": "%-d %b"
+          }
+        },
+        "x2": {
+          "field": "end"
+        },
+        "color": {
+          "field": "state",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "done",
+              "now",
+              "next"
+            ],
+            "range": [
+              "#64748B",
+              "#4F46E5",
+              "#0EA5E9"
+            ]
+          },
+          "legend": {
+            "title": null,
+            "orient": "top"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#E11D48",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "datum": {
+            "year": 2026,
+            "month": 4,
+            "date": 20
+          },
+          "type": "temporal"
+        }
+      }
+    }
+  ]
+}
