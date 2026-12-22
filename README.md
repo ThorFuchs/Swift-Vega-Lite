@@ -93,11 +93,12 @@ and links are rejected.
 
 ## Examples
 
-[`Examples/Catalog`](Examples/Catalog) holds 63 ready-to-use charts: a simple,
+[`Examples/Catalog`](Examples/Catalog) holds 122 ready-to-use charts: a simple,
 an advanced and a showcase example for each of 16 mark types (from bar, line
 and area to errorband, trail and geoshape) and for layer, facet, repeat,
-concatenation and data transforms. CI renders every one, and
-[Swift-Diagram-Gallery](https://github.com/ThorFuchs/swift-diagram-gallery)
+concatenation and data transforms, plus 59 variations such as waterfall,
+streamgraph, violin, mosaic and ternary charts. CI renders every one, and the
+gallery app of [Swift-Diagram-Engine](https://github.com/ThorFuchs/Swift-Diagram-Engine)
 shows them.
 
 ## How it works

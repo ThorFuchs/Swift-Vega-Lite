@@ -1,0 +1,132 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "day": 1,
+        "t": 12
+      },
+      {
+        "day": 2,
+        "t": 14
+      },
+      {
+        "day": 3,
+        "t": 13
+      },
+      {
+        "day": 4,
+        "t": null
+      },
+      {
+        "day": 5,
+        "t": null
+      },
+      {
+        "day": 6,
+        "t": 19
+      },
+      {
+        "day": 7,
+        "t": 22
+      },
+      {
+        "day": 8,
+        "t": 21
+      },
+      {
+        "day": 9,
+        "t": 24
+      },
+      {
+        "day": 10,
+        "t": null
+      },
+      {
+        "day": 11,
+        "t": 26
+      },
+      {
+        "day": 12,
+        "t": 25
+      },
+      {
+        "day": 13,
+        "t": 23
+      },
+      {
+        "day": 14,
+        "t": 22
+      },
+      {
+        "day": 15,
+        "t": null
+      },
+      {
+        "day": 16,
+        "t": null
+      },
+      {
+        "day": 17,
+        "t": null
+      },
+      {
+        "day": 18,
+        "t": 15
+      },
+      {
+        "day": 19,
+        "t": 14
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "day",
+      "type": "quantitative",
+      "title": "Day in May",
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "t",
+      "type": "quantitative",
+      "title": "°C",
+      "scale": {
+        "zero": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.t)"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#94A3B8",
+        "strokeDash": [
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#0D9488",
+        "strokeWidth": 3,
+        "invalid": "break-paths-show-domains",
+        "point": {
+          "color": "#0D9488",
+          "size": 60
+        }
+      }
+    }
+  ]
+}

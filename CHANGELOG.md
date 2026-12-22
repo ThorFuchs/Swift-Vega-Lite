@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- The example catalogue grows from 63 to 122 charts. After its three tiers a
+  type can list variations, entries without a `tier` key; 59 of them cover
+  further forms of the Vega-Lite gallery, all original.
+
 ## 0.2.0 (2026-12-19)
 
 - WebKit is gone. Swift-VectorKit 0.3.0 builds its Rust bridge for visionOS

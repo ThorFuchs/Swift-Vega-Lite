@@ -1,0 +1,295 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "year": 2020,
+        "toy": "Kites",
+        "sold": 550
+      },
+      {
+        "year": 2021,
+        "toy": "Kites",
+        "sold": 558
+      },
+      {
+        "year": 2022,
+        "toy": "Kites",
+        "sold": 452
+      },
+      {
+        "year": 2023,
+        "toy": "Kites",
+        "sold": 327
+      },
+      {
+        "year": 2024,
+        "toy": "Kites",
+        "sold": 333
+      },
+      {
+        "year": 2025,
+        "toy": "Kites",
+        "sold": 453
+      },
+      {
+        "year": 2026,
+        "toy": "Kites",
+        "sold": 503
+      },
+      {
+        "year": 2020,
+        "toy": "Puzzles",
+        "sold": 419
+      },
+      {
+        "year": 2021,
+        "toy": "Puzzles",
+        "sold": 312
+      },
+      {
+        "year": 2022,
+        "toy": "Puzzles",
+        "sold": 526
+      },
+      {
+        "year": 2023,
+        "toy": "Puzzles",
+        "sold": 525
+      },
+      {
+        "year": 2024,
+        "toy": "Puzzles",
+        "sold": 456
+      },
+      {
+        "year": 2025,
+        "toy": "Puzzles",
+        "sold": 535
+      },
+      {
+        "year": 2026,
+        "toy": "Puzzles",
+        "sold": 415
+      },
+      {
+        "year": 2020,
+        "toy": "Marbles",
+        "sold": 214
+      },
+      {
+        "year": 2021,
+        "toy": "Marbles",
+        "sold": 136
+      },
+      {
+        "year": 2022,
+        "toy": "Marbles",
+        "sold": 151
+      },
+      {
+        "year": 2023,
+        "toy": "Marbles",
+        "sold": 252
+      },
+      {
+        "year": 2024,
+        "toy": "Marbles",
+        "sold": 253
+      },
+      {
+        "year": 2025,
+        "toy": "Marbles",
+        "sold": 237
+      },
+      {
+        "year": 2026,
+        "toy": "Marbles",
+        "sold": 359
+      },
+      {
+        "year": 2020,
+        "toy": "Yo-yos",
+        "sold": 329
+      },
+      {
+        "year": 2021,
+        "toy": "Yo-yos",
+        "sold": 456
+      },
+      {
+        "year": 2022,
+        "toy": "Yo-yos",
+        "sold": 350
+      },
+      {
+        "year": 2023,
+        "toy": "Yo-yos",
+        "sold": 401
+      },
+      {
+        "year": 2024,
+        "toy": "Yo-yos",
+        "sold": 542
+      },
+      {
+        "year": 2025,
+        "toy": "Yo-yos",
+        "sold": 337
+      },
+      {
+        "year": 2026,
+        "toy": "Yo-yos",
+        "sold": 204
+      },
+      {
+        "year": 2020,
+        "toy": "Robots",
+        "sold": 105
+      },
+      {
+        "year": 2021,
+        "toy": "Robots",
+        "sold": 227
+      },
+      {
+        "year": 2022,
+        "toy": "Robots",
+        "sold": 257
+      },
+      {
+        "year": 2023,
+        "toy": "Robots",
+        "sold": 153
+      },
+      {
+        "year": 2024,
+        "toy": "Robots",
+        "sold": 147
+      },
+      {
+        "year": 2025,
+        "toy": "Robots",
+        "sold": 148
+      },
+      {
+        "year": 2026,
+        "toy": "Robots",
+        "sold": 142
+      }
+    ]
+  },
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "rank",
+          "as": "rank"
+        }
+      ],
+      "sort": [
+        {
+          "field": "sold",
+          "order": "descending"
+        }
+      ],
+      "groupby": [
+        "year"
+      ]
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false
+      }
+    },
+    "y": {
+      "field": "rank",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "reverse": true,
+        "domain": [
+          0.6,
+          5.4
+        ],
+        "nice": false
+      },
+      "axis": {
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "grid": false,
+        "domain": false
+      }
+    },
+    "color": {
+      "field": "toy",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Kites",
+          "Puzzles",
+          "Marbles",
+          "Yo-yos",
+          "Robots"
+        ],
+        "range": [
+          "#4F46E5",
+          "#0D9488",
+          "#F97362",
+          "#F59E0B",
+          "#8B5CF6"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "interpolate": "monotone",
+        "strokeWidth": 5
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 260,
+        "opacity": 1
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year === 2026"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 14,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "toy",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

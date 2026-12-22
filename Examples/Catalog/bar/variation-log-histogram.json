@@ -1,0 +1,102 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "lo": 1,
+        "hi": 2,
+        "n": 3
+      },
+      {
+        "lo": 2,
+        "hi": 4,
+        "n": 9
+      },
+      {
+        "lo": 4,
+        "hi": 8,
+        "n": 21
+      },
+      {
+        "lo": 8,
+        "hi": 16,
+        "n": 38
+      },
+      {
+        "lo": 16,
+        "hi": 32,
+        "n": 52
+      },
+      {
+        "lo": 32,
+        "hi": 64,
+        "n": 47
+      },
+      {
+        "lo": 64,
+        "hi": 128,
+        "n": 31
+      },
+      {
+        "lo": 128,
+        "hi": 256,
+        "n": 18
+      },
+      {
+        "lo": 256,
+        "hi": 512,
+        "n": 8
+      },
+      {
+        "lo": 512,
+        "hi": 1024,
+        "n": 3
+      }
+    ]
+  },
+  "mark": {
+    "type": "bar",
+    "color": "#0EA5E9",
+    "stroke": "white",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "x": {
+      "field": "lo",
+      "type": "quantitative",
+      "title": "Area (hectares)",
+      "scale": {
+        "type": "log",
+        "base": 2
+      },
+      "axis": {
+        "values": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024
+        ]
+      }
+    },
+    "x2": {
+      "field": "hi"
+    },
+    "y": {
+      "field": "n",
+      "type": "quantitative",
+      "title": "Lakes"
+    },
+    "y2": {
+      "datum": 0
+    }
+  }
+}

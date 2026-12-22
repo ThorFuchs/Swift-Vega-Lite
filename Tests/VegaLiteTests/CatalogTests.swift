@@ -27,7 +27,7 @@ enum ExampleCatalog {
 
     struct Example: Decodable {
         let file: String
-        let tier: String
+        let tier: String?
         let title: String
         let summary: String
         let features: [String]
@@ -52,10 +52,11 @@ enum ExampleCatalog {
         var listed = Set<String>()
         for type in manifest.types {
             #expect(!type.title.isEmpty && !type.symbol.isEmpty && !type.summary.isEmpty, "\(type.id)")
-            #expect(type.examples.map(\.tier) == manifest.tiers, "\(type.id) has one example per tier, in order")
+            #expect(type.examples.prefix(manifest.tiers.count).map(\.tier) == manifest.tiers.map(Optional.some), "\(type.id) has one example per tier, in order")
+            #expect(type.examples.dropFirst(manifest.tiers.count).allSatisfy { $0.tier == nil }, "\(type.id) lists its variations after the tiers")
             for example in type.examples {
                 listed.insert(example.file)
-                #expect(example.file.hasPrefix("\(type.id)/\(example.tier)-") && example.file.hasSuffix(".json"), "\(example.file)")
+                #expect(example.file.hasPrefix("\(type.id)/\(example.tier ?? "variation")-") && example.file.hasSuffix(".json"), "\(example.file)")
                 #expect((2...6).contains(example.features.count), "\(example.file)")
                 #expect(!example.title.isEmpty && !example.summary.isEmpty, "\(example.file)")
                 #expect(FileManager.default.fileExists(atPath: ExampleCatalog.root.appending(path: example.file).path), "\(example.file)")

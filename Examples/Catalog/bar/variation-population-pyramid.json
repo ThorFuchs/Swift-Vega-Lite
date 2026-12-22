@@ -1,0 +1,223 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {
+    "values": [
+      {
+        "age": "0–9",
+        "sex": "Men",
+        "share": 5.4
+      },
+      {
+        "age": "10–19",
+        "sex": "Men",
+        "share": 5.7
+      },
+      {
+        "age": "20–29",
+        "sex": "Men",
+        "share": 6.9
+      },
+      {
+        "age": "30–39",
+        "sex": "Men",
+        "share": 6.8
+      },
+      {
+        "age": "40–49",
+        "sex": "Men",
+        "share": 6.5
+      },
+      {
+        "age": "50–59",
+        "sex": "Men",
+        "share": 7.0
+      },
+      {
+        "age": "60–69",
+        "sex": "Men",
+        "share": 5.6
+      },
+      {
+        "age": "70–79",
+        "sex": "Men",
+        "share": 3.6
+      },
+      {
+        "age": "80+",
+        "sex": "Men",
+        "share": 1.8
+      },
+      {
+        "age": "0–9",
+        "sex": "Women",
+        "share": 5.1
+      },
+      {
+        "age": "10–19",
+        "sex": "Women",
+        "share": 5.4
+      },
+      {
+        "age": "20–29",
+        "sex": "Women",
+        "share": 6.6
+      },
+      {
+        "age": "30–39",
+        "sex": "Women",
+        "share": 7.0
+      },
+      {
+        "age": "40–49",
+        "sex": "Women",
+        "share": 6.8
+      },
+      {
+        "age": "50–59",
+        "sex": "Women",
+        "share": 7.3
+      },
+      {
+        "age": "60–69",
+        "sex": "Women",
+        "share": 6.1
+      },
+      {
+        "age": "70–79",
+        "sex": "Women",
+        "share": 4.4
+      },
+      {
+        "age": "80+",
+        "sex": "Women",
+        "share": 2.9
+      }
+    ]
+  },
+  "spacing": 0,
+  "hconcat": [
+    {
+      "transform": [
+        {
+          "filter": "datum.sex === 'Men'"
+        }
+      ],
+      "title": "Men",
+      "width": 200,
+      "mark": {
+        "type": "bar",
+        "color": "#0EA5E9"
+      },
+      "encoding": {
+        "y": {
+          "field": "age",
+          "type": "ordinal",
+          "sort": [
+            "80+",
+            "70–79",
+            "60–69",
+            "50–59",
+            "40–49",
+            "30–39",
+            "20–29",
+            "10–19",
+            "0–9"
+          ],
+          "axis": null
+        },
+        "x": {
+          "field": "share",
+          "type": "quantitative",
+          "title": "% of people",
+          "sort": "descending",
+          "scale": {
+            "domain": [
+              0,
+              8
+            ]
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.sex === 'Men'"
+        }
+      ],
+      "width": 50,
+      "view": {
+        "stroke": null
+      },
+      "mark": {
+        "type": "text",
+        "align": "center"
+      },
+      "encoding": {
+        "y": {
+          "field": "age",
+          "type": "ordinal",
+          "sort": [
+            "80+",
+            "70–79",
+            "60–69",
+            "50–59",
+            "40–49",
+            "30–39",
+            "20–29",
+            "10–19",
+            "0–9"
+          ],
+          "axis": null
+        },
+        "text": {
+          "field": "age",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.sex === 'Women'"
+        }
+      ],
+      "title": "Women",
+      "width": 200,
+      "mark": {
+        "type": "bar",
+        "color": "#8B5CF6"
+      },
+      "encoding": {
+        "y": {
+          "field": "age",
+          "type": "ordinal",
+          "sort": [
+            "80+",
+            "70–79",
+            "60–69",
+            "50–59",
+            "40–49",
+            "30–39",
+            "20–29",
+            "10–19",
+            "0–9"
+          ],
+          "axis": null
+        },
+        "x": {
+          "field": "share",
+          "type": "quantitative",
+          "title": "% of people",
+          "sort": "ascending",
+          "scale": {
+            "domain": [
+              0,
+              8
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

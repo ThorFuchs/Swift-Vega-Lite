@@ -1,0 +1,158 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 360,
+  "height": 320,
+  "data": {
+    "values": [
+      {
+        "mode": "Bus",
+        "year": "2016",
+        "share": 38
+      },
+      {
+        "mode": "Bus",
+        "year": "2026",
+        "share": 30
+      },
+      {
+        "mode": "Bicycle",
+        "year": "2016",
+        "share": 12
+      },
+      {
+        "mode": "Bicycle",
+        "year": "2026",
+        "share": 27
+      },
+      {
+        "mode": "On foot",
+        "year": "2016",
+        "share": 20
+      },
+      {
+        "mode": "On foot",
+        "year": "2026",
+        "share": 23
+      },
+      {
+        "mode": "Car",
+        "year": "2016",
+        "share": 30
+      },
+      {
+        "mode": "Car",
+        "year": "2026",
+        "share": 20
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "orient": "top",
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false,
+        "labelFontSize": 14
+      },
+      "scale": {
+        "padding": 0.5
+      }
+    },
+    "y": {
+      "field": "share",
+      "type": "quantitative",
+      "title": null,
+      "axis": null,
+      "scale": {
+        "domain": [
+          9,
+          41
+        ]
+      }
+    },
+    "color": {
+      "field": "mode",
+      "type": "nominal",
+      "legend": null,
+      "scale": {
+        "domain": [
+          "Bus",
+          "Bicycle",
+          "On foot",
+          "Car"
+        ],
+        "range": [
+          "#0D9488",
+          "#0EA5E9",
+          "#F97362",
+          "#F59E0B"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 3
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 110,
+        "opacity": 1
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year === '2016'"
+        },
+        {
+          "calculate": "datum.mode + ' ' + datum.share + ' %'",
+          "as": "l"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -12,
+        "fontSize": 13
+      },
+      "encoding": {
+        "text": {
+          "field": "l",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.year === '2026'"
+        },
+        {
+          "calculate": "datum.share + ' % ' + datum.mode",
+          "as": "l"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 12,
+        "fontSize": 13
+      },
+      "encoding": {
+        "text": {
+          "field": "l",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

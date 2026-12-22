@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "mode": "Cycling",
+        "change": 34
+      },
+      {
+        "mode": "Night bus",
+        "change": 21
+      },
+      {
+        "mode": "Tram",
+        "change": 12
+      },
+      {
+        "mode": "Ferry",
+        "change": 4
+      },
+      {
+        "mode": "Taxi",
+        "change": -9
+      },
+      {
+        "mode": "Car",
+        "change": -17
+      },
+      {
+        "mode": "Moped",
+        "change": -28
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "mode",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null,
+      "axis": {
+        "domain": false,
+        "ticks": false,
+        "offset": 6
+      }
+    },
+    "x": {
+      "field": "change",
+      "type": "quantitative",
+      "title": "Change in five years (%)",
+      "scale": {
+        "domain": [
+          -35,
+          42
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "color": {
+          "condition": {
+            "test": "datum.change > 0",
+            "value": "#0D9488"
+          },
+          "value": "#F97362"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": {
+          "expr": "datum.change < 0 ? 'right' : 'left'"
+        },
+        "dx": {
+          "expr": "datum.change < 0 ? -5 : 5"
+        }
+      },
+      "encoding": {
+        "text": {
+          "field": "change",
+          "type": "quantitative",
+          "format": "+d"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 560,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "step": "Opening",
+        "amount": 42
+      },
+      {
+        "step": "Plant sale",
+        "amount": 18
+      },
+      {
+        "step": "Seed swap",
+        "amount": 7
+      },
+      {
+        "step": "Tools",
+        "amount": -13
+      },
+      {
+        "step": "Water",
+        "amount": -9
+      },
+      {
+        "step": "Grant",
+        "amount": 15
+      },
+      {
+        "step": "Shed roof",
+        "amount": -21
+      },
+      {
+        "step": "Closing",
+        "amount": 0
+      }
+    ]
+  },
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "sum",
+          "field": "amount",
+          "as": "end"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.step === 'Closing' ? 0 : datum.end - datum.amount",
+      "as": "start"
+    },
+    {
+      "calculate": "datum.step === 'Closing' || datum.step === 'Opening' ? 'total' : datum.amount > 0 ? 'in' : 'out'",
+      "as": "kind"
+    },
+    {
+      "calculate": "max(datum.start, datum.end)",
+      "as": "top"
+    },
+    {
+      "calculate": "datum.kind === 'total' ? datum.end : datum.amount",
+      "as": "shown"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "step",
+      "type": "ordinal",
+      "sort": null,
+      "title": null,
+      "axis": {
+        "labelAngle": 0
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "size": 42
+      },
+      "encoding": {
+        "y": {
+          "field": "start",
+          "type": "quantitative",
+          "title": "Balance (hundred)"
+        },
+        "y2": {
+          "field": "end"
+        },
+        "color": {
+          "field": "kind",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "total",
+              "in",
+              "out"
+            ],
+            "range": [
+              "#4F46E5",
+              "#0D9488",
+              "#F97362"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -8,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "y": {
+          "field": "top",
+          "type": "quantitative",
+          "title": "Balance (hundred)"
+        },
+        "text": {
+          "field": "shown",
+          "type": "quantitative",
+          "format": "+d"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "data": {
+    "values": [
+      {
+        "month": 1,
+        "Bakery": 30,
+        "Dairy": 28,
+        "Orchard": 12
+      },
+      {
+        "month": 2,
+        "Bakery": 33.9,
+        "Dairy": 28.3,
+        "Orchard": 12
+      },
+      {
+        "month": 3,
+        "Bakery": 37,
+        "Dairy": 27.9,
+        "Orchard": 12
+      },
+      {
+        "month": 4,
+        "Bakery": 39,
+        "Dairy": 27.1,
+        "Orchard": 12
+      },
+      {
+        "month": 5,
+        "Bakery": 39.5,
+        "Dairy": 26,
+        "Orchard": 12.4
+      },
+      {
+        "month": 6,
+        "Bakery": 38.6,
+        "Dairy": 25,
+        "Orchard": 14.3
+      },
+      {
+        "month": 7,
+        "Bakery": 36.8,
+        "Dairy": 24.4,
+        "Orchard": 20.1
+      },
+      {
+        "month": 8,
+        "Bakery": 34.9,
+        "Dairy": 24.3,
+        "Orchard": 29.1
+      },
+      {
+        "month": 9,
+        "Bakery": 33.5,
+        "Dairy": 24.9,
+        "Orchard": 34
+      },
+      {
+        "month": 10,
+        "Bakery": 33.1,
+        "Dairy": 26.1,
+        "Orchard": 29.1
+      },
+      {
+        "month": 11,
+        "Bakery": 34.2,
+        "Dairy": 27.9,
+        "Orchard": 20.1
+      },
+      {
+        "month": 12,
+        "Bakery": 36.8,
+        "Dairy": 30.1,
+        "Orchard": 14.3
+      }
+    ]
+  },
+  "repeat": {
+    "layer": [
+      "Bakery",
+      "Dairy",
+      "Orchard"
+    ]
+  },
+  "spec": {
+    "width": 480,
+    "height": 260,
+    "mark": {
+      "type": "line",
+      "strokeWidth": 3,
+      "point": true
+    },
+    "encoding": {
+      "x": {
+        "field": "month",
+        "type": "ordinal",
+        "title": "Month",
+        "axis": {
+          "labelAngle": 0
+        }
+      },
+      "y": {
+        "field": {
+          "repeat": "layer"
+        },
+        "type": "quantitative",
+        "title": "Sales (thousand)"
+      },
+      "color": {
+        "datum": {
+          "repeat": "layer"
+        },
+        "type": "nominal",
+        "scale": {
+          "domain": [
+            "Bakery",
+            "Dairy",
+            "Orchard"
+          ],
+          "range": [
+            "#4F46E5",
+            "#0D9488",
+            "#F97362"
+          ]
+        },
+        "title": null
+      }
+    }
+  }
+}

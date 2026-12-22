@@ -1,0 +1,107 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 220,
+  "data": {
+    "values": [
+      {
+        "c": "Barley",
+        "2025": 31,
+        "2026": 38,
+        "up": true
+      },
+      {
+        "c": "Wheat",
+        "2025": 44,
+        "2026": 41,
+        "up": false
+      },
+      {
+        "c": "Oats",
+        "2025": 22,
+        "2026": 30,
+        "up": true
+      },
+      {
+        "c": "Rye",
+        "2025": 35,
+        "2026": 26,
+        "up": false
+      },
+      {
+        "c": "Spelt",
+        "2025": 18,
+        "2026": 27,
+        "up": true
+      },
+      {
+        "c": "Millet",
+        "2025": 12,
+        "2026": 13,
+        "up": true
+      }
+    ]
+  },
+  "transform": [
+    {
+      "fold": [
+        "2025",
+        "2026"
+      ],
+      "as": [
+        "y",
+        "v"
+      ]
+    }
+  ],
+  "mark": "trail",
+  "encoding": {
+    "y": {
+      "field": "c",
+      "type": "nominal",
+      "title": null
+    },
+    "x": {
+      "field": "v",
+      "type": "quantitative",
+      "title": "Tonnes per field",
+      "scale": {
+        "zero": false
+      }
+    },
+    "size": {
+      "field": "y",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "2025",
+          "2026"
+        ],
+        "range": [
+          1,
+          13
+        ]
+      },
+      "title": "Year"
+    },
+    "color": {
+      "field": "up",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          true,
+          false
+        ],
+        "range": [
+          "#0D9488",
+          "#F97362"
+        ]
+      },
+      "legend": null
+    },
+    "detail": {
+      "field": "c",
+      "type": "nominal"
+    }
+  }
+}

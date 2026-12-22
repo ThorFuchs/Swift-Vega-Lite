@@ -1,0 +1,115 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 220,
+  "data": {
+    "values": [
+      {
+        "name": "Indigo",
+        "hex": "#4F46E5",
+        "i": 0,
+        "j": 0
+      },
+      {
+        "name": "Teal",
+        "hex": "#0D9488",
+        "i": 1,
+        "j": 0
+      },
+      {
+        "name": "Coral",
+        "hex": "#F97362",
+        "i": 2,
+        "j": 0
+      },
+      {
+        "name": "Amber",
+        "hex": "#F59E0B",
+        "i": 3,
+        "j": 0
+      },
+      {
+        "name": "Violet",
+        "hex": "#8B5CF6",
+        "i": 0,
+        "j": 1
+      },
+      {
+        "name": "Sky",
+        "hex": "#0EA5E9",
+        "i": 1,
+        "j": 1
+      },
+      {
+        "name": "Rose",
+        "hex": "#E11D48",
+        "i": 2,
+        "j": 1
+      },
+      {
+        "name": "Slate",
+        "hex": "#64748B",
+        "i": 3,
+        "j": 1
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "i",
+      "type": "ordinal",
+      "axis": null
+    },
+    "y": {
+      "field": "j",
+      "type": "ordinal",
+      "axis": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 12,
+        "stroke": "transparent"
+      },
+      "encoding": {
+        "color": {
+          "field": "hex",
+          "type": "nominal",
+          "scale": null
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "color": "white",
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "dy": -8
+      },
+      "encoding": {
+        "text": {
+          "field": "name",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "color": "white",
+        "fontSize": 12,
+        "dy": 12,
+        "font": "monospace"
+      },
+      "encoding": {
+        "text": {
+          "field": "hex",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

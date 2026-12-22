@@ -1,0 +1,109 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "place": "Amber Quay",
+        "people": 412
+      },
+      {
+        "place": "Skerry Bay",
+        "people": 268
+      },
+      {
+        "place": "Port Linden",
+        "people": 197
+      },
+      {
+        "place": "Old Marrow",
+        "people": 143
+      },
+      {
+        "place": "Hillside",
+        "people": 96
+      },
+      {
+        "place": "Gull Rock",
+        "people": 71
+      },
+      {
+        "place": "Lindhaven",
+        "people": 64
+      },
+      {
+        "place": "Osk",
+        "people": 38
+      },
+      {
+        "place": "Mirrin",
+        "people": 29
+      },
+      {
+        "place": "Tasse",
+        "people": 22
+      },
+      {
+        "place": "Ruvel",
+        "people": 17
+      },
+      {
+        "place": "Aske",
+        "people": 9
+      }
+    ]
+  },
+  "transform": [
+    {
+      "window": [
+        {
+          "op": "rank",
+          "as": "rank"
+        }
+      ],
+      "sort": [
+        {
+          "field": "people",
+          "order": "descending"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.rank <= 6 ? datum.place : 'All others'",
+      "as": "shown"
+    },
+    {
+      "calculate": "min(datum.rank, 7)",
+      "as": "order"
+    }
+  ],
+  "mark": {
+    "type": "bar",
+    "cornerRadiusEnd": 4
+  },
+  "encoding": {
+    "y": {
+      "field": "shown",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "order",
+        "op": "min"
+      }
+    },
+    "x": {
+      "field": "people",
+      "type": "quantitative",
+      "title": "People (thousand)",
+      "aggregate": "sum"
+    },
+    "color": {
+      "condition": {
+        "test": "datum.shown === 'All others'",
+        "value": "#94A3B8"
+      },
+      "value": "#4F46E5"
+    }
+  }
+}

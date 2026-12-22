@@ -1,0 +1,94 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 300,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "goal": "Stand",
+        "v": 40
+      },
+      {
+        "goal": "Exercise",
+        "v": 61
+      },
+      {
+        "goal": "Move",
+        "v": 82
+      }
+    ]
+  },
+  "encoding": {
+    "radius": {
+      "field": "goal",
+      "type": "nominal",
+      "sort": null,
+      "scale": {
+        "type": "band",
+        "rangeMin": 40,
+        "paddingInner": 0.25
+      }
+    },
+    "color": {
+      "field": "goal",
+      "type": "nominal",
+      "sort": null,
+      "title": null,
+      "scale": {
+        "domain": [
+          "Move",
+          "Exercise",
+          "Stand"
+        ],
+        "range": [
+          "#E11D48",
+          "#0D9488",
+          "#0EA5E9"
+        ]
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "arc",
+        "color": "#94A3B8",
+        "opacity": 0.25
+      },
+      "encoding": {
+        "theta": {
+          "value": 0
+        },
+        "theta2": {
+          "value": 6.2832
+        },
+        "color": {
+          "value": "#94A3B8"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "arc",
+        "cornerRadius": 12
+      },
+      "encoding": {
+        "theta": {
+          "field": "v",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ],
+            "range": [
+              0,
+              6.2832
+            ]
+          },
+          "stack": null
+        }
+      }
+    }
+  ]
+}

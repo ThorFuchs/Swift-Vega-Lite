@@ -1,0 +1,144 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 560,
+  "height": 300,
+  "data": {
+    "values": [
+      {
+        "n": "Reed boats",
+        "a": -3200,
+        "b": -900,
+        "k": "Travel"
+      },
+      {
+        "n": "Clay tablets",
+        "a": -3100,
+        "b": -100,
+        "k": "Writing"
+      },
+      {
+        "n": "Bronze tools",
+        "a": -2700,
+        "b": -600,
+        "k": "Craft"
+      },
+      {
+        "n": "Water clocks",
+        "a": -1400,
+        "b": 900,
+        "k": "Craft"
+      },
+      {
+        "n": "Sailing ships",
+        "a": -500,
+        "b": 1900,
+        "k": "Travel"
+      },
+      {
+        "n": "Parchment",
+        "a": -200,
+        "b": 1450,
+        "k": "Writing"
+      },
+      {
+        "n": "Windmills",
+        "a": 650,
+        "b": 1900,
+        "k": "Craft"
+      },
+      {
+        "n": "Printing press",
+        "a": 1450,
+        "b": 1990,
+        "k": "Writing"
+      },
+      {
+        "n": "Railways",
+        "a": 1830,
+        "b": 2026,
+        "k": "Travel"
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "n",
+      "type": "nominal",
+      "sort": null,
+      "axis": null
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 16,
+        "strokeCap": "round"
+      },
+      "encoding": {
+        "x": {
+          "field": "a",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              -4300,
+              2100
+            ],
+            "nice": false
+          },
+          "axis": {
+            "orient": "top",
+            "format": "d",
+            "values": [
+              -3000,
+              -2000,
+              -1000,
+              0,
+              1000,
+              2000
+            ]
+          }
+        },
+        "x2": {
+          "field": "b"
+        },
+        "color": {
+          "field": "k",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Travel",
+              "Craft",
+              "Writing"
+            ],
+            "range": [
+              "#0EA5E9",
+              "#F59E0B",
+              "#8B5CF6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -14
+      },
+      "encoding": {
+        "x": {
+          "field": "a",
+          "type": "quantitative",
+          "title": null
+        },
+        "text": {
+          "field": "n",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

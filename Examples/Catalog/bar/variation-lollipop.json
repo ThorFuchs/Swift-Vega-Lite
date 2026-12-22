@@ -1,0 +1,99 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 260,
+  "data": {
+    "values": [
+      {
+        "tea": "Assam",
+        "votes": 42
+      },
+      {
+        "tea": "Mint",
+        "votes": 34
+      },
+      {
+        "tea": "Sencha",
+        "votes": 31
+      },
+      {
+        "tea": "Fennel",
+        "votes": 26
+      },
+      {
+        "tea": "Chamomile",
+        "votes": 21
+      },
+      {
+        "tea": "Rooibos",
+        "votes": 17
+      },
+      {
+        "tea": "Oolong",
+        "votes": 12
+      },
+      {
+        "tea": "Verbena",
+        "votes": 9
+      }
+    ]
+  },
+  "encoding": {
+    "y": {
+      "field": "tea",
+      "type": "nominal",
+      "sort": "-x",
+      "title": null
+    },
+    "x": {
+      "field": "votes",
+      "type": "quantitative",
+      "title": "Votes"
+    },
+    "color": {
+      "condition": {
+        "test": "datum.tea === 'Assam'",
+        "value": "#F97362"
+      },
+      "value": "#64748B"
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "votes",
+          "type": "quantitative",
+          "title": "Votes"
+        },
+        "x2": {
+          "datum": 0
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 180,
+        "opacity": 1
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dx": 18,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "votes",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

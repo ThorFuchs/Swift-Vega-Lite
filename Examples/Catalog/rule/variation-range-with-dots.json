@@ -1,0 +1,136 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 480,
+  "height": 230,
+  "data": {
+    "values": [
+      {
+        "s": "Coffee",
+        "y": "2016",
+        "v": 31
+      },
+      {
+        "s": "Coffee",
+        "y": "2026",
+        "v": 34
+      },
+      {
+        "s": "Cakes",
+        "y": "2016",
+        "v": 18
+      },
+      {
+        "s": "Cakes",
+        "y": "2026",
+        "v": 27
+      },
+      {
+        "s": "Bike hire",
+        "y": "2016",
+        "v": 11
+      },
+      {
+        "s": "Bike hire",
+        "y": "2026",
+        "v": 24
+      },
+      {
+        "s": "Books",
+        "y": "2016",
+        "v": 22
+      },
+      {
+        "s": "Books",
+        "y": "2026",
+        "v": 15
+      },
+      {
+        "s": "Repairs",
+        "y": "2016",
+        "v": 9
+      },
+      {
+        "s": "Repairs",
+        "y": "2026",
+        "v": 21
+      },
+      {
+        "s": "Music",
+        "y": "2016",
+        "v": 6
+      },
+      {
+        "s": "Music",
+        "y": "2026",
+        "v": 16
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "v",
+      "type": "quantitative",
+      "title": "Share of visitors (%)",
+      "scale": {
+        "domain": [
+          0,
+          40
+        ]
+      }
+    },
+    "y": {
+      "field": "s",
+      "type": "nominal",
+      "title": null,
+      "sort": "-x",
+      "axis": {
+        "offset": 5,
+        "ticks": false,
+        "domain": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#94A3B8",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "detail": {
+          "field": "s",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 130,
+        "opacity": 1
+      },
+      "encoding": {
+        "color": {
+          "field": "y",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "2016",
+              "2026"
+            ],
+            "range": [
+              "#F59E0B",
+              "#4F46E5"
+            ]
+          },
+          "legend": {
+            "orient": "top"
+          }
+        }
+      }
+    }
+  ]
+}
