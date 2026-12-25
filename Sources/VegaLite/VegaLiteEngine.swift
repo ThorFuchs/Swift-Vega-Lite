@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreText
+import DiagramKitWeb
 import Foundation
 import JavaScriptCore
 
@@ -87,7 +88,9 @@ public final class VegaLiteEngine: @unchecked Sendable {
         guard let svg = value["svg"] as? String, !svg.isEmpty,
               let width = (value["width"] as? NSNumber)?.doubleValue, let height = (value["height"] as? NSNumber)?.doubleValue,
               width.isFinite, height.isFinite, width > 0, height > 0 else { throw VegaLiteError.engine("no SVG in the result") }
-        return Rendering(svg: svg, size: CGSize(width: width, height: height))
+        let size = CGSize(width: width, height: height)
+        guard engineOptions["look"] as? String == DiagramLook.notebook.rawValue else { return Rendering(svg: svg, size: size) }
+        do { return Rendering(svg: try WebNotebook.shared.svg(svg), size: size) } catch { throw VegaLiteError.engine(String(describing: error)) }
     }
 
     /// Call with `lock` held.

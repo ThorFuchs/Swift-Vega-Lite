@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 import CoreGraphics
+import DiagramKitWeb
 import Foundation
 import VectorKit
 
@@ -194,6 +195,7 @@ import VectorKit
         let source: String
         let key: ArtworkCache.Key
         let artworkKey: ArtworkKey
+        let look: DiagramLook
         /// Checked by validation; holds only property-list values.
         let engineOptions: [String: Any]
 
@@ -208,6 +210,7 @@ import VectorKit
             engineOptions = try request.options.engineValue(for: bytes)
             let prefix = try request.options.resolvedIDPrefix(for: bytes)
             key = ArtworkCache.Key(source: bytes, options: request.options.digest + "|id=" + prefix)
+            look = request.options.look
             artworkKey = try ArtworkKey(source: request.source, options: request.options)
         }
     }
@@ -241,10 +244,11 @@ import VectorKit
         try Task.checkCancellation()
 
         // PDF with Swift-VectorKit, off the main actor and without WebKit.
+        let looks = missing.map { jobs[$0].look }
         let vector: [Result<Artwork, VegaLiteError>] = await Task.detached(priority: Task.currentPriority) {
-            svgs.map { svg in
+            zip(svgs, looks).map { svg, look in
                 svg.flatMap { rendering in
-                    Result { try Self.vectorRenderer.pdf(from: rendering.svg) }
+                    Result { try Self.vectorRenderer(for: look).pdf(from: rendering.svg) }
                         .map { Artwork(pdf: $0.data, svg: rendering.svg, size: rendering.size, engineVersion: Self.engineVersion) }
                         .mapError { VegaLiteError.engine(String(describing: $0)) }
                 }
@@ -270,6 +274,14 @@ import VectorKit
 
     /// Draws SVG to PDF with the system fonts.
     nonisolated static let vectorRenderer = VectorRenderer()
+    /// Draws the notebook look, whose handwriting font isn't among VectorKit's common families.
+    nonisolated static let notebookVectorRenderer = VectorRenderer(
+        fonts: .coreText(families: VectorFontSet.commonFamilies + [WebNotebook.fontFamily]))
+
+    /// The renderer whose fonts measured the text of `look`.
+    nonisolated static func vectorRenderer(for look: DiagramLook) -> VectorRenderer {
+        look == .notebook ? notebookVectorRenderer : vectorRenderer
+    }
 
     /// Narrows a result to `VegaLiteError`, wrapping any other error as an engine failure.
     private static func typed(_ result: Result<Artwork, any Error>) -> Result<Artwork, VegaLiteError> {
